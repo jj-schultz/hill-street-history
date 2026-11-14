@@ -4,10 +4,10 @@ Trace the present four-flat building and the land within its 50 × 114 ft lot. I
 
 Pursue a sourced biography for every identifiable owner before 1995 and every identified historical resident. Look for origins, family and household relationships, occupations and employers, moves, military or civic service, published accounts and portraits. Follow individual household members as well as the people named on title. Link each claim to the original record or an archival copy. Match people across records using full names, ages, relatives, addresses and occupations. Keep tentative identifications qualified. Include portraits when the subject can be verified.
 
-Keep three views in the owner-only archive.
+Keep three views in the owner-only archive. Use the same 15–21 Hill Street title and July 17, 1974 assessor photograph in the header of each view.
 
-- **Chronological feed.** Preserve existing decade and entry bookmarks. Add records in date order and update each decade introduction as the evidence changes the story.
-- **Events and facts.** Tell the story of noteworthy events and discoveries about the property, with descriptions, related images and links to the dated evidence.
+- **Events.** Open this view by default. Tell the story of noteworthy events and discoveries about the property, with descriptions, related images and links to the dated evidence.
 - **Residents.** Lead with the people and families with the longest documented residence. Show the address and documented dates, break up periods where the records show a change in occupant and link to the evidence for each profile. Include verified photos and biographical details as they are found.
+- **Chronological feed.** Preserve existing decade and entry bookmarks. Add records in date order and update each decade introduction as the evidence changes the story. Weave in briefly sourced neighborhood history, starting with Hill and Valencia, then the wider Mission. Include major San Francisco events when they help explain the property or the period.
 
 Use the timeline’s editorial rules throughout. Mark the present parcel in red with a white halo on each displayed map or geographic image. Use a dashed outline for wider estimates. Show the original source beside the claim, open external sources in a new tab and link to existing displays when they already provide the same context.
