@@ -10,6 +10,8 @@ Keep three views in the owner-only archive. Use the same 15–21 Hill Street tit
 
 Show the three primary links in the shared header as prominent, text-labeled buttons or tabs. Keep the order Events, Residents, Chronological feed, with Events at the main URL and all existing bookmarks preserved. Make the links easy to find on phones and desktops, with clear contrast, spacing, a distinct current-view state, visible keyboard focus and comfortable tap targets.
 
+Each view also has a section headed “Explore” with four links in this order. Top goes to the current page’s `#top`, followed by Events, Residents and Chronological Feed. Highlight the current view and give its link `aria-current="page"`. Keep the masthead navigation, the chronological feed’s decade shortcuts and existing bookmarks.
+
 - **Events.** Open this view by default. Tell the story of noteworthy events and discoveries about the property, with descriptions, related images and links to the dated evidence.
 - **Residents.** Lead with the people and families with the longest documented residence. Show the address and documented dates, break up periods where the records show a change in occupant and link to the evidence for each profile. Include verified photos and biographical details as they are found.
 - **Chronological feed.** Preserve existing decade and entry bookmarks. Add records in date order and update each decade introduction as the evidence changes the story. Weave in briefly sourced neighborhood history, starting with Hill and Valencia, then the wider Mission. Include major San Francisco events when they help explain the property or the period.
@@ -23,3 +25,7 @@ Let the Residents page’s order, dates and breaks convey the documented spans. 
 ## Outstanding ownership records
 
 The 1935 assessor book names Samuel and Rose Mayerson for former lot 3617/8A. The April 1940 census lists Samuel as a renter at No. 19. The 1943 Andrews directory names Gernhardt. The transfer date and any intervening title remain open. Potential sources include the [City Hall Real Estate Sales Ledger](https://legacy.sfgenealogy.org/sf/sfranlib.htm) for lot 8A and the grantor–grantee indexes under Mayerson and Gernhardt. The [city’s online index](https://media.api.sf.gov/documents/ASR_Factsheet_PropertyTransfer_English_2025.pdf) starts in 1990. The [SF History Center](https://sfpl.org/locations/main-library/sf-history-center/how-research-san-francisco-building/whats-not-online) also holds later issues of Edwards Abstracts.
+
+## Outstanding photographic records
+
+The [Samuel Parsons album](https://globusrarebooks.com/books/album-with-19-photos-from-the-collection-of-a-san/) at Globus Rare Books & Archives, item PB61, contains a photograph of the family home numbered 14 Hill Street and an unidentified Tobey & McCullough street view from about the 1880s. The catalog suggests that the street view may look from Valencia along Hill. The image files returned HTTP 403 during inspection. The camera position and the presence of the 15–21 Hill lot are unverified.
