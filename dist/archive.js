@@ -13,7 +13,7 @@ entries.sort((a, b) => a.dataset.date.localeCompare(b.dataset.date));
 
 for (const entry of entries) {
   const date = entry.querySelector('.entry-date');
-  const heading = entry.querySelector('h3, h4, figcaption strong, figcaption');
+  const heading = entry.querySelector('h3, h4, figcaption strong') ?? entry.querySelector('figcaption');
   const decade = Math.floor(Number(entry.dataset.date.slice(0, 4)) / 10) * 10;
   const decadeId = `decade-${decade}`;
 
