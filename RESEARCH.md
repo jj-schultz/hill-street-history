@@ -1,0 +1,13 @@
+# 15–21 Hill Street research goal
+
+Trace the present four-flat building and the land within its 50 × 114 ft lot. Include predecessor buildings and the surrounding street where they explain the site. Exclude the earlier Hill Street address numbered 15 on a different lot.
+
+Pursue a sourced biography for every identifiable owner before 1995 and every identified historical resident. Look for origins, family and household relationships, occupations and employers, moves, military or civic service, published accounts and portraits. Follow individual household members as well as the people named on title. Link each claim to the original record or an archival copy. Match people across records using full names, ages, relatives, addresses and occupations. Keep tentative identifications qualified. Include portraits when the subject can be verified.
+
+Keep three views in the owner-only archive.
+
+- **Chronological feed.** Preserve existing decade and entry bookmarks. Add records in date order and update each decade introduction as the evidence changes the story.
+- **Events and facts.** Tell the story of noteworthy events and discoveries about the property, with descriptions, related images and links to the dated evidence.
+- **Residents.** Lead with the people and families with the longest documented residence. Show the address and documented dates, break up periods where the records show a change in occupant and link to the evidence for each profile. Include verified photos and biographical details as they are found.
+
+Use the timeline’s editorial rules throughout. Mark the present parcel in red with a white halo on each displayed map or geographic image. Use a dashed outline for wider estimates. Show the original source beside the claim, open external sources in a new tab and link to existing displays when they already provide the same context.
