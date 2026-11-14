@@ -59,6 +59,8 @@ thead th { color: var(--accent); font-weight: 650; }
 .gallery-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
 .gallery figure { background: var(--paper-light); border: 1px solid var(--rule); }
 .gallery figure img { aspect-ratio: 4/3; object-fit: contain; background: #e5dccb; }
+.gallery .gallery-wide { grid-column: 1 / -1; scroll-margin-top: 1rem; }
+.gallery .gallery-wide img { aspect-ratio: auto; }
 .gallery figcaption { padding: .75rem; font-size: .82rem; line-height: 1.35; }
 .gallery figcaption span { display: block; margin-top: .25rem; }
 .link-list { grid-column: 2; display: grid; }
