@@ -5,7 +5,7 @@ const notes = [...document.querySelectorAll('[data-context]')];
 const archive = document.querySelector('#archive');
 const sections = new Set(filters.map(filter => filter.dataset.filter));
 
-entries.sort((a, b) => b.dataset.date.localeCompare(a.dataset.date));
+entries.sort((a, b) => a.dataset.date.localeCompare(b.dataset.date));
 archiveEntries.append(...entries);
 
 function showArchive() {
