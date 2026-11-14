@@ -5,15 +5,31 @@ const notes = [...document.querySelectorAll('[data-context]')];
 const categories = new Set(['all', ...entries.map(entry => entry.dataset.kind)]);
 const decadeList = document.querySelector('#decade-links');
 const decadeLinks = new Map();
+const chapters = new Map(
+  [...archiveEntries.querySelectorAll('.archive-decade')].map(chapter => [chapter.id, chapter])
+);
 
 entries.sort((a, b) => a.dataset.date.localeCompare(b.dataset.date));
-archiveEntries.append(...entries);
 
 for (const entry of entries) {
   const date = entry.querySelector('.entry-date');
-  const heading = entry.querySelector('h3, figcaption strong, figcaption');
+  const heading = entry.querySelector('h3, h4, figcaption strong, figcaption');
   const decade = Math.floor(Number(entry.dataset.date.slice(0, 4)) / 10) * 10;
   const decadeId = `decade-${decade}`;
+
+  let chapter = chapters.get(decadeId);
+  if (!chapter) {
+    chapter = document.createElement('section');
+    chapter.className = 'archive-decade';
+    chapter.id = decadeId;
+    const title = document.createElement('h3');
+    title.id = `heading-${decade}`;
+    title.textContent = `${decade}s`;
+    chapter.setAttribute('aria-labelledby', title.id);
+    chapter.append(title);
+    chapters.set(decadeId, chapter);
+  }
+  chapter.append(entry);
 
   if (!entry.id) {
     const slug = (heading?.textContent || entry.dataset.date)
@@ -41,10 +57,11 @@ for (const entry of entries) {
     link.textContent = `${decade}s`;
     item.append(link);
     decadeList.append(item);
-    date.id = decadeId;
     decadeLinks.set(decadeId, link);
   }
 }
+
+archiveEntries.append(...[...chapters.values()].sort((a, b) => a.id.localeCompare(b.id)));
 
 function showArchive() {
   const fragment = location.hash.slice(1);
@@ -52,6 +69,10 @@ function showArchive() {
 
   for (const entry of entries) {
     entry.hidden = category !== 'all' && entry.dataset.kind !== category;
+  }
+
+  for (const chapter of chapters.values()) {
+    chapter.hidden = !chapter.querySelector('article:not([hidden])');
   }
 
   for (const note of notes) {
