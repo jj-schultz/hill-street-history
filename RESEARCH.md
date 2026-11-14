@@ -6,7 +6,7 @@ Identify residents of the property through the present. For anyone who lived the
 
 Pursue a sourced biography for every identifiable owner before 1995 and every identified historical resident, subject to the name-only rule above. Look for origins, family and household relationships, occupations and employers, moves, military or civic service, published accounts and portraits. Follow individual household members as well as the people named on title. Link each claim to the original record or an archival copy. Match people across records using full names, ages, relatives, addresses and occupations. Keep tentative identifications qualified. Include portraits when the subject can be verified.
 
-Keep three views in the owner-only archive. Use the same 15–21 Hill Street title and July 17, 1974 assessor photograph in the header of each view.
+Use the exact website name “15-21 Hill St. History” in the masthead, footer, browser titles and Sites project title. Keep three views in the owner-only website. Use the same 15–21 Hill Street address and July 17, 1974 assessor photograph in the header of each view.
 
 Show the three primary links in the shared header as prominent, text-labeled buttons or tabs. Keep the order Events, Residents, Chronological feed, with Events at the main URL and all existing bookmarks preserved. Make the links easy to find on phones and desktops, with clear contrast, spacing, a distinct current-view state, visible keyboard focus and comfortable tap targets.
 
@@ -29,3 +29,7 @@ The 1935 assessor book names Samuel and Rose Mayerson for former lot 3617/8A. Th
 ## Outstanding photographic records
 
 The [Samuel Parsons album](https://globusrarebooks.com/books/album-with-19-photos-from-the-collection-of-a-san/) at Globus Rare Books & Archives, item PB61, contains a photograph of the family home numbered 14 Hill Street and an unidentified Tobey & McCullough street view from about the 1880s. The catalog suggests that the street view may look from Valencia along Hill. The image files returned HTTP 403 during inspection. The camera position and the presence of the 15–21 Hill lot are unverified.
+
+## Outstanding biographical records
+
+The [1941 directory](https://www.library.sfgenealogy.org/directory/san-francisco-county-directory/1941/1941_916.pdf) lists a Samuel Mayerson on 29th Avenue. The [1944 directory](https://library.sfgenealogy.org/directory/san-francisco-county-directory/1944/1944_1021.pdf) lists two men as Samuel Mayerson, at different addresses. Samuel’s first address after Hill Street is unverified. Anne Mayerson’s birth record remains open. The [August 22, 1908 Manhattan birth certificate for Annie Meyerson](https://a860-historicalvitalrecords.nyc.gov/view/2050832) names Max and Bella as her parents and belongs to another household.
