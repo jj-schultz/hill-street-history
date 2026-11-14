@@ -2,7 +2,9 @@
 
 Trace the present four-flat building and the land within its 50 × 114 ft lot. Include predecessor buildings and the surrounding street where they explain the site. Exclude the earlier Hill Street address numbered 15 on a different lot.
 
-Pursue a sourced biography for every identifiable owner before 1995 and every identified historical resident. Look for origins, family and household relationships, occupations and employers, moves, military or civic service, published accounts and portraits. Follow individual household members as well as the people named on title. Link each claim to the original record or an archival copy. Match people across records using full names, ages, relatives, addresses and occupations. Keep tentative identifications qualified. Include portraits when the subject can be verified.
+Identify residents of the property through the present. For anyone who lived there after 2000, including the present residents, list their name only. Skip in-depth research, biographical details and portraits for those people. A title record establishes ownership. Use evidence of residence to identify residents.
+
+Pursue a sourced biography for every identifiable owner before 1995 and every identified historical resident, subject to the name-only rule above. Look for origins, family and household relationships, occupations and employers, moves, military or civic service, published accounts and portraits. Follow individual household members as well as the people named on title. Link each claim to the original record or an archival copy. Match people across records using full names, ages, relatives, addresses and occupations. Keep tentative identifications qualified. Include portraits when the subject can be verified.
 
 Keep three views in the owner-only archive. Use the same 15–21 Hill Street title and July 17, 1974 assessor photograph in the header of each view.
 
@@ -17,3 +19,7 @@ Write each Chronological feed entry title as an action or an active statement th
 Use the timeline’s editorial rules throughout. Mark the present parcel in red with a white halo on each displayed map or geographic image. Use a dashed outline for wider estimates. Show the original source beside the claim, open external sources in a new tab and link to existing displays when they already provide the same context.
 
 Let the Residents page’s order, dates and breaks convey the documented spans. Omit page-level explanations of sorting or span calculation. Keep short, sourced qualifications on the individual profiles where they help readers interpret an address or date. Across the archive, omit explanations of display mechanics that the content already makes clear.
+
+## Outstanding ownership records
+
+The 1935 assessor book names Samuel and Rose Mayerson for former lot 3617/8A. The April 1940 census lists Samuel as a renter at No. 19. The 1943 Andrews directory names Gernhardt. The transfer date and any intervening title remain open. Potential sources include the [City Hall Real Estate Sales Ledger](https://legacy.sfgenealogy.org/sf/sfranlib.htm) for lot 8A and the grantor–grantee indexes under Mayerson and Gernhardt. The [city’s online index](https://media.api.sf.gov/documents/ASR_Factsheet_PropertyTransfer_English_2025.pdf) starts in 1990. The [SF History Center](https://sfpl.org/locations/main-library/sf-history-center/how-research-san-francisco-building/whats-not-online) also holds later issues of Edwards Abstracts.
