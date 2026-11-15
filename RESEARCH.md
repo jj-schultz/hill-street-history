@@ -172,6 +172,12 @@ The [1958 alphabetical directory](https://ldsgenealogy.com/CA/books/Polks-San-Fr
 
 
 
+### Edith E. Foley at No. 17
+
+The [1966 alphabetical directory](https://ldsgenealogy.com/CA/books/Polks-San-Francisco-San-Francisco-County-Calif-city-directory-1966-part-296.htm) places Edith E. Foley at No. 17 and already lists her as a press feeder. The transcription renders the employer Raynard Press. The [1972 alphabetical directory](https://library.sfgenealogy.org/directory/san-francisco-county-directory/1972/1972_631.pdf) gives Reynard Press and the same address and occupation.
+
+One candidate in the [California Death Index](https://californiadeathrecords.com/death/edith_foley_born_1906_died_1974_4451314) was born June 12, 1906 in California and died January 5, 1974 in Contra Costa County. The [Holy Cross Cemetery record](https://holycrosscemeteries.discovereverafter.com/profile/17496745) lists an Edith Foley interred at Colma on January 8, 1974, in the mausoleum, row 15, space 6724. The cemetery record gives no birth or death date, and the matching name and dates support linking the death and burial. A [secondary cemetery index](https://peoplelegacy.com/burial-records/edith/foley/) names an Edith Giusti Foley, 1906–1974, at the same cemetery. The sources reviewed give no direct link from the Hill Street resident to that burial or to Harry Giusti of No. 19. A funeral notice for January 5–8, 1974, a marker inscription, or the death certificate could resolve the identity and family relationships.
+
 ## Hill and Valencia cultural history
 
 Look for filmed scenes, music videos, sound recordings, performances, exhibitions and public art on Hill and the adjoining blocks. Record the original venue address, the date of the activity or release, and whether the source establishes a shoot, a released scene, an advertised program or an event that took place. Link to the original video, recording, photograph or program where available.
