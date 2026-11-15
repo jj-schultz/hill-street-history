@@ -98,34 +98,6 @@ function scheduleDecadeUpdate() {
 }
 
 const cultureBookmarks = new Set([
-  'entry-artists-television-access-valencia',
-  'entry-atmosphere-films-at-viracocha',
-  'entry-captured-accidents-valencia-street-live',
-  'entry-chuck-prophet-live-at-make-out-room',
-  'entry-con-brio-films-at-viracocha',
-  'entry-crackers-at-la-rondalla',
-  'entry-devs-at-21st-and-san-carlos',
-  'entry-erin-brazill-films-at-viracocha',
-  'entry-forever-drag-at-22nd-and-valencia',
-  'entry-hbo-looking-valencia',
-  'entry-ill-be-around-at-artists-television-access',
-  'entry-it-came-from-aquarius-records',
-  'entry-live-at-radio-valencia',
-  'entry-madeline-tasquin-live-at-viracocha',
-  'entry-new-mission-opening-night',
-  'entry-new-monsoon-at-12-galaxies',
-  'entry-noh-mercy-at-992-valencia',
-  'entry-old-wives-tales-valencia',
-  'entry-shit-and-champagne-on-mission',
-  'entry-sony-balls-at-hill-and-sanchez',
-  'entry-susan-cervantes-coffee-dons-mural',
-  'entry-tales-of-the-city-valencia',
-  'entry-the-invite-at-make-out-room',
-  'entry-tom-heyman-the-mission-is-on-fire',
-  'entry-valencia-tool-and-die',
-  'entry-wolf-larsen-films-at-viracocha',
-  'entry-writers-with-drinks-at-make-out-room',
-  'entry-york-street-collective-at-lucca-ravioli',
 ]);
 
 function showArchive() {
