@@ -17,7 +17,7 @@ While this research goal is actively working, publish verified additions to the 
 
 Use the exact website name “15-21 Hill St. History” in the masthead, footer, browser titles and Sites project title. Keep access owner-only.
 
-**Homepage.** Use “history of the land, the people, and the building” as the headline. Feature the July 17, 1974 assessor photograph from About and link it to the 1975 Hibernia Bank demolition hearing in the Feed. Repeat the masthead link order under the feature and list the Events stories immediately below that row.
+**Homepage.** Use “history of the land, the people, and the building” as the headline. Feature the July 17, 1974 assessor photograph from About and link it to the 1975 Hibernia Bank demolition hearing in the Feed. Put Feed, Residents, Culture, Trivia, and About in the row under the feature. List the Events stories immediately below that row.
 
 **Navigation.** Use Home, Feed, Residents, Culture, Trivia, and About in that order. Home is the default landing page and the Feed lives at `feed.html`. Keep redirects for the original Feed bookmarks on the root and `index.html`. Redirect the old Events page to the Events section on Home, preserving links to event stories and cultural stories. Keep navigation easy to use on phones and desktops, with clear contrast, spacing, a distinct current view, visible keyboard focus and comfortable tap targets. Position the Feed’s Explore sidebar and bookmarked destinations below the sticky masthead. Preserve Explore on the archive views, including Top linking to the current page’s `#top`, the current-view indication with `aria-current="page"`, and the Feed’s decade shortcuts.
 

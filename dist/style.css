@@ -46,7 +46,7 @@ main { max-width: 1276px; margin: auto; padding: 0 clamp(1.2rem, 5vw, 3.75rem); 
 .home-feature figcaption h2 { margin: .33em 0 .2em; font-size: clamp(1.65rem, 3.3vw, 3rem); line-height: 1.03; }
 .home-feature figcaption p { margin: 0; color: var(--muted); font-size: clamp(.88rem, 1.36vw, 1.2rem); }
 .home-feature figcaption p a { color: inherit; }
-.home-paths { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 2rem 0 2.6rem; }
+.home-paths { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 2rem 0 2.6rem; }
 .home-paths > div { min-width: 0; padding-inline: clamp(.75rem, 2vw, 2rem); }
 .home-paths > div:first-child { padding-left: 0; }
 .home-paths > div:last-child { padding-right: 0; }
