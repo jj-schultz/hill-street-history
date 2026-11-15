@@ -146,6 +146,7 @@ h3, h4 { font-size: 1.68rem; line-height: 1.12; margin: 0 0 .5rem; }
 .entry-date { font-size: .77rem; font-weight: 650; padding-top: .25rem; }
 .archive-entry.records, .archive-entry.gallery { padding-bottom: 1.25rem; }
 .archive-entry :is(h3, h4):only-child { margin-bottom: 0; }
+.entry-body h5 { font-family: var(--serif); font-size: 1.25rem; font-weight: 500; line-height: 1.2; margin: 1.5rem 0 .5rem; }
 .entry-body > :last-child { margin-bottom: 0; }
 .sources { display: flex; flex-wrap: wrap; gap: .15rem .85rem; font-size: .81rem; }
 .households { display: grid; grid-template-columns: 3.25rem 1fr; margin: 1rem 0; gap: .65rem .5rem; }
