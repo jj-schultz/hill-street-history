@@ -138,7 +138,7 @@ h2 { font-size: clamp(2.35rem, 4.2vw, 4rem); letter-spacing: -.04em; line-height
 h3, h4 { font-size: 1.68rem; line-height: 1.12; margin: 0 0 .5rem; }
 .archive-decade + .archive-decade { margin-top: 1.5rem; border-top: 1px solid var(--rule); padding-top: 2rem; }
 .decade-intro { margin-bottom: .65rem; }
-.decade-label { color: var(--accent); font-size: .8rem; font-weight: 650; margin-bottom: .35rem; }
+.decade-label { color: var(--accent); font-family: var(--serif); font-size: clamp(2.2rem, 5vw, 3.8rem); font-weight: 500; line-height: 1; letter-spacing: -.045em; margin-bottom: .35rem; }
 .decade-intro h3 { font-size: clamp(1.9rem, 3vw, 2.65rem); line-height: 1.03; }
 .decade-intro > p:last-child { margin: .65rem 0 1rem; max-width: 61ch; }
 .archive-entry { display: grid; grid-template-columns: minmax(7rem,.4fr) minmax(0,1.6fr); gap: 1rem; padding: 1.25rem 0 1rem; border-bottom: 1px solid var(--rule); }
