@@ -167,6 +167,43 @@ A [percussionist’s June 2010 recollection](https://rumbainstruments.blogspot.c
 
 The [city planning record](https://commissions.sfplanning.org/cpcdra/DRA-0291.pdf) ties 1 Hill Street to 1050–1058 Valencia. [Film Camp lists Valencia Studios at 1 Hill](https://film.camp/san-francisco/filmmaking-classes) and [advertises a fall 2026 term](https://film.camp/enroll). The studio’s [production listing](https://www.peerspace.com/ca/pages/listings/5cec88abd40c58001ca556f4) shows the working space. Named films made there remain to be identified.
 
+### Videos filmed at Viracocha
+
+At 998 Valencia, the former antique shop and basement venue also served as a film location. [The venue’s production gallery](https://www.masintindesign.com/videos) provides the location and embeds. [KQED’s July 2015 venue profile](https://www.kqed.org/arts/10812980/viracocha-mission-district-music-venue-to-close) includes Pete Lee’s images and connects the venue to videos by Wolf Larsen, Atmosphere and Con Brio. Use the date on the premiere or release when an exact shoot date is missing.
+
+- **Wolf Larsen, “If I Be Wrong.”** [The NPR premiere](https://www.npr.org/sections/allsongs/2012/08/06/158207503/first-watch-wolf-larsen-if-i-be-wrong) is dated August 8, 2012. In their firsthand accounts, Sarah Ramey places three overnight sessions at Viracocha, and director Pete Lee describes an additional shoot with Ramey in Washington, D.C. The [official August 13 YouTube upload](https://www.youtube.com/watch?v=0USk05JUBi4) identifies dancer Shawnrey Notto. [Lee’s Vimeo notes](https://vimeo.com/channels/639972) credit cinematographer Tupac Mauricio Saavedra.
+- **Erin Brazill and the Brazillionaires, “Theories About You.”** In the [April 2014 Noe Valley Voice, printed p. 14](https://www.noevalleyvoice.com/2014/April/201404.pdf#page=14), Corrie Anders identifies Nelsen Brazill as the filmmaker and specifies the basement. [The band’s release page](https://erinbrazillandthebrazillionaires.bandcamp.com/track/theories-about-you) dates the song recording release to September 29, 2012, and links Vimeo 50722852 and YouTube nB1zpXL8mSU. The production gallery has a different YouTube ID, b5Cs6cS-PDE. The upload dates, playback and relationship among the copies remain unverified.
+- **Atmosphere, “Kanye West.”** [Rhymesayers’ April 14, 2014 premiere announcement](https://rhymesayers.com/blogs/news/watch-atmosphere-s-kanye-west-video) credits Pete Lee. [Lee’s reel](https://www.peteshotthat.com/reel-old) lists [his Vimeo copy](https://vimeo.com/91651414). The gallery and KQED identify the official YouTube copy using the same ID, 3JrDVPsVbVA. The full shot-by-shot location breakdown remains open.
+- **Con Brio, “Never Be the Same.”** [The band’s July 10, 2014 upload](https://www.youtube.com/watch?v=4-MNi7jwphI) gives the venue, lineup, camera and live sound credits. [The February 2015 EP](https://conbrio.bandcamp.com/album/kiss-the-sun) credits Faultline Studios and Mothership Studios. Keep the live version and studio recording separate.
+
+The production gallery also indexes the following clips. Descriptive names below follow its labels. Titles, dates, playback and which rooms appear need individual verification.
+
+| Gallery credit | Embedded ID |
+| --- | --- |
+| Kyle M. Terrizzi, also listed as M. the Heir Apparent | YouTube i0OxMKnZ2tM |
+| Buxter Hoot’n | YouTube QpHHJ_Yfl5Q |
+| North Sky Cello Ensemble | YouTube 3K5sgIsqQjU |
+| CopperWire | YouTube 0WmKvebPLHE and wBo-TBzc1mA |
+| Justine Lucas and Jonah Udall | YouTube HGvTzMn7ReA |
+| Entry for the Sigur Rós Mystery Film Experiment | Vimeo 49095953 |
+| Zion I & the Grouch | Vimeo 22042679 |
+| BAMM.tv Proving Grounds, Megan Keely | YouTube wGmIkieKczs |
+| BAMM.tv Proving Grounds, Whiskerman | YouTube 8bJ1EnDVePE |
+| BAMM.tv Proving Grounds, Tumbleweed Wanderers | YouTube tohH2ZmHYMg |
+| BAMM.tv Proving Grounds, Quinn DeVeaux | YouTube Vum2G44IpAc |
+| BAMM.tv Proving Grounds, French Cassettes | YouTube 51kPZp5vDJE |
+| Binaural micing demonstration | YouTube GEcTQGLWTOA |
+
+The gallery singles out Megan Keely’s “Just Enough Time” as a shoot elsewhere using items from 998 Valencia. [Pete Lee’s credits](https://vimeo.com/channels/639972) list Charlie Getter and Jon Siegel of Viracocha under set construction and materials.
+
+### Readings and murals near Hill
+
+[Philippine American Writers and Artists’ event archive](https://pawainc.com/pawa-events) gives October 11, 2008, at 8:30 p.m. for its seven-reader *Field of Mirrors* program at 1026 Valencia. [The publisher’s book page](https://pawainc.com/publications/field-of-mirrors) gives the anthology’s scope and has an image of the cover. An original recording or photograph of the Ritual reading has yet to surface.
+
+The [SFMTA utility-box list](https://media.api.sf.gov/documents/3.2_SFMTA_Utility_Box_Murals_Project.pdf) assigns Juan Manuel Carmona the box in front of 3295 22nd Street. The [October 20, 2023 Bay Area Reporter eyewitness report](https://www.ebar.com/story/72426/News/News/Restore%20Drag%21%20event%20paints%20a%20queer%20visibility%20message%20in%20the%20Mission%20as%20mural%20is%20restored) shows volunteers and Carmona removing paint and reports the speakers at the event. [Juanita MORE!’s gallery](https://juanitamore.com/mural-project) credits Carmona and Eyelien for the utility box and shows the portrait. The [December 1, 2025](https://media.api.sf.gov/documents/December_1_2025_Minutes_-_Full_Commission_Meeting_Draft_EF9Z3a0.pdf) and [January 5, 2026](https://media.api.sf.gov/documents/January_5_2026_Minutes_-_Full_Commission_Meeting_Draft.pdf) commission minutes approve the designs of [*Dolores* at 1057 Valencia](https://media.api.sf.gov/documents/DOLORES_MURAL_APPLICATION_3_Redacted.pdf) and [*Eyeliner* at 1026 Valencia](https://media.api.sf.gov/documents/RITUAL-COFFEE-MURAL-APPLICATION2.0_Redacted.pdf), respectively. The application schedule for *Eyeliner* predates approval and does not establish installation. The project gallery labels the design 2025. The proposal packets depict the art on the walls in mockups. A dated photograph of either completed wall could establish when the installation was in place.
+
+The [Chronicle’s mural retrospective](https://www.sfgate.com/bayarea/article/When-the-likes-of-R-Crumb-and-Benny-Bufano-11041999.php) places its 1980 photograph of the Horizons Unlimited mural at 22nd and Valencia. [SFMOMA publishes a photograph by Clem Albers from the same date in figure 4](https://www.sfmoma.org/essay/mapping-origins-mural-activism-in-the-mission/) and gives the location as 3001 22nd Street at Folsom, consistent with [Horizons Unlimited’s city registry application](https://www.sf.gov/sites/default/files/2024-08/item_3c._lbr-2019-20-014_horizons_unlimited.pdf). Use the documented Folsom location.
+
 The [Film SF title and location dataset](https://data.sf.gov/Culture-and-Recreation/Film-Locations-in-San-Francisco/yitu-d5am/about_data) was checked as a full export (2,214 rows at review). The closest feature locations were 20 Hill and 1062 Valencia for *Love & Taxes*, and 24 Hill for *Quitters*. The [Jewish Film Institute festival archive](https://jfi.org/programs/jfi-film-archive/love-and-taxes) identifies The Marsh as the location for the scenes of Kornbluth’s solo show. The scene at 20 Hill and the appearance of 15–21 Hill in either feature remain unverified. Look for accessible official copies and compare scenes with the block photographs. The database entry for *Sense8* labels its 22nd Street footage as driving shots and gives no intersection. The 2019 *Tales of the City* row geocode differs from its descriptive location. Use the stated stretch of Valencia between Liberty and 21st.
 
 The [Tubi copy of *Love & Taxes*](https://tubitv.com/movies/520149/love-taxes) plays and shows Kornbluth onstage around the three-and-a-half-minute mark. Further footage review is needed for No. 20. The [Tubi player for *Quitters*](https://tubitv.com/movies/100037563/quitters) stalled at 00:00 when checked. The [official trailer on IMDb](https://www.imdb.com/video/vi1665643545/) plays. Sampled frames did not establish a match to the flats.
