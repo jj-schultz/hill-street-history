@@ -1,9 +1,9 @@
 const archive = document.querySelector('#archive');
 const archiveEntries = document.querySelector('#archive-entries');
 const entries = [...archiveEntries.querySelectorAll('[data-kind]')];
-const notes = [...document.querySelectorAll('[data-context]')];
 const categories = new Set(['all', ...entries.map(entry => entry.dataset.kind)]);
 const decadeList = document.querySelector('#decade-links');
+const decadeNavigation = decadeList.parentElement;
 const decadeLinks = new Map();
 const chapters = new Map(
   [...archiveEntries.querySelectorAll('.archive-decade')].map(chapter => [chapter.id, chapter])
@@ -61,7 +61,41 @@ for (const entry of entries) {
   }
 }
 
-archiveEntries.append(...[...chapters.values()].sort((a, b) => a.id.localeCompare(b.id)));
+const orderedChapters = [...chapters.values()].sort((a, b) => a.id.localeCompare(b.id));
+archiveEntries.append(...orderedChapters);
+
+let currentDecadeLink;
+let decadeUpdateFrame = 0;
+
+function updateCurrentDecade() {
+  decadeUpdateFrame = 0;
+  const topPadding = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop);
+  const readingLine = Math.min(topPadding + 1, window.innerHeight - 1);
+  let currentChapter;
+
+  for (const chapter of orderedChapters) {
+    if (chapter.hidden) continue;
+    if (currentChapter && chapter.getBoundingClientRect().top > readingLine) break;
+    currentChapter = chapter;
+  }
+
+  const nextLink = decadeLinks.get(currentChapter?.id);
+  if (nextLink === currentDecadeLink) return;
+  currentDecadeLink?.removeAttribute('aria-current');
+  currentDecadeLink = nextLink;
+  if (!nextLink) return;
+  nextLink.setAttribute('aria-current', 'location');
+
+  // Scroll the decade column without moving the article the reader is viewing.
+  const rail = decadeNavigation.getBoundingClientRect();
+  const link = nextLink.getBoundingClientRect();
+  if (link.top < rail.top) decadeNavigation.scrollTop += link.top - rail.top;
+  else if (link.bottom > rail.bottom) decadeNavigation.scrollTop += link.bottom - rail.bottom;
+}
+
+function scheduleDecadeUpdate() {
+  if (!decadeUpdateFrame) decadeUpdateFrame = requestAnimationFrame(updateCurrentDecade);
+}
 
 const cultureBookmarks = new Set([
   'entry-artists-television-access-valencia',
@@ -106,22 +140,19 @@ function showArchive() {
     entry.hidden = category !== 'all' && entry.dataset.kind !== category;
   }
 
-  for (const chapter of chapters.values()) {
+  for (const chapter of orderedChapters) {
     chapter.hidden = !chapter.querySelector('article:not([hidden])');
-  }
-
-  for (const note of notes) {
-    note.hidden = category !== 'all' && note.dataset.context !== category;
-  }
-
-  for (const [id, link] of decadeLinks) {
-    if (id === fragment) link.setAttribute('aria-current', 'location');
-    else link.removeAttribute('aria-current');
   }
 
   if (categories.has(fragment)) archive.scrollIntoView();
   else if (fragment) document.getElementById(fragment)?.scrollIntoView();
+  scheduleDecadeUpdate();
 }
 
 window.addEventListener('hashchange', showArchive);
+window.addEventListener('scroll', scheduleDecadeUpdate, { passive: true });
+window.addEventListener('resize', scheduleDecadeUpdate);
+const layoutObserver = new ResizeObserver(scheduleDecadeUpdate);
+layoutObserver.observe(archiveEntries);
+layoutObserver.observe(document.querySelector('.mast'));
 showArchive();
