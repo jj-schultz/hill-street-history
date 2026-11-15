@@ -9,13 +9,15 @@ These two questions supersede the earlier broad research brief. Resident identif
 
 The revised goal resumed November 14, 2026 with 41,371 seconds of prior work recorded in Codex. The owner requested a pause after two additional hours of work. Check the goal's cumulative work time against 48,571 seconds before starting each batch.
 
-## Private site publishing cadence
+## Public site publishing workflow
 
-While this research goal is actively working, publish verified additions to the live owner-only site in small batches. Publish sooner when practical and aim to get each finished batch live within about 30 minutes of verification. Check the live version before publishing so updates preserve the current site and any changes made from another chat. Keep the existing owner-only access.
+The public site is https://hill-street-history.pages.dev/. Its source is the private GitHub repository https://github.com/jj-schultz/hill-street-history, cloned at /Users/jjschultz/src/hill-street-history. Cloudflare Pages watches the repository's main branch and deploys the dist directory when commits are pushed.
+
+While this research goal is actively working, publish verified additions in small batches. Publish sooner when practical and aim to get each finished batch live within about 30 minutes of verification. Before editing, check the working tree and latest remote changes, and preserve work from other chats. Commit the finished changes and push them to origin/main. Verify that Cloudflare completes the deployment and that the public site and affected pages display the changes.
 
 ## Approved website design
 
-Use the exact website name “15-21 Hill St. History” in the masthead, footer, browser titles and Sites project title. Keep access owner-only.
+Use the exact website name “15-21 Hill St. History” in the masthead, footer and browser titles. The site is public.
 
 **Homepage.** Use “history of the land, the people, and the building” as the headline. Feature the July 17, 1974 assessor photograph from About and link it to the 1975 Hibernia Bank demolition hearing in the Feed. Put Feed, Residents, Culture, Trivia, and About in the row under the feature. List the Events stories immediately below that row.
 
