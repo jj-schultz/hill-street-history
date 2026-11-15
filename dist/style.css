@@ -90,13 +90,13 @@ dd { font-size: clamp(1.05rem, 2.1vw, 1.6rem); line-height: 1.2; margin: .3rem 0
   --decade-gap: clamp(.65rem, 3vw, 2.6rem);
   --decade-inset: calc(max(0px, (100vw - var(--content-width)) / 2) + var(--content-gutter));
 }
-.feed-page main { padding-inline-start: calc(var(--content-gutter) + var(--decade-width) + var(--decade-gap)); }
-.feed-page footer { padding-inline-start: calc(var(--decade-inset) + var(--decade-width) + var(--decade-gap)); }
+.feed-page main { padding-inline-end: calc(var(--content-gutter) + var(--decade-width) + var(--decade-gap)); }
+.feed-page footer { padding-inline-end: calc(var(--decade-inset) + var(--decade-width) + var(--decade-gap)); }
 .decade-navigation {
   position: fixed;
   z-index: 1;
   inset-block: calc(var(--mast-height) + .75rem) .75rem;
-  inset-inline-start: var(--decade-inset);
+  inset-inline-end: var(--decade-inset);
   width: var(--decade-width);
   overflow-y: auto;
   overscroll-behavior-y: contain;
@@ -106,14 +106,16 @@ dd { font-size: clamp(1.05rem, 2.1vw, 1.6rem); line-height: 1.2; margin: .3rem 0
 .explore-views { margin-top: 1rem; }
 .entry-date, .gallery figcaption span, footer { color: var(--muted); }
 .decade-links { list-style: none; margin: 0; padding: .1rem .3rem .1rem .1rem; }
+.decade-links li { margin-block-end: 0; }
 .decade-links a {
   display: flex;
   align-items: center;
-  min-height: 1.95rem;
-  padding: .15rem .35rem;
+  min-height: 1.19rem;
+  padding-inline: .35rem;
   border-inline-start: 2px solid transparent;
   font-size: .86rem;
   font-variant-numeric: tabular-nums;
+  line-height: 1.3;
 }
 .decade-links a:focus-visible { outline-offset: -2px; }
 .decade-links a[aria-current="location"] { border-color: var(--accent); background: #eadfd1; font-weight: 700; }
@@ -216,5 +218,5 @@ footer p { margin: 0; }
   :root { --mast-height: 12.5rem; }
   .archive-entry { grid-template-columns: 1fr; gap: .55rem; }
 }
-@media(pointer: coarse) { .decade-links a { min-height: 2.75rem; } }
+@media(pointer: coarse) { .decade-links a { min-height: 1.59rem; } }
 @media(prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
