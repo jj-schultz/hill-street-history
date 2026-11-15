@@ -8,7 +8,7 @@ Pursue a sourced biography for every identifiable owner before 1995 and every id
 
 Use the exact website name “15-21 Hill St. History” in the masthead, footer, browser titles and Sites project title. Keep four views in the owner-only website. Show the property overview, July 17, 1974 assessor photograph and four property facts only on About. Link to the photograph from its dated feed entry.
 
-Show the four primary links in the shared header as prominent, text-labeled buttons or tabs. Keep the order Events, Residents, Chronological Feed, About, with Events at the main URL and all existing bookmarks preserved. Make the links easy to find on phones and desktops, with clear contrast, spacing, a distinct current-view state, visible keyboard focus and comfortable tap targets.
+Show the four primary links in the shared header as prominent, text-labeled buttons or tabs. Keep the order Events, Residents, Chronological Feed, About, with Events at the main URL and all existing bookmarks preserved. Make the links easy to find on phones and desktops, with clear contrast, spacing, a distinct current-view state, visible keyboard focus and comfortable tap targets. Keep the masthead fixed at the top of the viewport while scrolling on every page. Position the feed’s Explore sidebar and bookmarked destinations below the masthead.
 
 Each view also has a section headed “Explore” with five links in this order. Top goes to the current page’s `#top`, followed by Events, Residents, Chronological Feed and About. Highlight the current view and give its link `aria-current="page"`. Keep the masthead navigation, the chronological feed’s decade shortcuts and existing bookmarks.
 

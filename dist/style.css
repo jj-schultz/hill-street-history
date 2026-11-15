@@ -1,5 +1,6 @@
 :root {
   color-scheme: light;
+  --mast-height: 5.25rem;
   --paper: #f5f0e6;
   --paper-light: #faf7f0;
   --ink: #272720;
@@ -10,7 +11,7 @@
   --serif: "Baskerville", "Palatino Linotype", Georgia, serif;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding: 2rem; }
+html { scroll-behavior: smooth; scroll-padding: calc(var(--mast-height) + 2rem) 2rem 2rem; }
 body { margin: 0; color: var(--ink); background: var(--paper); font: 17px/1.58 var(--sans); }
 a { color: var(--accent); text-underline-offset: .2em; }
 a:hover { color: #54251b; }
@@ -19,6 +20,7 @@ figure, dl { margin: 0; }
 p { margin: 0 0 1rem; }
 img { display: block; width: 100%; height: auto; }
 .mast, footer { display: flex; justify-content: space-between; align-items: center; gap: 1.25rem; padding: 1.2rem max(5vw,calc((100vw - 1200px)/2)); border-bottom: 1px solid var(--rule); }
+.mast { position: sticky; top: 0; z-index: 2; background: var(--paper); }
 .wordmark { white-space: nowrap; font-family: var(--serif); font-size: 1.25rem; font-weight: 600; color: var(--ink); text-decoration: none; }
 .wordmark span { margin-right: .3rem; color: var(--accent); }
 .archive-views { display: flex; align-items: stretch; flex-wrap: wrap; gap: .5rem; font-size: .88rem; }
@@ -44,7 +46,7 @@ h1 { font-size: clamp(4.2rem, 9.5vw, 8rem); letter-spacing: -.063em; line-height
 dt { text-transform: uppercase; font-size: .64rem; letter-spacing: .13em; color: var(--muted); }
 dd { font-size: clamp(1.05rem, 2.1vw, 1.6rem); line-height: 1.2; margin: .3rem 0; }
 .archive, .open-research { display: grid; grid-template-columns: minmax(14rem,.7fr) minmax(0,1.8fr); gap: clamp(1.3rem, 4vw, 4rem); border-top: 1px solid var(--rule); padding: clamp(2rem, 4vw, 3.2rem) 0; }
-.archive-heading { position: sticky; top: 1.5rem; align-self: start; }
+.archive-heading { position: sticky; top: calc(var(--mast-height) + 1.5rem); align-self: start; }
 .explore { border-top: 1px solid var(--rule); padding: 1.3rem 0 1.6rem; }
 .explore-views { margin-top: 1rem; }
 .archive-heading > p, .entry-date, .archive-context, .gallery figcaption span, footer { color: var(--muted); }
@@ -116,6 +118,7 @@ li { margin-bottom: .43rem; }
 footer { border-top: 1px solid var(--rule); border-bottom: 0; font-size: .8rem; }
 footer p { margin: 0; }
 @media(max-width: 760px) {
+  :root { --mast-height: 9rem; }
   .mast, footer { align-items: flex-start; flex-wrap: wrap; }
   .archive-views { display: grid; width: 100%; grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .archive-views a { padding-inline: .35rem; }
@@ -129,6 +132,7 @@ footer p { margin: 0; }
   .view-card.has-image { grid-template-columns: 1fr; }
 }
 @media(max-width: 450px) {
+  :root { --mast-height: 12.5rem; }
   .mast .archive-views { grid-template-columns: 1fr 1fr; }
   .archive-entry { grid-template-columns: 1fr; gap: .55rem; }
 }
