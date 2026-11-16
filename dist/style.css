@@ -155,7 +155,7 @@ dd { font-size: clamp(1.05rem, 2.1vw, 1.6rem); line-height: 1.2; margin: .3rem 0
 .feed-page {
   --decade-width: 4.65rem;
   --decade-gap: clamp(.65rem, 3vw, 2.6rem);
-  --decade-inset: calc(max(0px, (100vw - var(--content-width)) / 2) + var(--content-gutter));
+  --decade-inset: 1rem;
 }
 .feed-page main { padding-inline-end: calc(var(--content-gutter) + var(--decade-width) + var(--decade-gap)); }
 .feed-page footer { padding-inline-end: calc(var(--decade-inset) + var(--decade-width) + var(--decade-gap)); }
