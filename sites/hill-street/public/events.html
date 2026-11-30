@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Events moved to Home · 15-21 Hill St. History</title>
+  <script>
+    const cultureBookmarks = new Set([
+      '#valencia-music-and-theater', '#hill-street-on-screen',
+      '#other-filming-near-hill', '#culture-around-hill', '#sunday-streets-at-hill',
+    ]);
+    const bookmark = location.hash;
+    if (cultureBookmarks.has(bookmark)) {
+      location.replace('culture.html' + bookmark);
+    } else {
+      const pageBookmarks = ['', '#top', '#title', '#view-title', '#explore-title'];
+      location.replace('./' + (pageBookmarks.includes(bookmark) ? '#home-events' : bookmark));
+    }
+  </script>
+</head>
+<body>
+  <p><a href="./#home-events">Find Events on the homepage</a></p>
+</body>
+</html>
