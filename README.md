@@ -23,17 +23,16 @@ python3 shared/location-history/build.py <slug>
 
 The output is `sites/<slug>/dist/`. Preview it with a static server to check the six pages and sources. A server with Cloudflare Pages routing also resolves extensionless URLs, redirects, and the custom 404.
 
-## Cloudflare Pages
+## Publish a new property
 
-| Project | Production branch | Build root | Build command | Output | Build watch paths |
-| --- | --- | --- | --- | --- | --- |
-| Hill Street | `main` | Repository root | None | `sites/hill-street/public` | `sites/hill-street/public/*` |
-| New property | `main` | Repository root | `python3 shared/location-history/build.py <slug>` | `sites/<slug>/dist` | `sites/<slug>/site.json`, `sites/<slug>/pages/*`, `sites/<slug>/assets/*`, `sites/<slug>/_redirects`, `shared/location-history/*` |
+Each new property gets a separate Cloudflare Pages Direct Upload project and its own public URL. GitHub Actions builds and publishes the property when its site files change on `main`. [Cloudflare Direct Upload with continuous integration](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/)
 
-Woodcrest uses [GitHub Actions](.github/workflows/deploy-woodcrest.yml) to deploy to its existing Cloudflare Direct Upload project on `main`. Its [publishing notes](sites/woodcrest/README.md) cover triggers and both public URLs.
+1. Create the property’s Pages project and record its project name and production URL. Set up a GitHub environment named `<slug>-production` with a deployment branch rule for `main`. Store the Cloudflare account ID as the environment variable `CLOUDFLARE_ACCOUNT_ID` and a Pages Write token for that account as the environment secret `CLOUDFLARE_API_TOKEN`.
+2. Use [the Woodcrest workflow](.github/workflows/deploy-woodcrest.yml) as the model for `.github/workflows/deploy-<slug>.yml`. Set the project name, environment, production URL, concurrency group, build command, and upload directory for the new property. Keep the `main` push trigger, the `main` guard for manual runs, and Wrangler’s lookup of the Cloudflare production branch. For the shared starter, run `python3 shared/location-history/build.py <slug>` and upload `sites/<slug>/dist/`. For a ready-to-publish static site, upload its `public/`.
+3. Put the workflow file and the actual build inputs in its `push.paths` list. For the shared starter, include `sites/<slug>/site.json`, `sites/<slug>/pages/**`, `sites/<slug>/assets/**`, and `sites/<slug>/_redirects`, plus the builder, stylesheet, and navigation scripts it uses in `shared/location-history/`. For a site with its own builder, watch its source, build script, and public assets. Keep the list limited to deployment inputs so research and unrelated property edits skip the workflow. [GitHub Actions path filters](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#onpushpull_requestpull_request_targetpathspaths-ignore)
+4. After merging the workflow to `main`, verify that GitHub Actions deploys to the property’s Cloudflare production URL. Check its public pages, bookmarked History entries, and representative assets.
 
-Create a separate Pages project for each new property, connect it to this private repository, and apply the matching settings. Enable automatic production deployments. For new projects set automatic preview branches to **None** so draft branches are reviewed locally. The watch paths are relative to the repository and only affect ordinary push-triggered builds. [Cloudflare monorepo setup](https://developers.cloudflare.com/pages/configuration/monorepos/) · [Cloudflare build watch paths](https://developers.cloudflare.com/pages/configuration/build-watch-paths/)
+## Existing deployments
 
-The default Git integration limit is five Pages projects per repository, including Hill Street. At the limit, new properties use their own Direct Upload Pages projects. A GitHub Actions workflow triggered on `main` can select affected property folders, build each one, and run Wrangler with its own project name and output directory. Keep the Cloudflare credentials in GitHub secrets. The existing Pages projects keep their current source connections. [Cloudflare Direct Upload with CI](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/)
-
-For a standalone local property, deploy only its reviewed static output to its Direct Upload project. Use a preview branch first, then upload the same output to the production branch after checking the pages and assets. [Cloudflare Direct Upload](https://developers.cloudflare.com/pages/get-started/direct-upload/)
+- Hill Street uses Cloudflare’s Git integration. It publishes `sites/hill-street/public/` from `main` and watches `sites/hill-street/public/*`. [Cloudflare build watch paths](https://developers.cloudflare.com/pages/configuration/build-watch-paths/)
+- Woodcrest uses GitHub Actions and Cloudflare Direct Upload. Its [publishing notes](sites/woodcrest/README.md) cover the triggers and both of its public URLs.
