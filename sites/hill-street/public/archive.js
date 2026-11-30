@@ -9,8 +9,7 @@ const chapters = new Map(
   [...archiveEntries.querySelectorAll('.archive-decade')].map(chapter => [chapter.id, chapter])
 );
 
-entries.sort((a, b) => a.dataset.date.localeCompare(b.dataset.date));
-
+// Keep the authored reading order when a year-only entry sits beside an exact date.
 for (const entry of entries) {
   const date = entry.querySelector('.entry-date');
   const heading = entry.querySelector('h3, h4, figcaption strong') ?? entry.querySelector('figcaption');
