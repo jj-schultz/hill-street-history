@@ -30,7 +30,7 @@ The output is `sites/<slug>/dist/`. Preview it with a static server to check the
 | Hill Street | `main` | Repository root | None | `sites/hill-street/public` | `sites/hill-street/public/*` |
 | New property | `main` | Repository root | `python3 shared/location-history/build.py <slug>` | `sites/<slug>/dist` | `sites/<slug>/site.json`, `sites/<slug>/pages/*`, `sites/<slug>/assets/*`, `sites/<slug>/_redirects`, `shared/location-history/*` |
 
-Woodcrest uses its existing Cloudflare Direct Upload project. Its [publishing notes](sites/woodcrest/README.md) cover both public URLs.
+Woodcrest uses [GitHub Actions](.github/workflows/deploy-woodcrest.yml) to deploy to its existing Cloudflare Direct Upload project on `main`. Its [publishing notes](sites/woodcrest/README.md) cover triggers and both public URLs.
 
 Create a separate Pages project for each new property, connect it to this private repository, and apply the matching settings. Enable automatic production deployments. For new projects set automatic preview branches to **None** so draft branches are reviewed locally. The watch paths are relative to the repository and only affect ordinary push-triggered builds. [Cloudflare monorepo setup](https://developers.cloudflare.com/pages/configuration/monorepos/) · [Cloudflare build watch paths](https://developers.cloudflare.com/pages/configuration/build-watch-paths/)
 
