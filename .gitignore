@@ -1,5 +1,6 @@
 # Standalone property checkouts have their own delivery workflow.
 /*-history-site/
+/.local/
 /sites/*/dist/
 /sites/*/.build-*/
 __pycache__/
