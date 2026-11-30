@@ -23,6 +23,12 @@ python3 shared/location-history/build.py <slug>
 
 The output is `sites/<slug>/dist/`. Preview it with a static server to check the six pages and sources. A server with Cloudflare Pages routing also resolves extensionless URLs, redirects, and the custom 404.
 
+## Review History before publishing
+
+Before any release that publishes a History page, run the [History narrative review](.agents/skills/history-narrative-review/SKILL.md) on the full page. Check how each entry connects to the one before it. Check dates, claims, and captions against the sources. Check existing bookmarks on the page you will publish.
+
+If `main` triggers the release, finish the review before you push or merge to `main`.
+
 ## Publish a new property
 
 Each new property gets a separate Cloudflare Pages Direct Upload project and its own public URL. GitHub Actions builds and publishes the property when its site files change on `main`. [Cloudflare Direct Upload with continuous integration](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/)
