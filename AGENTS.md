@@ -1,6 +1,14 @@
-# 15–21 Hill Street history archive
+# Location history archives
 
-## Scope and evidence
+- Use `dist/` and the root research files for 15–21 Hill Street. Start a new Git-backed property under `sites/<slug>/` and keep its content, evidence, and research instructions there. See `README.md` for the shared builder and Cloudflare setup.
+- Follow the instructions in the selected property's folder. A standalone checkout keeps its own Git repository and hosting settings.
+- Publish only the selected property's reviewed static output. Keep working notes and unpublished source material outside that output.
+
+## 15–21 Hill Street
+
+The rest of this file applies to Hill Street.
+
+### Scope and evidence
 
 - The subject is the present building at 15–21 Hill Street, San Francisco, and its 50-by-114-foot lot. Follow the land through renumbering and lot changes: the historical No. 15 around 1908 was on different ground.
 - Use the user's current request and any active goal to determine which topics, dates and geographic area to research. An editorial change does not reopen an excluded research branch. Preserve existing material unless the requested work calls for changing it.
@@ -9,7 +17,7 @@
 - Corroborate identities using more than a name, such as an address, relatives, occupation or age. Distinguish ownership from residence and a mortgage from a purchase. Do not present an inferred move-in date, ownership transfer, relationship or death as a documented fact. Label uncertainty, conflicting records and user-directed assumptions.
 - Cite original records or archival copies near the claims they support. Keep source identifiers, relevant dates, map alignment, known gaps and useful unsuccessful searches in the research notes. Do not present an exhaustive search as complete when collections or periods remain unchecked.
 
-## Editorial style
+### Editorial style
 
 - Tell the story of what happened. Lead titles and prose with the person, place or event; put the record type and institution in source links unless they are relevant to the story. Say someone “moved in” or “bought” only when the evidence supports that action, and use exact durations only when established.
 - Group related records into a single coherent event when appropriate, such as a purchase and its financing or a construction contract and completion. Keep independently meaningful events separate. Preserve source links, dates, existing anchors and old bookmarks when entries are merged or moved.
@@ -17,7 +25,7 @@
 - Cultural stories should concern the building's immediate block and its shared corners, as requested. Check both History and Culture for geographic fit. Exclude Viracocha and Artists' Television Access events. Keep the featured Third Eye Blind and Robin Williams stories sourced and link their longer accounts and primary media where available.
 - Use “the building” instead of “the flats” when referring to the building as a whole. Avoid repetitive explanations of how records were created when the people or event can lead the story, but retain source links and qualifications necessary for accuracy.
 
-## Site and navigation
+### Site and navigation
 
 - The site is in `dist/`. Inspect the current files and live site before changing them; preserve existing work and follow the current project publication workflow.
 - Keep the main navigation ordered Home, History, Residents, Culture, Trivia, About. Use “History” for the chronological archive and retain the `/feed` and `/feed.html` redirects in `dist/_redirects` and existing deep links.
@@ -28,7 +36,7 @@
 - Link other identifiable street addresses to Google Maps in a new tab, while leaving 15–21 Hill Street and its individual units unlinked. Verify the locality and historical numbering; label a vicinity link approximate when the exact historical location is uncertain. Preserve story and source links separately.
 - Mark historic maps only as precisely as the evidence allows: use a solid red outline with a contrasting halo for an approximate parcel and a dashed outline for a wider estimate. Explain the mark with the relevant image when needed.
 
-## Verification and delivery
+### Verification and delivery
 
 - Check the changed pages, images, source links, anchors, navigation, responsive layout and keyboard interactions as relevant to the change. Verify that old routes and bookmarks still reach the right content.
 - Before publishing, verify the active deployment and its intended audience rather than relying on historical hosting instructions. After an authorized release, check the affected live routes and assets. Do not publish merely because an old research cadence says to do so; follow the user's current request and goal status.

@@ -1,0 +1,30 @@
+# Location history archives
+
+This private repository supports independent property history sites. The original 15–21 Hill Street archive uses the root `dist/` and the root research files. Its site is [hill-street-history.pages.dev](https://hill-street-history.pages.dev/).
+
+## Start a property
+
+Copy `shared/location-history/starter/` to `sites/<slug>/`. Use a lowercase slug with letters, numbers, and hyphens. Set the site title and description in `site.json`, then add evidence-led content to the six HTML fragments in `pages/`. Put reviewed images and other public files in `assets/`. Use `/assets/` URLs in the pages and place any Cloudflare redirects in the property's `_redirects` file.
+
+Keep the research scope in the property's `AGENTS.md` and working material in `RESEARCH.md` or another location outside the public inputs. The shared builder publishes the HTML pages, shared presentation, approved assets, and redirects. Standalone local checkouts named `*-history-site` have their own source and hosting workflow.
+
+From the repository root, build one property with:
+
+```sh
+python3 shared/location-history/build.py <slug>
+```
+
+The output is `sites/<slug>/dist/`. Preview it with a static server to check the six pages and sources. A server with Cloudflare Pages routing also resolves extensionless URLs, redirects, and the custom 404.
+
+## Cloudflare Pages
+
+| Project | Production branch | Build root | Build command | Output | Build watch paths |
+| --- | --- | --- | --- | --- | --- |
+| Hill Street | `main` | Repository root | None | `dist` | `dist/*` |
+| New property | `main` | Repository root | `python3 shared/location-history/build.py <slug>` | `sites/<slug>/dist` | `sites/<slug>/site.json`, `sites/<slug>/pages/*`, `sites/<slug>/assets/*`, `sites/<slug>/_redirects`, `shared/location-history/*` |
+
+Create a separate Pages project for each new property, connect it to this private repository, and apply the matching settings. Enable automatic production deployments. For new projects set automatic preview branches to **None** so draft branches are reviewed locally. The watch paths are relative to the repository and only affect ordinary push-triggered builds. [Cloudflare monorepo setup](https://developers.cloudflare.com/pages/configuration/monorepos/) · [Cloudflare build watch paths](https://developers.cloudflare.com/pages/configuration/build-watch-paths/)
+
+The default Git integration limit is five Pages projects per repository, including Hill Street. At the limit, new properties use their own Direct Upload Pages projects. A GitHub Actions workflow triggered on `main` can select affected property folders, build each one, and run Wrangler with its own project name and output directory. Keep the Cloudflare credentials in GitHub secrets. The existing Pages projects keep their current source connections. [Cloudflare Direct Upload with CI](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/)
+
+For a standalone local property, deploy only its reviewed static output to its Direct Upload project. Use a preview branch first, then upload the same output to the production branch after checking the pages and assets. [Cloudflare Direct Upload](https://developers.cloudflare.com/pages/get-started/direct-upload/)
