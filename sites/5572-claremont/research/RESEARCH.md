@@ -220,3 +220,10 @@ The 1871 `PART OF RANCHO SAN ANTONIO` catalog result is WashingtonTownship, book
 Read City of Emeryville’s official Spanish/Mexican-era history:1820Peraltagrant,1842division,NorthOaklandinVicente’sportion. Added brief attributed context on Land&place. OaklandPublicLibrary Peralta collection guide identifies original land documents and translations (OHC MSS PERALTA,11folders); useful future route for title research. Calisphere1858map page returned a JavaScript/robot-verification message in web tool; no bypass attempted and no claims taken from unseen map. OPL guide and Emeryville pages are context, not the September1915deed itself.
 
 Ninth-edition full narrative review: all thirteen History entries and captions read in display order. New1857regionalmap opens the archive;1868opening carries the map/creek into letteredblocks. All later joins retained and reread. Distinguished original filing1857,certifiedtranscript1870,laterworkingannotations,andmodernparcel scope. Read all six sitepages, built, checked links/IDs/chronology/images/private-source exclusion. Release verification follows.
+
+
+### Ninth-edition publication verified December 03, 2026 at 12:56 PM Pacific
+
+Cloudflare showed32/32filesuploaded andSuccess. Refreshed liveHistory tothirteenentries; peralta-map-1857 story andbothimagesloaded(naturalwidths2400and1800). Readthelivecaptionanddistinct1857/1870dates. Existingbookmarksretained. This follows the12:52edition within30minutes. Publicoutputcontains32reviewedfiles; originalTIFFexcluded.
+
+Comparedcityfile3187980with11284118:bothSHA256 2bdd873155aa207e529809680b344d8183267c715960cf73f73793c25916f868,2598063bytes. Theyareduplicate21pageTIFFs,notindependentbuildingfiles.
