@@ -1,0 +1,50 @@
+[
+  {
+    "asset": "vanwoert-work-1937.jpg",
+    "source": "https://archive.org/download/polksoaklandcali1937rlpo/page/n880.jpg",
+    "printed_page": 875,
+    "crop": [
+      1311,
+      491,
+      1896,
+      624
+    ],
+    "sha256": "615418202f0ff4e5f22ed5c3ebe204b4cb178b01befa77f3e75f78eb8aa81599",
+    "size": [
+      1100,
+      250
+    ]
+  },
+  {
+    "asset": "vanwoert-household-1939.jpg",
+    "source": "https://archive.org/download/polksoaklandcali1939rlpo/page/n917.jpg",
+    "printed_page": 916,
+    "crop": [
+      805,
+      2224,
+      1390,
+      2308
+    ],
+    "sha256": "2c9ca566e08a8947e6fa1acc34c69c14e1b77dabedfbfb8d2db198e05ef2968b",
+    "size": [
+      1100,
+      158
+    ]
+  },
+  {
+    "asset": "vanwoert-company-1940.jpg",
+    "source": "https://archive.org/download/polksoaklandcali1940rlpo/page/n888.jpg",
+    "printed_page": 885,
+    "crop": [
+      1230,
+      665,
+      1850,
+      785
+    ],
+    "sha256": "3e701f69245d579e854ae6dd99343456d9967bb4092356a1fd070cee4abd376c",
+    "size": [
+      1100,
+      213
+    ]
+  }
+]
