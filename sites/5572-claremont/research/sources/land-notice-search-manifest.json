@@ -1,0 +1,131 @@
+{
+  "retrieved": "2026-12-03",
+  "files": [
+    {
+      "date": "1913-08-28",
+      "url": "https://archive.org/download/oakland-tribune-1913-08-28/oakland-tribune-1913-08-28_djvu.txt",
+      "bytes": 407722,
+      "sha256": "f75c284ecf85500bad3a25a0f8f8682dbc86980c315e9591c61a158b22782e25",
+      "private_cache": ".local/5572-claremont-source-assets/estate-notices-1913/1913-08-28.txt"
+    },
+    {
+      "date": "1913-08-29",
+      "url": "https://archive.org/download/oakland-tribune-1913-08-29/oakland-tribune-1913-08-29_djvu.txt",
+      "bytes": 576285,
+      "sha256": "edafd36398df1f11fd320ae7e7101142784a8f2a92e436cfa8ac199ec00567fe",
+      "private_cache": ".local/5572-claremont-source-assets/estate-notices-1913/1913-08-29.txt"
+    },
+    {
+      "date": "1913-08-22",
+      "url": "https://archive.org/download/oakland-tribune-1913-08-22/oakland-tribune-1913-08-22_djvu.txt",
+      "bytes": 554382,
+      "sha256": "aeb8edbe2947a0cf8eb33f2a5e485a3a6f65e5ecebdc4a8ba55c1d71df0fce73",
+      "private_cache": ".local/5572-claremont-source-assets/estate-notices-1913/1913-08-22.txt"
+    },
+    {
+      "date": "1913-08-23",
+      "url": "https://archive.org/download/oakland-tribune-1913-08-23/oakland-tribune-1913-08-23_djvu.txt",
+      "bytes": 439265,
+      "sha256": "b58f20cccd29c5d3c413d19f4917c105bf42774bd5344607544611071658841a",
+      "private_cache": ".local/5572-claremont-source-assets/estate-notices-1913/1913-08-23.txt"
+    },
+    {
+      "date": "1913-08-21",
+      "url": "https://archive.org/download/oakland-tribune-1913-08-21/oakland-tribune-1913-08-21_djvu.txt",
+      "bytes": 466744,
+      "sha256": "6d44938968653ed51f351538012144532f56573d80a05c92a52263d135a90b02",
+      "private_cache": ".local/5572-claremont-source-assets/estate-notices-1913/1913-08-21.txt"
+    },
+    {
+      "date": "1913-08-20",
+      "url": "https://archive.org/download/oakland-tribune-1913-08-20/oakland-tribune-1913-08-20_djvu.txt",
+      "bytes": 481612,
+      "sha256": "574e0666f2859e3024c3d83567aa7e6fed07c66b4bf1934267973f753694a88f",
+      "private_cache": ".local/5572-claremont-source-assets/estate-notices-1913/1913-08-20.txt"
+    },
+    {
+      "date": "1913-08-18",
+      "url": "https://archive.org/download/oakland-tribune-1913-08-18/oakland-tribune-1913-08-18_djvu.txt",
+      "bytes": 460534,
+      "sha256": "a115081cfcfe8575a8bd40e6ebdd4e004a3f1f281436c2e40d5b036f84063fe3",
+      "private_cache": ".local/5572-claremont-source-assets/estate-notices-1913/1913-08-18.txt"
+    },
+    {
+      "date": "1913-08-30",
+      "url": "https://archive.org/download/oakland-tribune-1913-08-30/oakland-tribune-1913-08-30_djvu.txt",
+      "bytes": 468047,
+      "sha256": "3d6755c3ef3dd51daf8ebe4a6e92328a3e053562c03e192b93da476ab8af7710",
+      "private_cache": ".local/5572-claremont-source-assets/estate-notices-1913/1913-08-30.txt"
+    },
+    {
+      "date": "1913-08-25",
+      "url": "https://archive.org/download/oakland-tribune-1913-08-25/oakland-tribune-1913-08-25_djvu.txt",
+      "bytes": 522018,
+      "sha256": "b8d1ba14aa31c2d70ece04e513b7313c1c82a31c24b12d2d85be6555fa3f8078",
+      "private_cache": ".local/5572-claremont-source-assets/estate-notices-1913/1913-08-25.txt"
+    },
+    {
+      "date": "1913-08-19",
+      "url": "https://archive.org/download/oakland-tribune-1913-08-19/oakland-tribune-1913-08-19_djvu.txt",
+      "bytes": 485496,
+      "sha256": "58f07a1b5e3ebfebd96c22df6a4fed703fff79aa4e801dd647ba25edc874bf2a",
+      "private_cache": ".local/5572-claremont-source-assets/estate-notices-1913/1913-08-19.txt"
+    },
+    {
+      "date": "1913-08-27",
+      "url": "https://archive.org/download/oakland-tribune-1913-08-27/oakland-tribune-1913-08-27_djvu.txt",
+      "bytes": 489860,
+      "sha256": "2d0727d6f8ef4b8d1187db71e030132756f103c717dadf51d9e51fa8a7344a87",
+      "private_cache": ".local/5572-claremont-source-assets/estate-notices-1913/1913-08-27.txt"
+    },
+    {
+      "date": "1913-08-26",
+      "url": "https://archive.org/download/oakland-tribune-1913-08-26/oakland-tribune-1913-08-26_djvu.txt",
+      "bytes": 548733,
+      "sha256": "db782edf2d417e663fbc89c9f88f7da8812456553bd1ea83561946a2f20d4ea9",
+      "private_cache": ".local/5572-claremont-source-assets/estate-notices-1913/1913-08-26.txt"
+    },
+    {
+      "date": "1915-10-10",
+      "url": "https://archive.org/download/oakland-tribune-1915-10-10/oakland-tribune-1915-10-10_djvu.txt",
+      "bytes": 593500,
+      "sha256": "6db0d64fff3b2d6c3108adc0124f52ceb2231583aef72ccf75c31cc9a8ed3d90",
+      "private_cache": ".local/5572-claremont-source-assets/tract-notices-1915/1915-10-10.txt"
+    },
+    {
+      "date": "1915-10-17",
+      "url": "https://archive.org/download/oakland-tribune-1915-10-17/oakland-tribune-1915-10-17_djvu.txt",
+      "bytes": 1051037,
+      "sha256": "2fe460401745a4b1ee9a7797a1541d249dd018fe478bac2e94ee460a0a9e1aa5",
+      "private_cache": ".local/5572-claremont-source-assets/tract-notices-1915/1915-10-17.txt"
+    },
+    {
+      "date": "1915-10-03",
+      "url": "https://archive.org/download/oakland-tribune-1915-10-03/oakland-tribune-1915-10-03_djvu.txt",
+      "bytes": 1073776,
+      "sha256": "4d150749efe5fd47455ece1d7a9b8628d81924c7e26a016bf2cdf1b9831d067b",
+      "private_cache": ".local/5572-claremont-source-assets/tract-notices-1915/1915-10-03.txt"
+    },
+    {
+      "date": "1915-10-24",
+      "url": "https://archive.org/download/oakland-tribune-1915-10-24/oakland-tribune-1915-10-24_djvu.txt",
+      "bytes": 924168,
+      "sha256": "fd1fabdbb8c88f6f7532ed8a2141e99c93b253df3bfb3a2079f580d59d62ecae",
+      "private_cache": ".local/5572-claremont-source-assets/tract-notices-1915/1915-10-24.txt"
+    },
+    {
+      "date": "1915-10-31",
+      "url": "https://archive.org/download/oakland-tribune-1915-10-31/oakland-tribune-1915-10-31_djvu.txt",
+      "bytes": 1159298,
+      "sha256": "95994dfdf060e2b53ed2bc777963941efaeac870a33d730ae404d5fccd423539",
+      "private_cache": ".local/5572-claremont-source-assets/tract-notices-1915/1915-10-31.txt"
+    }
+  ],
+  "result": "No verified estate/deed chain from these OCR searches. OCR failure or nonmatch is not absence proof.",
+  "leads": [
+    "Aug20boardhealthreport namesZephaniahJHatch but supplies no estate/death date proof.",
+    "Aug28societyreport printsAllenF.Hatch, notAllenT; no identity merge.",
+    "Oct24PDF40 printed50 leftedgecutscompanyname/direction; only partialreportread."
+  ],
+  "limits": "Not new public claims; primary clipped sources retained privately."
+}

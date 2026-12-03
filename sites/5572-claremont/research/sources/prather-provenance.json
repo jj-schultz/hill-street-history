@@ -1,0 +1,57 @@
+{
+  "retrieved": "2026-12-03",
+  "records": [
+    {
+      "source_url": "https://archive.org/download/polkhusteddirect00polk/page/n754.jpg",
+      "book": "polkhusteddirect00polk",
+      "year": 1913,
+      "printed_page": 737,
+      "endpoint": 754,
+      "original": "prather-directory-1913-original.jpg",
+      "original_sha256": "6473b22a9bc9cf76da757667b3ed7b4ab3c8bc29c06b38a9e00f17284274a523",
+      "crop_xyxy": [
+        110,
+        2720,
+        1040,
+        2970
+      ],
+      "public_asset": "prather-directory-1913.jpg"
+    },
+    {
+      "source_url": "https://archive.org/download/historyofnewcali00irvi/page/n454.jpg",
+      "book": "historyofnewcali00irvi",
+      "year": 1905,
+      "printed_page": 883,
+      "endpoint": 454,
+      "original": "prather-biography-1905-original.jpg",
+      "original_sha256": "3d6e2b88c612a15b0027366a3c56ee636ed2c1f2cb1c81099f71a08b8465a348",
+      "crop_xyxy": [
+        170,
+        1610,
+        1750,
+        2530
+      ],
+      "public_asset": "prather-biography-1905.jpg"
+    },
+    {
+      "source_url": "https://archive.org/download/historyofnewcali00irvi/page/n455.jpg",
+      "book": "historyofnewcali00irvi",
+      "year": 1905,
+      "printed_page": 884,
+      "endpoint": 455,
+      "original": "prather-election-1905-original.jpg",
+      "original_sha256": "294f5ce9e7933d1f27efaf6dad4070bd0bfbed61ad67a98953f8b905472c97ae",
+      "crop_xyxy": [
+        170,
+        180,
+        1750,
+        505
+      ],
+      "public_asset": "prather-election-1905.jpg"
+    }
+  ],
+  "title_url": "https://archive.org/download/historyofnewcali00irvi/page/n8.jpg",
+  "title_reading": "Volume II, Lewis Publishing Company, 1905",
+  "identity_evidence": "E.C.Prather,C.E.,on1915map;EdwC.Prathercivilengineer1913Oaklanddirectory;EdwardC.PratherAlamedaCountySurveyor1905biography. Initials,professionandlocality agree.",
+  "limits": "Surveyor of subdivision, no house architect or house ownership inference.1902election attributed to1905biography, not independently audited returns."
+}
