@@ -1,0 +1,102 @@
+{
+  "objectIdFieldName": "OBJECTID",
+  "uniqueIdField": {
+    "name": "OBJECTID",
+    "isSystemMaintained": true
+  },
+  "globalIdFieldName": "",
+  "geometryProperties": {
+    "shapeAreaFieldName": "Shape__Area",
+    "shapeLengthFieldName": "Shape__Length",
+    "units": "esriMeters"
+  },
+  "geometryType": "esriGeometryPolygon",
+  "spatialReference": {
+    "wkid": 4326,
+    "latestWkid": 4326
+  },
+  "fields": [
+    {
+      "name": "APN",
+      "type": "esriFieldTypeString",
+      "alias": "APN",
+      "sqlType": "sqlTypeOther",
+      "length": 20,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "SitusAddress",
+      "type": "esriFieldTypeString",
+      "alias": "SitusAddress",
+      "sqlType": "sqlTypeOther",
+      "length": 200,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "BOOK",
+      "type": "esriFieldTypeString",
+      "alias": "BOOK",
+      "sqlType": "sqlTypeOther",
+      "length": 6,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "PAGE",
+      "type": "esriFieldTypeString",
+      "alias": "PAGE",
+      "sqlType": "sqlTypeOther",
+      "length": 5,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "PARCEL",
+      "type": "esriFieldTypeString",
+      "alias": "PARCEL",
+      "sqlType": "sqlTypeOther",
+      "length": 4,
+      "domain": null,
+      "defaultValue": null
+    }
+  ],
+  "features": [
+    {
+      "attributes": {
+        "APN": "14-1258-57",
+        "SitusAddress": "5572 CLAREMONT AVE OAKLAND 94618",
+        "BOOK": "14",
+        "PAGE": "1258",
+        "PARCEL": "57"
+      },
+      "geometry": {
+        "rings": [
+          [
+            [
+              -122.256085085527,
+              37.8440202041681
+            ],
+            [
+              -122.256155789228,
+              37.84393257874
+            ],
+            [
+              -122.256447633898,
+              37.8440804316481
+            ],
+            [
+              -122.256376923908,
+              37.8441680604475
+            ],
+            [
+              -122.256085085527,
+              37.8440202041681
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
