@@ -153,3 +153,18 @@ Ran full History narrative review on eight entries; first1868scene carries Fores
 ### Fifth-edition publication verified at 12:38 PM Pacific
 
 Cloudflare Direct Upload showed20/20uploaded and Success. Reloaded live History, verified eightentries and new1860s navigation; `#vernon-park-1868` shows the new story and its image loaded at natural width2800. Published about8minutes after fourth edition. Prior missed intervals remain documented above. Existing CI credential confirmation remains pending; no expanded access granted.
+
+
+### Directory research and sixth-edition review, December 3
+
+Retrieved Internet Archive/Berkeley Public Library/California Revealed 1917 directory cb_000006 and1918directory cb_000007 metadata and searchable OCR.1917text lists ChasM.Carlos at250GrandAvenue; no independent identity link beyond same name/initials, unpublished.1917Hatch entry is AddieT, widowZepheniahJ, at3135EtonBerkeley; conflicts with AddieAin1915map so no identity claim.1917DavidLGill sales manager NationalBiscuitCo at3210West; not enough to equate with1943DaveLGill.1917FrankWOlson commissionmerchant at41163rd also remains an unconfirmed identity lead.
+
+1918OCR has exact5572Claremont entry underOlson. Downloaded original page https://archive.org/download/cb_000007/page/n814.jpg and visually verified printed page853, heading1918, surnameOlson at top of rightcolumn, entryFrankW,salsn,r5572Claremontav. IApage_numbers.json has inaccurate printedpage mapping1861; use actual visible853. Searchtext/pageindexhOCR maps character4539200toindex814. Source full image saved sources/directory-1918-page853.jpg; publiccrop and1100pxfullpage faithful derivatives. Confirmed crop includes exact entry; caption explains ditto marks. No arrivaldate,ownershiporfirstoccupantclaim.
+
+1925OCR partialdownload timedoutat2.8MB, resumed boundedcurlsuccessfully. No exact5572ClaremontmatchinOCR; this is not evidenceofvacancy. No biographies or contemporary resident names published from modern aggregators.
+
+Full nine-entry History narrative review: retained all eight oldanchors;1916houseaddress carriesinto1918Olson;Olsonentry carriesinto1943Gill;remainingjoinsandcaptionsreread. Read all six builtpages. Caption credits primarydirectorypublisher,repositoryanddigitizationpartner; distinguishes visibleprinted853fromscanindex814. Build andlocalchecks passed; publicationverificationfollows.
+
+### Sixth-edition release verified at 12:43 PM Pacific
+
+Cloudflare reported22/22filesuploaded andSuccess. Refreshed live History; verified Olson1918story, nineentries, retainedbookmarks, andnewcrop loaded atnaturalwidth1110. Live screenshot showednewentry inexpected1910sposition. AllsixpublicroutesandbothnewimageURLsreturnedHTTP200. Publishedfive minutesafterpreviousedition. Earliercadencegapsremainnotedabove;CIcredentialsetupstillpending.
