@@ -1,0 +1,25 @@
+{
+ "spatialReference": {
+  "wkid": 4326,
+  "latestWkid": 4326
+ },
+ "candidates": [
+  {
+   "address": "Shattuck Ave & 59th St, Oakland, California, 94609",
+   "location": {
+    "x": -122.265072987538,
+    "y": 37.844531008901
+   },
+   "score": 100,
+   "attributes": {
+    
+   },
+   "extent": {
+    "xmin": -122.266072987538,
+    "ymin": 37.843531008901,
+    "xmax": -122.264072987538,
+    "ymax": 37.845531008901
+   }
+  }
+ ]
+}

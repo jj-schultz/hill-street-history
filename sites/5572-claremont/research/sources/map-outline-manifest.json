@@ -238,5 +238,35 @@
     ],
     "approximate": true,
     "basis": "Approximate future modern lot using the Forest/Claremont street tie and original block Q geometry"
+  },
+  {
+    "source": "research/sources/public-map-originals/temescal-watershed-2014.png",
+    "output": "assets/temescal-watershed-2014-outlined.svg",
+    "width": 2000,
+    "height": 1295,
+    "points": [
+      [
+        846.8810510032927,
+        758.3228028328158
+      ],
+      [
+        845.9617395258101,
+        759.8465134358266
+      ],
+      [
+        841.9374703179783,
+        757.4224305681419
+      ],
+      [
+        842.8568683287886,
+        755.8986629915889
+      ],
+      [
+        846.8810510032927,
+        758.3228028328158
+      ]
+    ],
+    "approximate": true,
+    "basis": "Approximate modern county lot on the 2014 regional watershed map, aligned to nearby street junctions and checked against the printed scale"
   }
 ]

@@ -1,0 +1,25 @@
+{
+ "spatialReference": {
+  "wkid": 4326,
+  "latestWkid": 4326
+ },
+ "candidates": [
+  {
+   "address": "Claremont Ave & 60th St, Oakland, California, 94618",
+   "location": {
+    "x": -122.254192019931,
+    "y": 37.847052997838
+   },
+   "score": 100,
+   "attributes": {
+    
+   },
+   "extent": {
+    "xmin": -122.255192019931,
+    "ymin": 37.846052997838,
+    "xmax": -122.253192019931,
+    "ymax": 37.848052997838
+   }
+  }
+ ]
+}

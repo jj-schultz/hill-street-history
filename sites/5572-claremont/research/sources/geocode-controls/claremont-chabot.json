@@ -1,0 +1,25 @@
+{
+ "spatialReference": {
+  "wkid": 4326,
+  "latestWkid": 4326
+ },
+ "candidates": [
+  {
+   "address": "Claremont Ave & Chabot Rd, Oakland, California, 94618",
+   "location": {
+    "x": -122.254964999042,
+    "y": 37.846088995154
+   },
+   "score": 100,
+   "attributes": {
+    
+   },
+   "extent": {
+    "xmin": -122.255964999042,
+    "ymin": 37.845088995154,
+    "xmax": -122.253964999042,
+    "ymax": 37.847088995154
+   }
+  }
+ ]
+}

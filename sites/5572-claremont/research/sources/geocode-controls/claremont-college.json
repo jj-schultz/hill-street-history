@@ -1,0 +1,25 @@
+{
+ "spatialReference": {
+  "wkid": 4326,
+  "latestWkid": 4326
+ },
+ "candidates": [
+  {
+   "address": "Claremont Ave & College Ave, Oakland, California, 94618",
+   "location": {
+    "x": -122.252283963492,
+    "y": 37.84939800289
+   },
+   "score": 100,
+   "attributes": {
+    
+   },
+   "extent": {
+    "xmin": -122.253283963492,
+    "ymin": 37.84839800289,
+    "xmax": -122.251283963492,
+    "ymax": 37.85039800289
+   }
+  }
+ ]
+}

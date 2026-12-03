@@ -1,0 +1,25 @@
+{
+ "spatialReference": {
+  "wkid": 4326,
+  "latestWkid": 4326
+ },
+ "candidates": [
+  {
+   "address": "Forest St & Miles Ave, Oakland, California, 94618",
+   "location": {
+    "x": -122.254609019614,
+    "y": 37.843873993421
+   },
+   "score": 100,
+   "attributes": {
+    
+   },
+   "extent": {
+    "xmin": -122.255609019614,
+    "ymin": 37.842873993421,
+    "xmax": -122.253609019614,
+    "ymax": 37.844873993421
+   }
+  }
+ ]
+}

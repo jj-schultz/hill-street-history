@@ -1,0 +1,82 @@
+{
+  "reference_crs": "EPSG:26910",
+  "fit_kind": "similarity, no shear",
+  "control_names": [
+    "claremont-college",
+    "forest-claremont"
+  ],
+  "control_image_pixels": [
+    [
+      896.0,
+      665.0
+    ],
+    [
+      846.0,
+      747.5
+    ]
+  ],
+  "world_to_image_linear": [
+    [
+      0.15414908752448342,
+      -0.002833658412922209
+    ],
+    [
+      -0.002833658412922209,
+      -0.15414908752448342
+    ]
+  ],
+  "offset": [
+    -74447.53228350298,
+    648055.6428667621
+  ],
+  "pixels_per_meter": 0.15417513030522134,
+  "predicted_independent_controls": {
+    "alcatraz-telegraph": [
+      784.0716665215004,
+      654.328046865412
+    ],
+    "alcatraz-college": [
+      892.5407519855507,
+      633.1762559466297
+    ],
+    "ashby-telegraph": [
+      792.4143908111437,
+      551.6064568707952
+    ],
+    "ashby-college": [
+      882.1232344340824,
+      534.5755154751241
+    ]
+  },
+  "parcel_pixels": [
+    [
+      846.8810510032927,
+      758.3228028328158
+    ],
+    [
+      845.9617395258101,
+      759.8465134358266
+    ],
+    [
+      841.9374703179783,
+      757.4224305681419
+    ],
+    [
+      842.8568683287886,
+      755.8986629915889
+    ],
+    [
+      846.8810510032927,
+      758.3228028328158
+    ]
+  ],
+  "accepted": true,
+  "acceptance_scope": "Approximate orientation only, not a surveyed or orthorectified parcel position.",
+  "validation": {
+    "local_street_controls": "Claremont/College Y junction and Forest/Claremont intersection, identified on the isolated gray street vectors rather than drainage lines.",
+    "scale_check": "154.175 pixels per 1000 meters, consistent with the printed approximately 154-pixel 1000-meter scale bar.",
+    "independent_check": "Alcatraz and Ashby intersections are in the expected surrounding street grid but show several pixels of cartographic and picking discrepancy. Do not infer parcel-level positional accuracy from this regional map.",
+    "topology_check": "Lot lies east of Claremont, south of Forest, north of the freeway.",
+    "limits": "Two controls determine the similarity model; no independent parcel accuracy is established. Regional source is generalized and the red lot is an orientation overlay."
+  }
+}
