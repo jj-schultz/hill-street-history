@@ -141,3 +141,15 @@ Added September27,1915 conveyance and November9,1915 subdivision entries using t
 Cloudflare dashboard reported Success. Live History refreshed to seven entries; `#claremont-oaks-1915` resolves and displays the correct story. Browser verified all three subdivision PNGs loaded (natural widths1500,2400,1800). All six public pages and all four new images (including1950 house map) returned HTTP200. Reviewed whole History and all six pages before release; build and local link/anchor/chronology/image checks passed; private source files excluded. This edition follows the third edition by about five minutes. The earlier source-tool stall still means the requested uninterrupted30-minute cadence has not been achieved.
 
 Research notes and source documents remain outside dist/. No new Cloudflare credential granted; CI setup still awaits the prior persistent-access confirmation. Continue using existing authenticated dashboard Direct Upload. Do not repeat the stalled browser download APIs. Download images/PDFs/TIFFs directly without asking, per updated root AGENTS.md.
+
+### Vernon Park original map and fifth-edition review, December 3
+
+Retrieved county catalog query `?documentid=Vernon%20Park`; one result, MiscellaneousMaps, VERNON PARK, book34/page640/sheet1, current document ID691440DA-5B07-C4F3-848A-7F6536100000. Direct bounded curl download saved `sources/vernon-park-map.tif` (10396x7250,400dpi). Catalog and map agree on deed book34/page640. Original drawing title dated April1868, street dedication November10, recorder note November12,1868. BlockQ is beside Telegraph Avenue above First Avenue and left of Forest Street on the scan; creek crosses it. The1915map explicitly locates ClaremontOaks in part of thisblock. No exact5572footprint inferred on1868map. Two signatories visible, EdwardMartin and a second initialed Sutton; no biographies published until corroborated.
+
+Rendered original with sharp failOn:none because TIFF DocumentName metadata includes null-byte warnings; verified readable map, dedication, recording notes and title. Public JPEG is a faithful crop/reduction, without reconstructed labels. Full source remains outside dist/.
+
+Ran full History narrative review on eight entries; first1868scene carries Forest/Hudson streets into1911, and all later joins remain coherent. Reread every paragraph and caption across all six source pages. Build, local links, uniqueIDs, chronology, eight illustrated events, old anchors and private-file exclusion checks passed. Prepared20public-file zip; dashboard upload in progress. Do not call this edition published until Success and live verification.
+
+### Fifth-edition publication verified at 12:38 PM Pacific
+
+Cloudflare Direct Upload showed20/20uploaded and Success. Reloaded live History, verified eightentries and new1860s navigation; `#vernon-park-1868` shows the new story and its image loaded at natural width2800. Published about8minutes after fourth edition. Prior missed intervals remain documented above. Existing CI credential confirmation remains pending; no expanded access granted.
