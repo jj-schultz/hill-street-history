@@ -227,3 +227,18 @@ Ninth-edition full narrative review: all thirteen History entries and captions r
 Cloudflare showed32/32filesuploaded andSuccess. Refreshed liveHistory tothirteenentries; peralta-map-1857 story andbothimagesloaded(naturalwidths2400and1800). Readthelivecaptionanddistinct1857/1870dates. Existingbookmarksretained. This follows the12:52edition within30minutes. Publicoutputcontains32reviewedfiles; originalTIFFexcluded.
 
 Comparedcityfile3187980with11284118:bothSHA256 2bdd873155aa207e529809680b344d8183267c715960cf73f73793c25916f868,2598063bytes. Theyareduplicate21pageTIFFs,notindependentbuildingfiles.
+
+
+### Directory comparison and deed-copy route, December 3, 2026
+
+Archive.org cb_000008 is Polk’s 1921 Oakland directory (Berkeley Public Library / California Revealed). Downloaded and visually read leaf777, printed page815: under OLSON, “Fred W salsn h 5572 Claremont.” This is Fred, not Frank as printed in the 1918 directory. Same surname, middle initial, occupation, and address are not sufficient to merge identities. Published both verbatim names with the uncertainty explicit. Public full-page derivative and crop reviewed against original; no invented biography or continuous-residence claim.
+
+1933 volume polksoaklandcali1933rlpo has misleading metadata date1928 but volume1933. Downloaded leaves563 and562. hOCR page-index offset is one: n562 is printed581 and contains address5572Claremont; n563 is printed582. The first column’s left edge is clipped in the source scan, including the first part of the relevant given name. It reads only a trailing “…k W h5572 Claremont av”; insufficient to publish a full name. Kept as a research lead. Do not use OCR expansion as original-image verification.
+
+County official records instructions state pre-1969 records are not searchable online; 1853–1968 copy requests are mail/in-person. https://www.alamedacountyca.gov/auditor/clerk/opr/opr.htm . Prepared DEED_COPY_REQUEST_DRAFT.txt for Liber2372/page285, September27,1915, based on the plat reference. Draft is private, not sent; no payment or external message. Actual deed still unexamined.
+
+Tenth-edition narrative review: read all fourteen events and captions in sequence, including new1921 event and both joins. The1918 Olson listing carries into1921’s surname/name discrepancy; garage1933 now picks up the1921 address. Existing transitions, chronological dates, all prior anchors, source scopes, and image captions retained. Read all six source pages. Build and output checks follow.
+
+### Tenth-edition publication verified December 3, 2026 at 1:03 PM Pacific
+
+Cloudflare showed 34/34 files uploaded and Success. Refreshed the live History page and read the new olson-1921 story: fourteen entries and the 600px directory crop loaded successfully. Both printed first names and the unresolved identity question appear publicly. Build validated seven output HTML files (six content pages plus404), local links, unique IDs, chronological dates, illustrated entries, and private-source exclusion. This edition follows the12:56PM release within30minutes.
