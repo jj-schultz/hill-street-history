@@ -1,0 +1,21 @@
+# Red outlines on location maps
+
+User rule, December 3, 2026: “For every map that shows the location, show a red outline of the lot or the house on the map.” Saved in root AGENTS.md and persistent preference note. Apply to the selected Claremont site, including geographical aerial views. Never invent a parcel registration or outline a whole subdivision as if it were the current lot.
+
+## Current work
+
+- Modern parcel SVG: source updated to red outline; not yet republished. County APN 14-1258-57 geometry is authoritative for this diagram.
+- New terrain: 2 km USGS 1 m DEM crop successfully retrieved using HTTP ranges. Preview has the county polygon projected to EPSG:26910 in red. `render_terrain.py` reproduces the preview. Not yet in public output.
+- 1950 Sanborn house detail: lot outline can be traced along the map’s property lines, approximately (164,385), (650,376), (650,588), (165,595) in the 1000x1044 public image. Review the tracing at full resolution before publication. The house itself is also identifiable if a footprint outline is clearer.
+- 1950 block excerpt: derive the same polygon through the crop transform, not a separate guess. House detail is IIIF region pct:44,12,18,16 on the full 2400x2820 view, resized to1000. Block excerpt starts at full-view(1090,125), width1110,height1500, resized to1000.
+- 1915 Claremont Oaks: current parcel is part of lot12, not all of lot12. Assessor map confirms its west100ft portion. Candidate approximate outline in the2400x1599 derivative runs (708,181)→(943,181)→(943,274)→(708,274). Check north/south offsets against assessor scan and county polygon before publishing.
+
+## Remaining map inventory
+
+- 1911 Sanborn full sheet and block excerpt: future-lot position needs a documented registration using street corners and the later parcel. Do not infer it from the changing creek bends.
+- 1868 Vernon Park: blockQ relationship is verified by1915plat, but exact modern lot placement has not been registered.
+- 1857 Peralta ranchos full map and Temescal detail: regional only; precise parcel position unresolved. A visible red lot outline will need a defensible registration and probably an inset at this scale.
+- 2014 watershed map: register known street intersections to the modern parcel; add a scaled lot polygon, with an inset if necessary.
+- 1931 and1965 aerials: image centers are indexed near the site, but frame registration remains unresolved. Use multiple stable road intersections and check independent residuals before drawing a small lot outline.
+
+External links to unmodified original documents remain source citations. Preserve original scans privately and generate separate annotated display assets. Update captions to explain red outlines and any approximate alignment. Review the full History page and all six pages before the next publication. Latest verified public edition: December3,1:17PM Pacific; do not claim these drafts are live.

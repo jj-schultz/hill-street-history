@@ -280,3 +280,12 @@ Twelfth-edition narrative review: read all fifteen unchanged History events and 
 ### Twelfth-edition publication verified December 3, 2026 at 1:17 PM Pacific
 
 Cloudflare reported40/40files uploaded andSuccess. Refreshed liveLand&place: Historic aerial surveys heading present;1931image loaded naturalwidth1800and1965image1600 afterscrolling. Captions distinguish October1931flight range, April2015scan, and May14,1965frame date. Publicoutputexcludes rawTIFFs, large sourceJPEG, catalogHTML and research. Full15eventnarrative/page/build/link/bookmark/imagechecks completed beforeupload. Within30minutes of1:07PMedition.
+
+
+### Lidar-derived terrain and new outline rule, December 3, 2026
+
+USGS dynamic elevation query/export calls timed out after bounded25seconds; no rendered image or catalog result derived from them. TNM API1m product query at parcel succeeded; sources/usgs-1m-product-query.json identifies tile USGS_1M_10_x56y419_CA_AlamedaCounty_2021_B21, publicationAugust10,2022, sourceID62f5dedad34eacf53973ab78. Vendor metadata points specifically to CA_AlamedaCo_2_2021 (western Alameda upgrade). Official vendor XML identifies AlamedaCountyLidar2019Upgrade, datesJuly2,2019–July2,2021, publicationDecember22,2021, NV5Geospatial. Do not date the actual terrain solely from project name2021. Saved XML and8.8MB officialtechnicalreport; rendered report printedpage3projectextent, visually read.
+
+Tile full download timed out at83,868,283bytes; ignored .local/.../usgs-alameda-x56y419.tif is incomplete, not a valid archived source. Rasterio HTTP ranges successfully retrieved only the complete2000x2000window aroundparcel into research/sources/usgs-claremont-dem-2km.tif,EPSG26910,1m cells, elevation27.6698–109.9481m acrosswindow. These are modern terrain values over the whole window, not a property survey. Saved rendering parameters, projected county polygon, and reproducible script. Preview uses315°azimuth/45°altitude, verticalexaggeration1, red actualcountyparceloutline, scale500m andgridnorth. No historiccreek orroadinterpretation made.
+
+User required red lot/house outlines on every location map and explicitly requested AGENTS.md remember the rule. Root rule committed/pushed e13f1e7. New terrain preview complies; modern parcelSVG changed tored in source. Full existing-map retrofit is in progress; MAP_OUTLINES.md inventories supported tracings and unresolved registrations. None of this turn’s map drafts have been published yet.

@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+	<idinfo>
+		<citation>
+			<citeinfo>
+				<origin>NV5 Geospatial</origin>
+				<pubdate>20211222</pubdate>
+				<title>Task Name: Alameda County Lidar 2019 Upgrade USGS Contract: G16PC00016, Task Order: 140G00221F0140</title>
+				<geoform>Raster Digital Data</geoform>
+			</citeinfo>
+		</citation>
+		<descript>
+			<abstract>Product: Hydroflattened Digital Elevation Model (DEM) data covering the Alameda County Lidar 2019 Upgrade project area.
+				Geographic Extent: This dataset and derived products encompass an area covering approximately 216 square miles of Alameda County, California.
+				Dataset Description: Lidar flight line swaths were processed to create 789 classified LAS 1.4 files delineated in 3000ft x 3000ft tiles tiles. Each LAS file contains lidar point information, which has been calibrated, controlled, and classified. Class 2 (ground) lidar points in conjunction with the hydro breaklines were used to create 789 1.0 foot hydroflattened raster DEMs delineated in 3000ft x 3000ft tiles tiles. Non-Vegetated Vertical Accuracy (NVA) was assessed using 44 check points located on bare earth in clear, unobstructed areas. Vegetated Vertical Accuracy (VVA) was assessed using 13 check points in Tall Grass, Forest, and Shrub landcover types. Additional products include classified LAS files, intensity images, highest hit surface models, and 3D breaklines of rivers and lakes within the study area.
+				Ground Conditions: Ground condition was free of snow and acquisition occured free of smoke, fog and cloud cover.</abstract>
+			<purpose>The purpose of the lidar data was to produce a high accuracy 3D dataset that meets all necessary standards laid out by the 3D Elevation Program and the Alameda County Lidar 2019 Upgrade contract. The lidar point cloud data were used to create classified lidar LAS files, intensity images, hydroflattened bare earth digital elevation models (DEMs), maximum surface height models (DSMs), 3D waters edge breaklines of rivers and lakes, and 3D bridge breaklines within the study area.</purpose>
+			<supplinf>
+				Raster File Type = TIFF
+				Bit Depth/Pixel Type = 32-bit float
+				Raster Cell Size = 1.0 foot
+				Interpolation or Resampling Technique = Triangulated Irregular Network
+				Required Vertical Accuracy = 19.6 cm NVA
+			</supplinf>
+		</descript>
+		<timeperd>
+			<timeinfo>
+				<rngdates>
+					<begdate>20190702</begdate>
+					<enddate>20210702</enddate>
+				</rngdates>
+			</timeinfo>
+			<current>ground condition</current>
+		</timeperd>
+		<status>
+			<progress>Complete</progress>
+			<update>None planned</update>
+		</status>
+		<spdom>
+			<bounding>
+				<westbc>-122.348406</westbc>
+				<eastbc>-121.889183</eastbc>
+				<northbc>37.878677</northbc>
+				<southbc>37.442001</southbc>
+			</bounding>
+			<lboundng>
+				<leftbc>6028173.329688</leftbc>
+				<rightbc>6158411.468112</rightbc>
+				<topbc>2145418.677577</topbc>
+				<bottombc>1988646.002799</bottombc>
+			</lboundng>
+		</spdom>
+		<keywords>
+			<theme>
+				<themekt>none</themekt>
+				<themekey>model</themekey>
+				<themekey>Raster</themekey>
+				<themekey>DEM</themekey>
+				<themekey>Bare Earth</themekey>
+				<themekey>remote sensing</themekey>
+				<themekey>Elevation data</themekey>
+				<themekey>Lidar</themekey>
+			</theme>
+			<place>
+				<placekt>none</placekt>
+				<placekey>California</placekey>
+			</place>
+		</keywords>
+		<accconst>No restrictions apply to these data.</accconst>
+		<useconst>None. However, users should be aware that temporal changes may have occurred since this dataset was collected and that some parts of these data may no longer represent actual surface conditions. Users should not use these data for critical applications without a full awareness of its limitations. Acknowledgment of the U.S. Geological Survey would be appreciated for products derived from these data.</useconst>
+	</idinfo>
+	<dataqual>
+		<logic>DEM files were tested by NV5 Geospatial for vertical accuracy. All data is seamless from one tile to the next, no gaps or no data areas.</logic>
+		<complete>A visual qualitative assessment was performed to ensure data completeness. No void areas or missing data exist. The raw point cloud is of good quality and data passes Non-Vegetated Vertical Accuracy specifications.</complete>
+		<posacc>
+			<vertacc>
+				<vertaccr>This data set was produced to meet ASPRS Positional Accuracy Standard for Digital Geospatial Data (2014) for a 10-cm RMSEz Vertical Accuracy Class. The specifications require that classified Non-vegetated Vertical Accuracy (NVA) be computed from the derived DEMs. The NVA was tested with 44 independent check points located in open terrain and distributed throughout the project as feasible. These check points were not used in the calibration or post processing of the lidar point cloud data. Specifications for this project require that the NVA be 0.196 meters or better AccuracyZ at 95% confidence level. Vegetated Vertical Accuracy (VVA) is also to be computed from the derived DEMS. The VVA was tested with 13 check points in Tall Grass, Forest, and Shrub land cover types. These check points were also withheld from the calibration and post processing of the lidar point cloud data and distributed throughout the project area as feasible. Specifications for this project require that the VVA be 0.300 meters or better AccuracyZ at the 95th percentile.</vertaccr>
+				<qvertpa>
+					<vertaccv>0</vertaccv>
+					<vertacce>The 44 independent NVA check points were surveyed using the closed level loop technique. Elevations of the derived bare earth DEMs were compared to the elevation values of the surveyed NVA check points.
+						The RMSE was computed to be 0 meters resulting in an AccuracyZ of 0 meters at the 95% confidence level. NVA AccuracyZ has been tested and meets the required 0.196 meter NVA at 95% confidence level using (RMSEz * 1.9600) for the derived bare earth DEMs as defined by the National Standards for Spatial Data Accuracy (NSSDA) and herein reported using National Digital Elevation Program (NDEP)/ASPRS Guidelines.</vertacce>
+				</qvertpa>
+				<qvertpa>
+					<vertaccv>0</vertaccv>
+					<vertacce>The 13 VVA check points were surveyed using the closed level loop technique. Elevations for these points were compared to the elevations of the derived bare earth DEMs resulting in an AccuracyZ of 0 meters at the 95th percentile. AccuracyZ has been tested on the derived bare earth DEMs and meets the required 0.300 meter VVA using the 95th percentile of the absolute value of all vertical errors in all combined vegetation classes as defined by the National Standards for Spatial Data Accuracy (NSSDA); and herein reported using National Digital Elevation Program (NDEP)/ASPRS Guidelines.</vertacce>
+				</qvertpa>
+			</vertacc>
+		</posacc>
+		<lineage>
+			<procstep>
+				<procdesc>Lidar Pre-Processing:
+					1. Review flight lines and data to ensure complete coverage of the study area and positional accuracy of the laser points.
+					2. Resolve kinematic corrections for aircraft position data using kinematic aircraft GPS and static ground GPS data.
+					3. Develop a smoothed best estimate of trajectory (SBET) file that blends post-processed aircraft position with sensor head position and attitude recorded throughout the survey.
+					4. Calculate laser point position by associating SBET position to each laser point return time, scan angle, intensity, etc. Create raw laser point cloud data for the entire survey in *.las format. Convert data to orthometric elevations by applying a Geoid 18 correction.
+					5. Import raw laser points into manageable blocks to perform manual relative accuracy calibration and filter erroneous points. Classify ground points for individual flight lines.
+					6. Using ground classified points per each flight line, test the relative accuracy. Perform automated line-to-line calibrations for system attitude parameters (pitch, roll, heading), mirror flex (scale) and GPS/IMU drift. Calculate calibrations on ground classified points from paired flight lines and apply results to all points in a flight line. Use every flight line for relative accuracy calibration.
+					7. Adjust the point cloud by comparing ground classified points to supplemental ground control points.</procdesc>
+				<srcused>Alameda County Lidar 2019 Upgrade Ground Control</srcused>
+				<procdate>20211222</procdate>
+			</procstep>
+			<procstep>
+				<procdesc>Lidar Post-Processing:
+					1. Classify data to ground and other client designated classifications using proprietary classification algorithms.
+					2. Manually QC data classification
+					3. After completion of classification and final QC approval, calculate final NVA, VVA, and density information for the project using ground control quality check points.</procdesc>
+				<procdate>20211222</procdate>
+			</procstep>
+			<procstep>
+				<procdesc>Hydroflattened breaklines and hydroflattened DEM creation: Water boundary polygons were developed using an algorithm which weights lidar-derived slopes, intensities, and return densities to detect the water's edge. The water's edge was then manually reviewed and edited as necessary. Elevations were assigned to the water’s edge through neighborhood statistics identifying the lowest lidar return from the water surface. Lakes were assigned a consistent elevation for an entire polygon while rivers were assigned consistent elevations on opposing banks and smoothed to ensure downstream flow through the entire river channel. These breaklines were incorporated into the hydroflattened DEM by enforcing triangle edges (adjacent to the breakline) to the elevation values derived from the breakline. This implementation corrected interpolation along the hard edge. Breaklines were also used to classify all ground points within the identified water bodies to class 9 (water).</procdesc>
+				<procdate>20211222</procdate>
+			</procstep>
+		</lineage>
+	</dataqual>
+	<spdoinfo>
+		<direct>Raster</direct>
+		<rastinfo>
+			<rasttype>Pixel</rasttype>
+			<rowcount>3000</rowcount>
+			<colcount>3000</colcount>
+		</rastinfo>
+	</spdoinfo>
+	<spref>
+		<horizsys>
+			<planar>
+				<gridsys>
+					<gridsysn>State Plane Coordinate System 1983</gridsysn>
+					<spcs>
+						<spcszone>0403</spcszone>
+						<lambertc>
+							<stdparll>37.06666667</stdparll>
+							<stdparll>38.43333333</stdparll>
+							<longcm>-120.50000000</longcm>
+							<latprjo>36.50000000</latprjo>
+							<feast>6561666.66700000</feast>
+							<fnorth>1640416.66700000</fnorth>
+						</lambertc>
+					</spcs>
+				</gridsys>
+				<planci>
+					<plance>row and column</plance>
+					<coordrep>
+						<absres>1.0</absres>
+						<ordres>1.0</ordres>
+					</coordrep>
+					<plandu>U.S. Feet</plandu>
+				</planci>
+			</planar>
+			<geodetic>
+				<horizdn>North American Datum of 1983 2011</horizdn>
+				<ellips>GRS_1980</ellips>
+				<semiaxis>6378137.0</semiaxis>
+				<denflat>298.257223563</denflat>
+			</geodetic>
+		</horizsys>
+		<vertdef>
+			<altsys>
+				<altdatum>North American Vertical Datum of 1988 Geoid 18</altdatum>
+				<altres>0.01</altres>
+				<altunits>U.S. Feet</altunits>
+				<altenc>Explicit elevation coordinate included with horizontal coordinates</altenc>
+			</altsys>
+		</vertdef>
+	</spref>
+	<metainfo>
+		<metd>20211222</metd>
+		<metrd>20211222</metrd>
+		<metc>
+			<cntinfo>
+				<cntorgp>
+					<cntorg>NV5 Geospatial</cntorg>
+				</cntorgp>
+				<cntaddr>
+					<addrtype>mailing and physical</addrtype>
+					<address>1100 NE Circle Blvd., Suite 126</address>
+					<city>Corvallis</city>
+					<state>OR</state>
+					<postal>97330</postal>
+					<country>USA</country>
+				</cntaddr>
+				<cntvoice>541-752-1204</cntvoice>
+			</cntinfo>
+		</metc>
+		<metstdn>FGDC Content Standard for Digital Geospatial Metadata</metstdn>
+		<metstdv>FGDC-STD-001-1998</metstdv>
+		<metac>None</metac>
+		<metuc>None</metuc>
+		<metsi>
+			<metscs>None</metscs>
+			<metsc>Unclassified</metsc>
+			<metshd>None</metshd>
+		</metsi>
+		<metextns>
+			<onlink>None</onlink>
+			<metprof>None</metprof>
+		</metextns>
+	</metainfo>
+</metadata>
