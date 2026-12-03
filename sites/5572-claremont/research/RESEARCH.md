@@ -205,6 +205,6 @@ The 1917 directory OCR and generated page-number metadata mislabeled the Pfrang 
 
 Eighth-edition narrative review: read every paragraph and caption across all twelve History entries, then all six site pages. Added1933garage after1918; garage application now carries into1943Gill. Added1974–75repair entry after1950map, and revised1975certificate opening to pick up those repair files. Checked application versus completion wording, stamp dates, scan numbers, directory printed page, and stable anchors. Source TIFFs remain outside public output. Build/link/image/chronology checks and release verification follow.
 
-### Eighth-edition release verified December 3 at 12:54 PM Pacific
+### Eighth-edition release verified December 3 at 12:52 PM Pacific
 
-Cloudflare reported 30/30 files uploaded and Success. Live History has twelve entries, a new 1930s decade link, and working garage-1933 and repairs-1974 bookmarks. Both garage images and both repair images loaded at natural width1600. Read the live new stories and checked their distinct 1933,1974,and1975 dates. All earlier anchors retained. This follows the12:48edition by about six minutes; earlier cadence failures remain documented.
+Cloudflare reported 30/30 files uploaded and Success. Live History has twelve entries, a new 1930s decade link, and working garage-1933 and repairs-1974 bookmarks. Both garage images and both repair images loaded at natural width1600. Read the live new stories and checked their distinct 1933,1974,and1975 dates. All earlier anchors retained. This follows the12:48edition by about four minutes; earlier cadence failures remain documented.
