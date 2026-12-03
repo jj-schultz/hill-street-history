@@ -1,0 +1,32 @@
+[
+  {
+    "asset": "claremont-electric-railway-1910.jpg",
+    "source_url": "https://fraser.stlouisfed.org/files/docs/publications/cfc/cfc_19100226_supplement.pdf",
+    "pdf_page": 105,
+    "crop_pdf_points": [
+      283,
+      405,
+      530,
+      706
+    ],
+    "width": 988,
+    "height": 1204,
+    "source_sha256": "6f2123e26118655e9df1a0586c5744be983f2891a8fc7703d28074bb7aa41c4d",
+    "private_original": ".local/5572-claremont-source-assets/transit/claremont-electric-railway-1910-original.pdf"
+  },
+  {
+    "asset": "claremont-bus-1961.jpg",
+    "source_url": "https://www.actransit.org/sites/default/files/2020-08/03-10e.pdf",
+    "pdf_page": 5,
+    "crop_pdf_points": [
+      24,
+      40,
+      408,
+      255
+    ],
+    "width": 1536,
+    "height": 860,
+    "source_sha256": "818d5028609d3c2acbf53912cb4bd263381a989bd3fb685a0df165aa227b84d9",
+    "private_original": ".local/5572-claremont-source-assets/transit/claremont-bus-1961-original.pdf"
+  }
+]
