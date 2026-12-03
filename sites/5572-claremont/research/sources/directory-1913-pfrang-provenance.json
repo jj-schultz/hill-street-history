@@ -1,0 +1,21 @@
+{
+  "item": "polkhusteddirect00polk",
+  "publisher": "Polk-Husted Directory Co., Oakland",
+  "year": 1913,
+  "visible_printed_page": 722,
+  "source_url": "https://archive.org/download/polkhusteddirect00polk/page/n739.jpg",
+  "source_dimensions": [
+    2316,
+    3528
+  ],
+  "source_file": "directory-1913-endpoint739.jpg",
+  "crop_box": [
+    1375,
+    2651,
+    2285,
+    2910
+  ],
+  "public_crop_width": 1100,
+  "verification": "Original image visually read: 1913 header, printed722, PFRANG CHRIS J entry at5487Claremont oppositeHudson. hOCR index740 corresponds to physical leaf740; /page/n739.jpg serves that leaf, as the shortcut advances its n index. The web-indexed PDF text had misread the printed page as723. Business address matches1917permit and1917directory. No expansion of Chris J. into a full birth name or inference of this house financing.",
+  "public_crop_height": 313
+}
