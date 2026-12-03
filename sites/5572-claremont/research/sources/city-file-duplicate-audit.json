@@ -1,0 +1,99 @@
+{
+  "files": [
+    {
+      "name": "city-microfiche-11284118.tif",
+      "sha256": "2bdd873155aa207e529809680b344d8183267c715960cf73f73793c25916f868"
+    },
+    {
+      "name": "city-building-file-3187980.tif",
+      "sha256": "2bdd873155aa207e529809680b344d8183267c715960cf73f73793c25916f868"
+    }
+  ],
+  "frames": [
+    {
+      "image": 1,
+      "decoded_pixel_sha256": "ab9ab876e17d0196eca0e1a0b9d7e393ed75d7eefcd912689ddd6267f1ae8c61"
+    },
+    {
+      "image": 2,
+      "decoded_pixel_sha256": "e0eb424eb380df8beedd914dab392f6f4ea5e8f0e1a2bd2ad1997690e7ce6869"
+    },
+    {
+      "image": 3,
+      "decoded_pixel_sha256": "4caa7ff8a4db4b9bb48f0d6c6fcdee222e411fb0fe3546cb7b6c630ac5148581"
+    },
+    {
+      "image": 4,
+      "decoded_pixel_sha256": "2a8cb49e2cc3bc0545320334c0a2c9b0dd7f174a4ef559a0896fa20fe1b77f70"
+    },
+    {
+      "image": 5,
+      "decoded_pixel_sha256": "cb9abfccaccbc5770aefbcde0d1095f28f9d2c16fa7766bf0bdc596648b13760"
+    },
+    {
+      "image": 6,
+      "decoded_pixel_sha256": "189b2c6198ff8c5cd39da556881294bbda52fc7cdef4ecae95e06a6946d05619"
+    },
+    {
+      "image": 7,
+      "decoded_pixel_sha256": "ad2d35643b6d6094fe238a8b14906a035c666e07bef72d3dfdc406294ca4553a"
+    },
+    {
+      "image": 8,
+      "decoded_pixel_sha256": "be40fc825f96b65353716e241cb62719fd2bc3ce3bc03703e6c33e02e65e5daf"
+    },
+    {
+      "image": 9,
+      "decoded_pixel_sha256": "81bb0cd4d65b0e2f113bf2fb65719e040793226e9074541c9fd356397063c1c3"
+    },
+    {
+      "image": 10,
+      "decoded_pixel_sha256": "9ad6e37da8565fd16b21bb3fdb27449a623c9bb4b8cfdb1e17d28c0b2c9e34ff"
+    },
+    {
+      "image": 11,
+      "decoded_pixel_sha256": "dc2f241ab00da83af223169aad952ae10f30a6ac033e862473e1cf3480921743"
+    },
+    {
+      "image": 12,
+      "decoded_pixel_sha256": "e35dc5c326e9baa0ea77b28121a37303d91d5fc13491515bfdca8a3c66777a0b"
+    },
+    {
+      "image": 13,
+      "decoded_pixel_sha256": "2a43fc4b9f0a74ed3afdf5ca28b0bd3c23544f931d880d995530154cf07f9159"
+    },
+    {
+      "image": 14,
+      "decoded_pixel_sha256": "35613f37e94b0e8f284b09eecd391b61ea69326a27a84e7a0abca7cecb27651c"
+    },
+    {
+      "image": 15,
+      "decoded_pixel_sha256": "21457e30ab5c3e1351114de9f315cb1afb321b8e6a16973e469746aedf874c9e"
+    },
+    {
+      "image": 16,
+      "decoded_pixel_sha256": "9a8cc51dc6e424dc1e4ad0e98ae141fc2f32c63ebe55e255aa34f6ca8e456267"
+    },
+    {
+      "image": 17,
+      "decoded_pixel_sha256": "1b9f48f8229d4e42d5ccfe29358623a279bf5400a562e64a55adfe57373605f9"
+    },
+    {
+      "image": 18,
+      "decoded_pixel_sha256": "f0e70d3b28f5f6be1faa5e5ad189b8026a7d3b1404535e7177af509263312fae"
+    },
+    {
+      "image": 19,
+      "decoded_pixel_sha256": "f72258612325b4b60a3129c9f1aade3094fb0f64caa50bc44b52de80657597bd"
+    },
+    {
+      "image": 20,
+      "decoded_pixel_sha256": "48f4c732245f76a7d9001dda2cc89f4a8e13180648be5faae59b305641d12c1d"
+    },
+    {
+      "image": 21,
+      "decoded_pixel_sha256": "3e4074e2c9f3e3bc6aba77c3251daff90ab501336177361c0c3e4077837b4f72"
+    }
+  ],
+  "finding": "All21decodedimageframesidenticalinorder;secondfiledoesnotprovideindependentearliersurvey."
+}

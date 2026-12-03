@@ -1,0 +1,48 @@
+{
+  "source_file": "city-microfiche-11284118.tif",
+  "source_sha256": "2bdd873155aa207e529809680b344d8183267c715960cf73f73793c25916f868",
+  "source_catalog": "https://apps.oaklandca.gov/microfilm/",
+  "retrieved": "2026-12-03",
+  "derivatives": [
+    {
+      "source_image_1based": 21,
+      "crop_pixels": [
+        510,
+        650,
+        1320,
+        1810
+      ],
+      "asset": "roofing-permit-1984.jpg",
+      "width": 1000,
+      "height": 1432
+    },
+    {
+      "source_image_1based": 20,
+      "crop_pixels": [
+        950,
+        630,
+        1850,
+        930
+      ],
+      "asset": "gas-meter-permit-1987.jpg",
+      "width": 1100,
+      "height": 367
+    },
+    {
+      "source_image_1based": 20,
+      "crop_pixels": [
+        950,
+        2710,
+        1850,
+        2895
+      ],
+      "asset": "gas-meter-final-1987.jpg",
+      "width": 1100,
+      "height": 226
+    }
+  ],
+  "readings": {
+    "roof": "Permit48083,February24,1984,EagleRoofing,compositionoverlayandfrontwoodshinglerepairs,stated475,ownerJamesHarris. Application/proposedwork,nofinalshown.",
+    "gas": "IssuedMay18,1987,relocategasmeter;finalrowJune1,1987. PG&Eappearsownerbox,notproofpropertyownership. No destinationorcontractortranscriptionpublished."
+  }
+}
