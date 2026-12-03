@@ -1,0 +1,120 @@
+{
+  "retrieved": "2026-12-03",
+  "records": [
+    {
+      "year": 1922,
+      "book": "oaklandberkeleya00polk",
+      "endpoint": 1104,
+      "printed_page": 1097,
+      "original": "research/sources/directory-1922-page1097-original.jpg",
+      "source_url": "https://archive.org/download/oaklandberkeleya00polk/page/n1104.jpg",
+      "sha256": "975285f647d3ff9b59dac46082504808a8164d46d3637d89160e71b9cda16c50",
+      "crop_xyxy": [
+        930,
+        2370,
+        1820,
+        2630
+      ],
+      "public_asset": "olson-fred-1922.jpg",
+      "reading": "Fred W. Olson, salesman, at 5572 Claremont Avenue",
+      "surname_heading": "Olson"
+    },
+    {
+      "year": 1922,
+      "book": "oaklandberkeleya00polk",
+      "endpoint": 1105,
+      "printed_page": 1098,
+      "original": "research/sources/directory-1922-page1098-original.jpg",
+      "source_url": "https://archive.org/download/oaklandberkeleya00polk/page/n1105.jpg",
+      "sha256": "c920e3feb096a81a2cd37e7bb0a24db0a3b67fd4ea1f6e28f32876c43add5f86",
+      "crop_xyxy": [
+        440,
+        1780,
+        1350,
+        2030
+      ],
+      "public_asset": "olson-ralph-1922.jpg",
+      "reading": "Ralph A. Olson, student, at 5572 Claremont Avenue",
+      "surname_heading": "Olson"
+    },
+    {
+      "year": 1923,
+      "book": "oaklandberkeleya1923polk",
+      "endpoint": 1215,
+      "printed_page": 1202,
+      "original": "research/sources/directory-1923-page1202-original.jpg",
+      "source_url": "https://archive.org/download/oaklandberkeleya1923polk/page/n1215.jpg",
+      "sha256": "5123e120492c39202e1349eb40381d74fa317391079e50deb17135dd56deb597",
+      "crop_xyxy": [
+        1290,
+        2360,
+        2220,
+        2610
+      ],
+      "public_asset": "olson-fredk-1923.jpg",
+      "reading": "Fredk W. Olson, salesman, at 5572 Claremont Avenue",
+      "surname_heading": "Olson"
+    },
+    {
+      "year": 1923,
+      "book": "oaklandberkeleya1923polk",
+      "endpoint": 1216,
+      "printed_page": 1203,
+      "original": "research/sources/directory-1923-page1203-original.jpg",
+      "source_url": "https://archive.org/download/oaklandberkeleya1923polk/page/n1216.jpg",
+      "sha256": "7263436c7c80f1096aa9c04a4f1e07fcc6f7c7326c5a1cdeabc9db3249aafc8b",
+      "crop_xyxy": [
+        20,
+        2270,
+        910,
+        2520
+      ],
+      "public_asset": "olson-ralph-1923.jpg",
+      "reading": "Ralph A. Olson, clerk, at 5572 Claremont Avenue",
+      "surname_heading": "Olson"
+    },
+    {
+      "year": 1924,
+      "book": "oaklandberkeleya1924polk",
+      "endpoint": 1451,
+      "printed_page": 1442,
+      "original": "research/sources/directory-1924-page1442-original.jpg",
+      "source_url": "https://archive.org/download/oaklandberkeleya1924polk/page/n1451.jpg",
+      "sha256": "0f5a13be86398777fbd2112280f433cceaaf5f3a13568307b2242a7089648824",
+      "crop_xyxy": [
+        350,
+        1530,
+        1020,
+        1760
+      ],
+      "public_asset": "olsen-frank-1924.jpg",
+      "reading": "Frank Olsen, with Edith in parentheses, salesman, at 5572 Claremont Avenue",
+      "surname_heading": "Olsen"
+    },
+    {
+      "year": 1924,
+      "book": "oaklandberkeleya1924polk",
+      "endpoint": 1452,
+      "printed_page": 1443,
+      "original": "research/sources/directory-1924-page1443-original.jpg",
+      "source_url": "https://archive.org/download/oaklandberkeleya1924polk/page/n1452.jpg",
+      "sha256": "edf3b4670fd903d8c240f880ae17d041104db08dc43a1fac54f1a27cdf8f5036",
+      "crop_xyxy": [
+        25,
+        1430,
+        720,
+        1625
+      ],
+      "public_asset": "olsen-ralph-1924.jpg",
+      "reading": "Ralph Olsen, clerk, at 5572 Claremont Avenue",
+      "surname_heading": "Olsen"
+    }
+  ],
+  "title_endpoints": {
+    "1922": 116,
+    "1923": 130,
+    "1924": 154
+  },
+  "catalog_date_warning": "oaklandberkeleya00polk general metadata date is 1924; original title and copyright are 1922. Source title governs.",
+  "limits": "Names and spellings retained as printed; no identity merge, familial relationship, continuous residence, or ownership established."
+}
