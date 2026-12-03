@@ -47,15 +47,16 @@ https://acfloodcontrol.org/wp-content/uploads/temescal_creek.pdf
 
 PDF map credits Fugro Consultants, Inc., 2014 for Alameda County Clean Water Program. It shows Claremont Avenue, College Avenue, Lake Temescal, open creeks, culverts and storm drains. Preserved in `sources/temescal-creek-2014.pdf`; rendered and visually checked as `assets/temescal-watershed-2014.png`. This is a modern context map, not a reconstruction of pre-development drainage or proof that a creek crossed this parcel.
 
-## Open research priorities
+## Open research priorities — updated December 3, 2026
 
-1. Original building permit, approximately 1915–1917; original owner, builder and architect. City guide: https://www.oaklandca.gov/Planning-Building/Historic-Preservation/Researching-Building-Histories . Permits roughly 1910s–1990 may require city microfiche kiosk. Do not contact people or offices without user authorization to send a message.
-2. Continue Oakland Sanborn comparisons around the 1916 construction date. Volume 3, sheet 295 is now verified for 1911 and revised-through-October-1950 snapshots. LOC works with curl; use those source records below. Match earlier footprints using the 1915 plat and modern parcel geometry before making predecessor-building claims.
-3. Claremont Oaks lot 12 and map book 14 page 26 are now verified from the original 1915 map and current county assessor map (see new primary sources below). Continue with actual deed liber 2372 page 285 and the 1868 Vernon Park map. Distinguish subdivision map book 14 page 26 from assessor book 14 page 1258.
-4. Historical city directories around 1916–1943 and after, starting with Gill and exact address; census matches need name/address corroboration. Address renumbering in 1911–12 may matter for older structures.
-5. Deeds and assessment block books: establish earlier lot and rancho chain rather than assume a Peralta family owner for the parcel. Compare annual improvement values for predecessor buildings.
-6. Historic aerials and USGS terrain/lidar for street grades, creek context and earlier roads. User prefers dated, attributed screenshots with corroborated interpretations. No lidar claims yet.
-7. Nearby historic buildings only when geographically relevant and supported; distinguish their history from this house.
+1. Original permit is now found: January 17, 1917, C. J. Pfrang owner/builder; the architect field is blank. Later city records give completion February 6, 1917. Further work should seek an independently documented architect rather than repeat the original permit search or promote the listing’s 1916 year.
+2. Earlier structures: compare 1911/1950 Sanborn sheets with the 1915 plat and modern county parcel. The surrounding block is matched, but no exact predecessor footprint at 5572 is established. Avoid calling the larger interior dwelling a former house on this parcel.
+3. Actual deed Liber 2372, page 285, September 27, 1915: not yet examined. The plat reference and grantor/grantees are verified. Private copy-request draft exists, unsent. County pre-1969 records need mail/in-person copies; do not contact an office or send payment without authorization.
+4. People: census/address corroboration for the Olson entries (Frank W. 1918; Fred W. 1921; Ralph A. and Reynold 1930), and Dave L. Gill in 1943. Preserve name differences and avoid unsupported family links, continuous occupancy, or ownership claims. Research dated biographies of the land-record signers and surveyor only after identity corroboration.
+5. Historical aerials: 1931 C-1820 Z-1 and May 14, 1965 CAS-65-130 6-191 are downloaded, catalogued and published as wider-area records. Precise frame registration remains unresolved. Public index centerpoints are not footprint polygons. Investigate 1939/1958 frames if they improve registration rather than merely collecting more images.
+6. Terrain/lidar and earlier roads: obtain an official dated USGS/county elevation product, include an attributed view, and corroborate interpretations. No lidar claims yet. The 2014 watershed map does not prove a creek crossed the modern parcel.
+7. Nearby historic buildings and transport: research relevant schools, station, Key Route, and freeway changes with original records and properly dated images. Keep these regional events distinct from the house’s own building history. Rockridge Community Planning Council archive and BART original 1973 news releases are useful leads; old PDF URLs may now redirect to HTML.
+8. Publishing: Direct Upload works. Complete dedicated main-trigger CI when the pending persistent-access authorization is resolved. Do not use another property’s token/environment. Maintain reviewed uploads within 30 minutes while active, and record actual verification times honestly.
 
 ## History narrative review and validation — first edition
 
