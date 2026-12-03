@@ -1,0 +1,34 @@
+[
+  {
+    "asset": "sites/5572-claremont/assets/vanwoert-city-1938.jpg",
+    "original": "sites/5572-claremont/research/sources/vanwoert-city-1938-original.jpg",
+    "source": "https://archive.org/download/polksoaklandcali1938rlpo/page/n934.jpg",
+    "crop": [
+      1500,
+      2412,
+      2200,
+      2510
+    ],
+    "sha256": "92c453f3e976899bb617f216a643091d2db72d2b074618b4789a9286adc7ea53",
+    "size": [
+      1100,
+      154
+    ]
+  },
+  {
+    "asset": "sites/5572-claremont/assets/vanwoert-phone-1938.jpg",
+    "original": "sites/5572-claremont/research/sources/vanwoert-phone-1938-original.jpg",
+    "source": "https://archive.org/download/oaklandalamedabe1938paci/page/n64.jpg",
+    "crop": [
+      1090,
+      2090,
+      1635,
+      2235
+    ],
+    "sha256": "2b01c31c433e092030b2c15a1e2ed287e9515afaf91da5b60afc668178209093",
+    "size": [
+      1100,
+      293
+    ]
+  }
+]

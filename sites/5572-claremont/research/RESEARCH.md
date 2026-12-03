@@ -441,3 +441,17 @@ FullHistorynarrativereviewappliedto23events/captionsandall22adjacentjoins,chrono
 ### Twenty-third edition verified December 3, 2026 at 2:52 PM Pacific
 
 Cloudflare reported59/59filesuploadedandSuccess. RefreshedliveHistory#maintenance-1984-1987,counted23entries,readnewstory/captions. Checkednew1980sdecadelinkhref#decade-1980andobservedsettledscrolltargetafterthesmoothanimation(notinitialanimationframe). Verifiedroofimage1000andbothgasdetails1100naturalwidth,allloaded;visuallyinspectedroofpermitandgasissue/finalrowwithcaption. RefreshedPeopleandreadJamesHarrisparagraphanditsownership/residencelimits. Publicationverified2:52PM Pacific,within30minutesof2:47PMedition. Nextupdate dueby3:22PM whileactive. Story-countdifference,architect,earlierlandchainand1931aerialcoverage remainunresolved;allredoutlinedmapsretained.
+
+
+### Van Woert household, December 3, 2026
+
+Internet Archive original Polk 1938 directory printed page 933, endpoint n934, visually verified Kenneth B Van Woert (Kath M), egg beater manufacturer, 3200 Peralta business address, h5572 Claremont; next lines Kenneth B jr and Stanley r5572. OCR scrambled columns/neighbor entries, so original read controls. Publisher introduction printed page 9 endpoint n8 explicitly calls this 1938 edition. Separate November 1938 street-address telephone directory printed page 57 endpoint n64 lists Van Woert K B r at5572; title endpoint n6 confirms November1938. hOCR index65 differs from endpoint64 because access-format leaves; initial endpoint65 was page58 and not used. Saved original scans, introduction/title, OCR excerpts, hashes/crop coordinates and faithful public details. No exact move-in, ownership or family relationship invented. Kath abbreviation retained as printed.
+
+1937 directory OCR heavily garbled; exact5572 search returned no matches, not absence proof. Downloaded pages657–658 printed652–653 are Olsen/Olson but left-edge text clipped; insufficient to identify a changed Olson address. VanWoert OCR page881 appears nearby; requested endpoint881 was printed876 Vargas, not the VanWoert page, so 1937 residence not published. Original1938 provides the usable evidence. General web search yielded unrelated modern aggregator entries, not used.
+
+Applied full History narrative review to24entries/captions and23adjacent joins, preserving anchors. New1938entry carries the1935Olsonaddress forward;1943Gillopening now followsVanWoert fiveyears later. Read all six contentpages; new record images are text details, no locationmap. All existingred outlines retained.
+
+
+### Twenty-fourth edition verified December 3, 2026 at 2:59 PM Pacific
+
+Cloudflare reported61/61filesuploadedandSuccess. RefreshedliveHistory#vanwoert-1938,counted24entries,readthewholeentry/captionsandverifiedbothnewimagesloadednaturalwidth1100. Visuallyinspectedcitydirectorydetailandtelephoneentrywithdatedcaptions,pluschangedGilltransition. RefreshedPeople,readnewVanWoertsectionandlimits. Theheadingwasoffviewportbutpresentinrenderedmaintext;notanabsencefailure. Buildchecks7HTMLpages,24illustratedchronologicalentries,10redoutlinedSVGs,61publicfiles,localassets/links/fragmentsandprivate-sourceexclusionpassed. Publicationverified2:59PM Pacific,within30minutesof2:52PMedition. Nextupdate dueby3:29PM whileactive. Olsonidentity/familyrelationships,architect,storyclassification,earlierdeedchainand1931coverage remainopen.
