@@ -1,0 +1,52 @@
+{
+  "retrieved": "2026-12-03",
+  "derivatives": [
+    {
+      "source": "hustedsoaklandal1910hust-endpoint412.jpg",
+      "output": "hatch-directory-1910.jpg",
+      "crop": [
+        665,
+        2240,
+        1365,
+        2320
+      ],
+      "width": 1100,
+      "source_sha256": "395b9e56c76cb77259a14ac606cf7b792c1bd847c79c173217cce5eac42e5e03"
+    },
+    {
+      "source": "hustedsoaklandal1910hust-endpoint412.jpg",
+      "output": "directory-1910-page435.jpg",
+      "crop": null,
+      "width": 1400,
+      "source_sha256": "395b9e56c76cb77259a14ac606cf7b792c1bd847c79c173217cce5eac42e5e03"
+    },
+    {
+      "source": "historyofnewcali01irvi-endpoint465.jpg",
+      "output": "hatch-biography-1905.jpg",
+      "crop": [
+        180,
+        980,
+        1887,
+        1415
+      ],
+      "width": 1280,
+      "source_sha256": "5609c878de1ec55e529ba2f220140eac8f8210f6aa446262827db33962c20294"
+    }
+  ],
+  "directory": {
+    "year": 1910,
+    "printed_page": 435,
+    "endpoint": "https://archive.org/download/hustedsoaklandal1910hust/page/n412.jpg"
+  },
+  "biography": {
+    "year": 1905,
+    "volume": 1,
+    "printed_pages": [
+      394,
+      395,
+      396
+    ],
+    "endpoint": "https://archive.org/download/historyofnewcali01irvi/page/n465.jpg"
+  },
+  "limits": "Corner listing does not identify an exact dwelling or prove occupation of the later 5572 lot. Addie A. Hatch deed identity remains unresolved."
+}
