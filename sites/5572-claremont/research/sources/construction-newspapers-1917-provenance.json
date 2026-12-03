@@ -1,0 +1,42 @@
+{
+  "retrieved": "2026-12-03",
+  "records": [
+    {
+      "source": "https://archive.org/download/oakland-tribune-1917-01-21/oakland-tribune-1917-01-21.pdf",
+      "pdf_page": 45,
+      "printed_page": 45,
+      "sha256": "ea55190ead88d4cbb0095e9c80de860990f85cb7a76e4102d54f28c8add04016",
+      "bytes": 57542806,
+      "pdf_crop_points": [
+        220,
+        1540,
+        401,
+        1568
+      ],
+      "render_scale": 6,
+      "asset": "house-newspaper-1917.jpg",
+      "output_width": 1100
+    },
+    {
+      "source": "https://archive.org/download/oakland-tribune-1917-01-28/oakland-tribune-1917-01-28.pdf",
+      "pdf_page": 56,
+      "printed_page": 56,
+      "sha256": "62cec190d33ea9f1ab6773319733e2f1dc6e2fe98b971a00c37f3e1849689e06",
+      "bytes": 45163418,
+      "pdf_crop_points": [
+        210,
+        553,
+        386,
+        654
+      ],
+      "render_scale": 6,
+      "asset": "claremont-oaks-ad-1917.jpg",
+      "output_width": 1100
+    }
+  ],
+  "readings": {
+    "January21": "C.J.Pfrang owner and builder;1-story6-roomdwelling;eastClaremont130feetSouthForest;cost2500. Matchescityapp name/location/cost. OCRPfranB/3500werewrong. Later1975certtwo-story;do notinventremodelingdate.",
+    "January28": "Two new2storycementhouses,northwestHudson/Arbor,6and7rooms;Southern gumfinish,whiteenameledbedrooms. Ownerbuildercontact710WalkerAve,unidentified;do notattributePfrangorassumetheseare1915eastArborhouse. Selleratcostclaimnotverifiedsale."
+  },
+  "complete_text": "January21text download timed out twice; complete55MBPDF subsequently downloaded and all72pages parsed; OCRtext reconstructed from fullPDF text layer, replacingpartialfile. OriginalPDFs retained in ignored.local source archive."
+}
