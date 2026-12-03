@@ -242,3 +242,16 @@ Tenth-edition narrative review: read all fourteen events and captions in sequenc
 ### Tenth-edition publication verified December 3, 2026 at 1:03 PM Pacific
 
 Cloudflare showed 34/34 files uploaded and Success. Refreshed the live History page and read the new olson-1921 story: fourteen entries and the 600px directory crop loaded successfully. Both printed first names and the unresolved identity question appear publicly. Build validated seven output HTML files (six content pages plus404), local links, unique IDs, chronological dates, illustrated entries, and private-source exclusion. This edition follows the12:56PM release within30minutes.
+
+
+### 1930 directory and block comparison, December 3, 2026
+
+Downloaded public metadata and hOCR text/page index for Internet Archive polksoaklandcali1930rlpo (San Francisco Public Library). Catalog general date1928 is not this volume’s year. Visually read original title leaf10: VOL.1930, copyright1930, printed page5. Original address page leaf1053 is printed1050, with OLSON heading above right column: “Ralph A slsmn h5572 Claremont av” and “Reynold clk r5572 Claremont av.” Intervening RalphA(FredaC)and RalphR(LouiseW)entries have other addresses and must not be combined with5572. No family relationship or identification with1918FrankW/1921FredW established. hOCR index1054 points one leaf too far; leaf1054 is printed1051, retained privately. Published full-page derivative and reviewed crop with explicit caption. Title page linked as source, not a separate historical event.
+
+Downloaded full Sanborn1950sheet295 at2400px from LOC IIIF; visually compared with1911sheet295. Both show Forest/Hudson/Claremont/Miles block and Temescal Creek. 1911 interior has large dwelling nearHudson, shed, windmill and outbuildings; much Claremont frontage has no footprint drawn.1950revision shows ArborAvenue and smaller residential lots. Added two approved block excerpts to Land&place with dates, credit and limits. Did not place modern parcel pin on1911 or claim a demolished predecessor on exact5572 footprint. No claims from unrelated web results for ClaremontCalifornia or AddieHatch namesakes.
+
+Eleventh-edition full narrative review: read all fifteen History events and all captions in chronological order.1918→1921 keeps conflicting given names;1921→1930 carries surname/address into two independently dated entries;1930→1933 carries the address into garage application. Read every remaining join and all six content pages, checking source/date distinctions and stable anchors. Build/output verification and live publication recorded below.
+
+### Eleventh-edition publication verified December 3, 2026 at 1:07 PM Pacific
+
+Cloudflare showed38/38files uploaded andSuccess. Refreshed liveHistory to15entries, read olson-1930, verified directorycrop naturalwidth590. LiveLand&place has newblock-comparison section;1911and1950images loaded naturalwidths760and1000 afterscrolling. All previous Historyanchors retained. Build/link/chronology/image/private-exclusion checks passed beforeupload. Within30minutes of1:03PMedition.
