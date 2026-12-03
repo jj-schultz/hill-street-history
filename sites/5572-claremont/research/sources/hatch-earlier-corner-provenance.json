@@ -1,0 +1,50 @@
+[
+  {
+    "asset": "hatch-directory-1900.jpg",
+    "source": "https://archive.org/download/hustedsoaklandal1900hust/page/n220.jpg",
+    "page": 281,
+    "crop": [
+      1310,
+      2550,
+      2435,
+      3285
+    ],
+    "sha256": "f9ec98d0d8264fa2c1b0abf46af92b18adf809a667fc1b67d965357110f29989",
+    "size": [
+      1100,
+      719
+    ]
+  },
+  {
+    "asset": "hatch-student-1906.jpg",
+    "source": "https://archive.org/download/hustedsoaklandal1906hust/page/n247.jpg",
+    "page": 236,
+    "crop": [
+      1630,
+      4085,
+      2830,
+      4340
+    ],
+    "sha256": "ab188593180bbea68263f6e3d13d585367053e3a3ea1e16cbe230d496e563051",
+    "size": [
+      1100,
+      234
+    ]
+  },
+  {
+    "asset": "hatch-directory-1906.jpg",
+    "source": "https://archive.org/download/hustedsoaklandal1906hust/page/n248.jpg",
+    "page": 237,
+    "crop": [
+      35,
+      1380,
+      1230,
+      2010
+    ],
+    "sha256": "834c51469acbfc198ca01cd84c8f9eac2cd3f7ab3fc3a0ee36c838dd3dbb2e7a",
+    "size": [
+      1100,
+      580
+    ]
+  }
+]
