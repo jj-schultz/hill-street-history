@@ -50,8 +50,8 @@ PDF map credits Fugro Consultants, Inc., 2014 for Alameda County Clean Water Pro
 ## Open research priorities
 
 1. Original building permit, approximately 1915–1917; original owner, builder and architect. City guide: https://www.oaklandca.gov/Planning-Building/Historic-Preservation/Researching-Building-Histories . Permits roughly 1910s–1990 may require city microfiche kiosk. Do not contact people or offices without user authorization to send a message.
-2. Oakland Sanborn maps, especially 1912 and later revisions, to check buildings before and after 1916, outbuildings, materials, stories, setbacks and street renumbering. LOC API search returned 403. Oakland History Center and library collections remain routes. Confirm exact sheet using cross streets and modern parcel coordinates; do not assume all Claremont subdivisions are the same tract.
-3. Reported subdivision `CLAREMONT OAKS`, part of lot 12, map book 14 page 26: lead from CountyOffice property aggregator https://www.countyoffice.org/property-record-5572-claremont-ave-oakland-ca-94618-4e3/ . NOT yet verified from recorded map; do not publish as settled. Neighboring 5538 and 5554 listing records repeat subdivision. Distinguish subdivision map book 14 p26 from assessor book 14 page1258.
+2. Continue Oakland Sanborn comparisons around the 1916 construction date. Volume 3, sheet 295 is now verified for 1911 and revised-through-October-1950 snapshots. LOC works with curl; use those source records below. Match earlier footprints using the 1915 plat and modern parcel geometry before making predecessor-building claims.
+3. Claremont Oaks lot 12 and map book 14 page 26 are now verified from the original 1915 map and current county assessor map (see new primary sources below). Continue with actual deed liber 2372 page 285 and the 1868 Vernon Park map. Distinguish subdivision map book 14 page 26 from assessor book 14 page 1258.
 4. Historical city directories around 1916–1943 and after, starting with Gill and exact address; census matches need name/address corroboration. Address renumbering in 1911–12 may matter for older structures.
 5. Deeds and assessment block books: establish earlier lot and rancho chain rather than assume a Peralta family owner for the parcel. Compare annual improvement values for predecessor buildings.
 6. Historic aerials and USGS terrain/lidar for street grades, creek context and earlier roads. User prefers dated, attributed screenshots with corroborated interpretations. No lidar claims yet.
@@ -90,3 +90,54 @@ Inspected sheet 295 in full and matched Claremont, Forest, Hudson and Miles with
 Read all four History entries and captions in order. The new 1911 scene introduces Claremont Avenue; 1916 opening now carries that street into the later house. Gill entry carries the address, and 2014 carries the street from Gill's entry into the watershed map. Verified chronology, source links, dates, north arrow caption and all stable bookmarks after rebuilding. All local links and assets pass; all four History entries have an image. Second publication completed: dashboard reported Success, live History has four entries, and the Sanborn image loaded at its stable bookmark.
 
 - Second edition verified at December 3, 2026, 11:49 AM Pacific: production Direct Upload succeeded, `/history#sanborn-1911` shows all four entries and the 1911 scan loads. Published within approximately ten minutes of the first edition.
+
+
+## December 3, 2026 — county subdivision and later building records
+
+### Official assessor map
+
+Searched the county's Property Assessment Information application by APN 14-1258-57. It returned 5572 CLAREMONT AVE and map file `BK014/0141258.00.PDF` at https://assessormaps.acgov.org/BK014/0141258.00.PDF . Downloaded as `sources/assessor-map-14-1258.pdf`, rendered and visually inspected. Header lists Claremont Oaks, book 14 page 26. Parcel 57 is shown at address 5572, within part of original lot 12. The original lot 12 runs about 119 feet deep; the modern parcel occupies only part of it. Do not treat the whole original lot as the current parcel. The map contains revisions and later freeway changes; do not give it a historic 1915 date. Its use is assessment, not legal boundary adjudication.
+
+### County Surveyor spatial index and original map retrieval
+
+Official map application: https://gap.acgov.org/surveyordocsearch/ . Public webmap item `d04dfa315f314696a08f700c6f8c2b50` points to https://services5.arcgis.com/ROBnTHSNjoZ2Wm1P/arcgis/rest/services/Surveyor_Map_Docs/FeatureServer/0 . Query at -122.256266,37.844050 returned Claremont Oaks, 1915, book14/page26, plus Vernon Park (1868), Rancho maps (1857/1871), and a 2003 survey. Saved results in `sources/county-survey-maps.json`.
+
+The GIS feature's UniqueId `6A2E3703-5A2C-4655-B6DE-B2211ED69775` no longer matched the downloadable document system. Its DL link returned a search-form HTML page, not an image. Do not use that old UniqueId to cite the original drawings.
+
+The current document catalog at https://gap.acgov.org/Surveyor_Doc_Search/?documentid=Claremont%20Oaks returned two Original Map sheets (01 and02), book14/page26. Observed current identifiers and downloaded directly with curl:
+- Sheet1: https://gap.acgov.org/Surveyor_Doc_Search/?DL=943370AE-6382-C862-8577-6FED24500000
+- Sheet2: https://gap.acgov.org/Surveyor_Doc_Search/?DL=9B643F1E-1F4D-C5A5-8485-6FED25100000
+
+Both are TIFF files, 7656x5100, 300dpi, retained as `sources/claremont-oaks-1915-sheet1.tif` and `...sheet2.tif`. Rendered with sharp and inspected in full and at native detail. Public PNGs are faithful reductions/crops, with no reconstructed labels. Browser waitForEvent('download') stalled about 27 minutes despite a short requested timeout and lost its session. Avoid browser download events and pageAssets exports entirely for this research; get visible document IDs/URLs, then use bounded curl downloads. This stall caused another missed 30-minute publishing interval; do not report the cadence as satisfied.
+
+### What the original drawings establish
+
+Sheet1 title: CLAREMONT OAKS, Oakland California, October1915, E.C.Prather C.E. Survey certification signed November1,1915. Numbered lots1–37 and lettered LotA; lot12 at northern end of Claremont Avenue row, adjoining Oak Lawn boundary. Temescal Creek drawn across tract. Sheet1 note states the tract was conveyed by Addie A.Hatch to R.Kirkpatrick-Howat, Chas.M.Carlos and P.O.Boyd under deed dated September27,1915, recorded in liber2372 of deeds at page285. It locates the tract in part of blockQ of Vernon Park, map filed November12,1868. Deed itself has NOT yet been inspected; published attribution is to the contemporary map's record of it.
+
+Sheet2 identifies P.O.Boyd, Chas.M.Carlos and R.Kirkpatrick-Howat as owners consenting to subdivision and dedication. City clerk certificate, signed L.W.Cummings/by deputy, states city council approval November8,1915. Separate recorder stamp reads Nov9,1915. Do not conflate October drawing, November1 survey certification, November8 council approval, and November9 filing dates. Landowner names are not assertions of occupancy in the later house. No biographies or expanded initials yet.
+
+### Sanborn house record, revised through October1950
+
+LOC item https://www.loc.gov/item/sanborn00727_017/ gives `1911 - Oct1950 Vol.3`; image51 is sheet295. Metadata saved in `sources/loc-sanborn-1950-v3.json`. Full 2400px sheet retained temporarily at `/private/tmp/claremont-sanborn-1950-sheet295.jpg`. Full image URL: https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364om:g4364om_g00727195003:00727_03_1950-0295/full/2400,/0/default.jpg . Public `assets/sanborn-1950-house.jpg` is a direct IIIF crop of region pct:44,12,18,16 at width1000. Verified 5572 label, main 2-story D (with 1-story portions), rear 1-story A, neighboring5578 marked4apartments. Symbol meanings corroborated with University of Virginia map-library guide https://fisher.lib.virginia.edu/collections/maps/sanborn/web/details.html . The snapshot establishes mapped structures by the revision date, not their construction or later alteration dates. Do not infer the current rear dwelling conversion date from this garage image.
+
+### Third-edition review and release
+
+Read all five History entries and captions in order after adding the October1950 map. Gill's1943 address carries into the1950 record; Temescal Creek carries from1950 into the2014 watershed map. Rebuilt, retained all existing anchors, checked all six pages and illustrated entry counts. Only reviewed dist/ uploaded. Cloudflare dashboard reported Success around12:25PM Pacific; live browser refresh showed five entries and loaded the new Sanborn image (natural width1000) at the house-map-1950 anchor. Source download stall delayed this release beyond30minutes after the11:49AM edition.
+
+### Fourth-edition narrative review
+
+Added September27,1915 conveyance and November9,1915 subdivision entries using the two original map sheets. Read the full seven-entry History page and all captions in sequence. 1911 creekside block leads to the1915 land conveyance; named buyers carry into subdivision; lot12 carries into the attributed1916 house date; address then carries through1943 and1950; creek continues into2014. Caption dates distinguish drawing, survey, approval, filing, and later revisions. Checked names, deed citation and dates against enlarged original scans. All old bookmarks retained; each entry has at least one dated, sourced image. Final build and upload completed; verification recorded below.
+
+### Next research priorities
+
+- Obtain actual deed liber2372 page285 (September27,1915); trace Addie A.Hatch's earlier title and blockQ in1868 Vernon Park map.
+- Research dated historical biographies of Hatch, Boyd, Carlos, Kirkpatrick-Howat, and surveyor E.C.Prather; do not expand initials until corroborated.
+- Find original1916 building permit and first residents; Gill1943 is not the first occupant merely because it is the first resident record currently found.
+- Match1911 parcel12 area precisely using1915 plat and current boundaries; no claim yet that any1911 structure stood on the later house footprint.
+
+
+### Fourth-edition release verified December 3, 2026 at 12:30 PM Pacific
+
+Cloudflare dashboard reported Success. Live History refreshed to seven entries; `#claremont-oaks-1915` resolves and displays the correct story. Browser verified all three subdivision PNGs loaded (natural widths1500,2400,1800). All six public pages and all four new images (including1950 house map) returned HTTP200. Reviewed whole History and all six pages before release; build and local link/anchor/chronology/image checks passed; private source files excluded. This edition follows the third edition by about five minutes. The earlier source-tool stall still means the requested uninterrupted30-minute cadence has not been achieved.
+
+Research notes and source documents remain outside dist/. No new Cloudflare credential granted; CI setup still awaits the prior persistent-access confirmation. Continue using existing authenticated dashboard Direct Upload. Do not repeat the stalled browser download APIs. Download images/PDFs/TIFFs directly without asking, per updated root AGENTS.md.
