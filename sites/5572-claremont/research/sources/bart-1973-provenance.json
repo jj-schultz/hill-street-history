@@ -1,0 +1,46 @@
+{
+  "source_url": "https://www.bart.gov/sites/default/files/docs/50-years/1973%20News%20Releases.pdf",
+  "source_bytes": 7908701,
+  "pdf_pages": 177,
+  "announcement": {
+    "pdf_page": 134,
+    "release": "P-35",
+    "date": "1973-05-14",
+    "crop_image_box": [
+      30,
+      140,
+      1310,
+      660
+    ]
+  },
+  "program": {
+    "pdf_pages": [
+      145,
+      146,
+      147
+    ],
+    "date": "Undated May1973, before May21 opening",
+    "detail_page": 146,
+    "rendered_width": 986,
+    "crop_image_box": [
+      120,
+      998,
+      950,
+      1200
+    ],
+    "render_scale": 1.6,
+    "render_dimensions": [
+      986,
+      1266
+    ]
+  },
+  "confirmation": {
+    "release": "P-46",
+    "date": "1973-06-19",
+    "pdf_pages": [
+      128,
+      129
+    ]
+  },
+  "limits": "Opening-day festivities are described as planned, not independently verified performances. Original release mileage differs from later official timelines; no mileage claim published. No inference about this house demolition, owners or residents."
+}
