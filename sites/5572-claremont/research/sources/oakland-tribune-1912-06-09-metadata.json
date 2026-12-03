@@ -1,0 +1,2351 @@
+{"alternate_locations":{"servers":[{"server":"dn710204.ca.archive.org","dir":"/0/items/oakland-tribune-1912-06-09"},{"server":"dn760106.eu.archive.org","dir":"/0/items/oakland-tribune-1912-06-09"}],"workable":[{"server":"dn710204.ca.archive.org","dir":"/0/items/oakland-tribune-1912-06-09"},{"server":"dn760106.eu.archive.org","dir":"/0/items/oakland-tribune-1912-06-09"}]},"created":1796340368,"d1":"ia601504.us.archive.org","d2":"ia801504.us.archive.org","dir":"/17/items/oakland-tribune-1912-06-09","files":[{"name":"__ia_thumb.jpg","source":"original","mtime":"1691434649","size":"24641","md5":"25686c65726b969ef15cb61c36f49b7c","crc32":"25720ac0","sha1":"c7c81fc98d7b738fb1014317d1a7f936c9f12190","format":"Item Tile","rotation":"0"},{"name":"oakland-tribune-1912-06-09.pdf","source":"original","mtime":"1690228666","size":"17938845","md5":"778cf06a755e8231fdfd2f43a59824b8","crc32":"905a54af","sha1":"3d704be660b95a0e0f4859da58b2877b6e7bcb8a","format":"Text PDF"},{"name":"oakland-tribune-1912-06-09_archive.torrent","source":"metadata","btih":"3ecf981532ff4b71d779cf1e9c79a9eee6c350a4","mtime":"1691434650","size":"6978","md5":"1ca900a734cd884db66298201ffca423","crc32":"a08c2e27","sha1":"6ce7af569b76e5a9b0cd7e5df3e995361fd6ba82","format":"Archive BitTorrent"},{"name":"oakland-tribune-1912-06-09_chocr.html.gz","source":"derivative","ocr_module_version":"0.0.21","ocr_degraded":"pdf-text-convert","ocr_converted":"pdf-to-hocr 1.1.37","format":"chOCR","original":"oakland-tribune-1912-06-09_text_pdfmeta.json","mtime":"1691433833","size":"7952453","md5":"538f646bfde2aa54548a05187bb5f60f","crc32":"97377151","sha1":"1a7652c639efec731d98d6373b7eb90a7e8a4a51"},{"name":"oakland-tribune-1912-06-09_djvu.txt","source":"derivative","format":"DjVuTXT","original":"oakland-tribune-1912-06-09_djvu.xml","mtime":"1691434554","size":"911420","md5":"383363d1928a4321eb20c32367715ba6","crc32":"2ce6e5b2","sha1":"1f635ec95960f90870829ce2dfda2dd5d49a7840"},{"name":"oakland-tribune-1912-06-09_djvu.xml","source":"derivative","format":"Djvu XML","original":"oakland-tribune-1912-06-09_hocr.html","mtime":"1691434503","size":"13026369","md5":"d51779d10374343d5e7c1ec0a74df446","crc32":"d4b45e90","sha1":"6d71210b2c46401a5f366ca03f48fdf90efffce6"},{"name":"oakland-tribune-1912-06-09_files.xml","source":"original","format":"Metadata","md5":"30096ba71a585c7d825e48c3f613e5cf","summation":"md5"},{"name":"oakland-tribune-1912-06-09_hocr.html","source":"derivative","hocr_char_to_word_module_version":"1.2.0","hocr_char_to_word_hocr_version":"1.1.45","ocr_module_version":"0.0.21","ocr_degraded":"pdf-text-convert","ocr_converted":"pdf-to-hocr 1.1.37","format":"hOCR","original":"oakland-tribune-1912-06-09_chocr.html.gz","mtime":"1691434485","size":"24450605","md5":"55fca6def8c554bdc76158d833a8b3c0","crc32":"42f5b017","sha1":"f76618aab2148fbcede1be0430c76ac6f760326f"},{"name":"oakland-tribune-1912-06-09_hocr_pageindex.json.gz","source":"derivative","hocr_pageindex_module_version":"1.0.0","hocr_pageindex_hocr_version":"1.1.15","format":"OCR Page Index","original":"oakland-tribune-1912-06-09_hocr.html","mtime":"1691434515","size":"569","md5":"f68a5b850bd1a49bfed9816a883029e8","crc32":"c34646c9","sha1":"9c4005fff573620e21b7d5ffb33de6f00b2f0cda"},{"name":"oakland-tribune-1912-06-09_hocr_searchtext.txt.gz","source":"derivative","hocr_fts_text_module_version":"1.1.0","hocr_fts_text_hocr_version":"1.1.15","word_conf_0_10":"0","word_conf_11_20":"0","word_conf_21_30":"0","word_conf_31_40":"0","word_conf_41_50":"0","word_conf_51_60":"0","word_conf_61_70":"0","word_conf_71_80":"0","word_conf_81_90":"0","word_conf_91_100":"148075","format":"OCR Search Text","original":"oakland-tribune-1912-06-09_hocr.html","mtime":"1691434533","size":"426150","md5":"d7326b8aa6124443d1618c33e730dcaf","crc32":"a5f34b33","sha1":"ebce3acdd0cb7186d809c80337fed0cb8a2e582f"},{"name":"oakland-tribune-1912-06-09_meta.sqlite","source":"original","mtime":"1690228708","size":"20480","md5":"9e678b820bf7161d6e1e28fbc3ace3b8","crc32":"34acedc9","sha1":"2c125a44fcaaeb1a15f11d72f33c642b326eb654","format":"Metadata"},{"name":"oakland-tribune-1912-06-09_meta.xml","source":"original","mtime":"1691434613","size":"1073","md5":"2d10ebf6aa22d76125c5e4ea83308e53","crc32":"0c8ada90","sha1":"3cbc601d354b957fea62addec45f3506345ed6cf","format":"Metadata"},{"name":"oakland-tribune-1912-06-09_page_numbers.json","source":"derivative","hocr_pagenumber_module_version":"1.0.3","hocr_pagenumber_hocr_version":"1.1.50","hocr_pagenumber_confidence":"0","format":"Page Numbers JSON","original":"oakland-tribune-1912-06-09_hocr.html","mtime":"1691434613","size":"7589","md5":"914b0836b544ffd8f257a23fed0e065f","crc32":"d2bed02c","sha1":"647338f3322bb7393560c8fda0e4f982b499f6b4"},{"name":"oakland-tribune-1912-06-09_scandata.xml","source":"derivative","format":"Scandata","original":"oakland-tribune-1912-06-09_djvu.xml","mtime":"1691434613","size":"14329","md5":"422f754efc337cf9765d022964aa23ef","crc32":"91d74bb1","sha1":"9e1713d09efd9865dad154dbc4855a307f2a6260"},{"name":"oakland-tribune-1912-06-09_text_pdfmeta.json","source":"derivative","pdf_metadata_json_module_version":"1.0.0","format":"Text PDF Metadata JSON","original":"oakland-tribune-1912-06-09.pdf","mtime":"1691433319","size":"57405","md5":"5fa103f4002a80f48d8fc92e702963c1","crc32":"e8d2d064","sha1":"c5e94b943d54c94d9e304eb4e1943d3bcbbec302"},{"name":"oakland-tribune-1912-06-09_tif.zip","source":"derivative","format":"Single Page Processed TIFF ZIP","original":"oakland-tribune-1912-06-09_text_pdfmeta.json","mtime":"1691433717","size":"15428853","md5":"22e49d713cfa103690df1c1790f5f32f","crc32":"17eb2b9f","sha1":"c8922e33b53b9721e4d9b93bb577c341da608959","filecount":"44"}],"files_count":16,"item_last_updated":1691434650,"item_size":80267759,"metadata":{"identifier":"oakland-tribune-1912-06-09","collection":["newspaperarchive-oakland-tribune","newspaperarchive","newspapers"],"coverage":"Oakland, California","date":"1912-06-09","language":"eng","mediatype":"texts","scanner":"Internet Archive Python library 3.0.0","title":"Oakland Tribune (1912-06-09)","uploader":"jake@archive.org","publicdate":"2023-07-24 19:58:07","addeddate":"2023-07-24 19:58:07","identifier-access":"http://archive.org/details/oakland-tribune-1912-06-09","identifier-ark":"ark:/13960/s2s01846w25","imagecount":"44","ocr_module_version":"0.0.21","ocr_degraded":"pdf-text-convert","ocr_converted":"pdf-to-hocr 1.1.37","page_number_confidence":"0","page_number_module_version":"1.0.3"},"page_numbers":{
+    "identifier": "oakland-tribune-1912-06-09",
+    "format-version": "2",
+    "archive-hocr-tools-version": "1.1.50",
+    "confidence": 0,
+    "pages": [
+        {
+            "leafNum": 0,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 1,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 2,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 3,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 4,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 5,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 6,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 7,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 8,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 9,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 10,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 11,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 12,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 13,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 14,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 15,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 16,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 17,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 18,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 19,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 20,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 21,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 22,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 23,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 24,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 25,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 26,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 27,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 28,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 29,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 30,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 31,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 32,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 33,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 34,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 35,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 36,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 37,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 38,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 39,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 40,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 41,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 42,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        },
+        {
+            "leafNum": 43,
+            "confidence": null,
+            "pageNumber": "",
+            "pageProb": null,
+            "wordConf": null
+        }
+    ]
+},"server":"ia801504.us.archive.org","text_pdfmeta":{
+    "version": {
+        "analysis": "0.0.1",
+        "spec": "0.0.1",
+        "pymupdf": "1.19.2",
+        "mupdf": "1.19.0"
+    },
+    "page_count": 44,
+    "page_data": [
+        {
+            "page_number": 0,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1176.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3266.42,
+                4435.78
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 10,
+                    "width": 3267,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1176.96,
+                        1597.0
+                    ],
+                    "transform": [
+                        1176.96,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 1,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1148.0,
+                1578.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3187.43,
+                4381.33
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 20,
+                    "width": 3189,
+                    "height": 4384,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.96,
+                        1148.64,
+                        1578.0
+                    ],
+                    "transform": [
+                        1148.64,
+                        0.0,
+                        -0.0,
+                        1578.96,
+                        0.0,
+                        -0.96
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 2,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1024.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                2844.23,
+                4435.78
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 31,
+                    "width": 2845,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1024.8,
+                        1597.0
+                    ],
+                    "transform": [
+                        1024.8,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 3,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1169.0,
+                1586.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 200,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3247.89,
+                4406.46
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 41,
+                    "width": 3248,
+                    "height": 4406,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.64,
+                        1169.04,
+                        1586.0
+                    ],
+                    "transform": [
+                        1169.04,
+                        0.0,
+                        -0.0,
+                        1586.64,
+                        0.0,
+                        -0.64
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 4,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1150.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3194.2,
+                4435.78
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 54,
+                    "width": 3195,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1150.32,
+                        1597.0
+                    ],
+                    "transform": [
+                        1150.32,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 5,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1171.0,
+                1581.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3252.44,
+                4391.22
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 65,
+                    "width": 3253,
+                    "height": 4392,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.6,
+                        1171.2,
+                        1581.0
+                    ],
+                    "transform": [
+                        1171.2,
+                        0.0,
+                        -0.0,
+                        1581.6,
+                        0.0,
+                        -0.6
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 6,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1171.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3252.53,
+                4435.78
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 76,
+                    "width": 3253,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1171.2,
+                        1597.0
+                    ],
+                    "transform": [
+                        1171.2,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 7,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1162.0,
+                1579.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 200,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3227.78,
+                4386.11
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 84,
+                    "width": 3228,
+                    "height": 4387,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.92,
+                        1162.08,
+                        1579.0
+                    ],
+                    "transform": [
+                        1162.08,
+                        0.0,
+                        -0.0,
+                        1579.92,
+                        0.0,
+                        -0.92
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 8,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1163.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3230.31,
+                4435.78
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 94,
+                    "width": 3231,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1163.52,
+                        1597.0
+                    ],
+                    "transform": [
+                        1163.52,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 9,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                951.0,
+                1579.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                2641.47,
+                4385.78
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 100,
+                    "width": 2642,
+                    "height": 4387,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        951.36,
+                        1579.0
+                    ],
+                    "transform": [
+                        951.36,
+                        0.0,
+                        -0.0,
+                        1579.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 10,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1176.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3266.42,
+                4435.78
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 113,
+                    "width": 3264,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1176.0,
+                        1597.0
+                    ],
+                    "transform": [
+                        1176.0,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 11,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1005.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                2791.46,
+                4435.78
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 125,
+                    "width": 2792,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1005.36,
+                        1597.0
+                    ],
+                    "transform": [
+                        1005.36,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 12,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1145.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 200,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3180.89,
+                4436.58
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 137,
+                    "width": 3181,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1145.04,
+                        1597.0
+                    ],
+                    "transform": [
+                        1145.04,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 13,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1096.0,
+                1579.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 200,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3044.78,
+                4386.59
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 149,
+                    "width": 3045,
+                    "height": 4387,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.68,
+                        1096.08,
+                        1579.0
+                    ],
+                    "transform": [
+                        1096.08,
+                        0.0,
+                        -0.0,
+                        1579.68,
+                        0.0,
+                        -0.68
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 14,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1169.0,
+                1589.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3246.56,
+                4412.98
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 160,
+                    "width": 3248,
+                    "height": 4414,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.76,
+                        1169.52,
+                        1589.0
+                    ],
+                    "transform": [
+                        1169.52,
+                        0.0,
+                        -0.0,
+                        1589.76,
+                        0.0,
+                        -0.76
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 15,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1167.0,
+                1590.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3241.0,
+                4415.76
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 168,
+                    "width": 3242,
+                    "height": 4417,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.96,
+                        1167.36,
+                        1590.0
+                    ],
+                    "transform": [
+                        1167.36,
+                        0.0,
+                        -0.0,
+                        1590.96,
+                        0.0,
+                        -0.96
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 16,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1167.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3241.42,
+                4435.78
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 177,
+                    "width": 3242,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1167.36,
+                        1597.0
+                    ],
+                    "transform": [
+                        1167.36,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 17,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1108.0,
+                1572.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3076.13,
+                4364.33
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 185,
+                    "width": 3078,
+                    "height": 4367,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.96,
+                        1108.8,
+                        1572.0
+                    ],
+                    "transform": [
+                        1108.8,
+                        0.0,
+                        -0.0,
+                        1572.96,
+                        0.0,
+                        -0.96
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 18,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1164.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3233.09,
+                4435.78
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 196,
+                    "width": 3234,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1164.48,
+                        1597.0
+                    ],
+                    "transform": [
+                        1164.48,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 19,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1108.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3077.55,
+                4435.78
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 207,
+                    "width": 3078,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1108.8,
+                        1597.0
+                    ],
+                    "transform": [
+                        1108.8,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 20,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1164.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3233.09,
+                4435.78
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 218,
+                    "width": 3234,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1164.48,
+                        1597.0
+                    ],
+                    "transform": [
+                        1164.48,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 21,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1125.0,
+                1595.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3124.67,
+                4430.08
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 230,
+                    "width": 3125,
+                    "height": 4431,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.52,
+                        1125.12,
+                        1595.0
+                    ],
+                    "transform": [
+                        1125.12,
+                        0.0,
+                        -0.0,
+                        1595.52,
+                        0.0,
+                        -0.52
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 22,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1125.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3124.77,
+                4435.78
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 242,
+                    "width": 3125,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1125.12,
+                        1597.0
+                    ],
+                    "transform": [
+                        1125.12,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 23,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1144.0,
+                1584.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3177.3,
+                4399.33
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 249,
+                    "width": 3178,
+                    "height": 4400,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.24,
+                        1144.32,
+                        1584.0
+                    ],
+                    "transform": [
+                        1144.32,
+                        0.0,
+                        -0.0,
+                        1584.24,
+                        0.0,
+                        -0.24
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 24,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1144.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3177.54,
+                4435.78
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 261,
+                    "width": 3178,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1144.32,
+                        1597.0
+                    ],
+                    "transform": [
+                        1144.32,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 25,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1077.0,
+                1571.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                2991.21,
+                4363.22
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 274,
+                    "width": 2992,
+                    "height": 4364,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.28,
+                        1077.36,
+                        1571.0
+                    ],
+                    "transform": [
+                        1077.36,
+                        0.0,
+                        -0.0,
+                        1571.28,
+                        0.0,
+                        -0.28
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 26,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1188.0,
+                1589.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3298.51,
+                4411.89
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 285,
+                    "width": 3298,
+                    "height": 4414,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.76,
+                        1188.0,
+                        1589.0
+                    ],
+                    "transform": [
+                        1188.0,
+                        0.0,
+                        -0.0,
+                        1589.76,
+                        0.0,
+                        -0.76
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 27,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1035.0,
+                1586.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                2874.57,
+                4404.89
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 298,
+                    "width": 2875,
+                    "height": 4406,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.4,
+                        1035.84,
+                        1586.0
+                    ],
+                    "transform": [
+                        1035.84,
+                        0.0,
+                        -0.0,
+                        1586.4,
+                        0.0,
+                        -0.4
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 28,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1160.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3221.98,
+                4435.78
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 310,
+                    "width": 3223,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1160.64,
+                        1597.0
+                    ],
+                    "transform": [
+                        1160.64,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 29,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1042.0,
+                1560.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                2893.44,
+                4331.84
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 321,
+                    "width": 2895,
+                    "height": 4331,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        0.0,
+                        1042.56,
+                        1560.0
+                    ],
+                    "transform": [
+                        1042.56,
+                        0.0,
+                        -0.0,
+                        1560.0,
+                        0.0,
+                        0.0
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 30,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1130.0,
+                1589.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3137.47,
+                4411.89
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 334,
+                    "width": 3139,
+                    "height": 4414,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.76,
+                        1130.88,
+                        1589.0
+                    ],
+                    "transform": [
+                        1130.88,
+                        0.0,
+                        -0.0,
+                        1589.76,
+                        0.0,
+                        -0.76
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 31,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1138.0,
+                1578.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 200,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3161.11,
+                4383.33
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 346,
+                    "width": 3162,
+                    "height": 4384,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.24,
+                        1138.8,
+                        1578.0
+                    ],
+                    "transform": [
+                        1138.8,
+                        0.0,
+                        -0.0,
+                        1578.24,
+                        0.0,
+                        -0.24
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 32,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1157.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3213.65,
+                4435.78
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 359,
+                    "width": 3214,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1157.52,
+                        1597.0
+                    ],
+                    "transform": [
+                        1157.52,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 33,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1026.0,
+                1578.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                2848.48,
+                4381.0
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 371,
+                    "width": 2848,
+                    "height": 4381,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        0.0,
+                        1026.0,
+                        1578.0
+                    ],
+                    "transform": [
+                        1026.0,
+                        0.0,
+                        -0.0,
+                        1578.0,
+                        0.0,
+                        0.0
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 34,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1169.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3246.98,
+                4435.78
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 383,
+                    "width": 3248,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1169.76,
+                        1597.0
+                    ],
+                    "transform": [
+                        1169.76,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 35,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1159.0,
+                1578.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 200,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3219.44,
+                4383.33
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 394,
+                    "width": 3220,
+                    "height": 4384,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.24,
+                        1159.68,
+                        1578.0
+                    ],
+                    "transform": [
+                        1159.68,
+                        0.0,
+                        -0.0,
+                        1578.24,
+                        0.0,
+                        -0.24
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 36,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1159.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3219.2,
+                4435.78
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 405,
+                    "width": 3220,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1159.68,
+                        1597.0
+                    ],
+                    "transform": [
+                        1159.68,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 37,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1048.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 200,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                2911.11,
+                4436.11
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 417,
+                    "width": 2912,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1048.32,
+                        1597.0
+                    ],
+                    "transform": [
+                        1048.32,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 38,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1155.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3208.09,
+                4435.78
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 428,
+                    "width": 3209,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1155.84,
+                        1597.0
+                    ],
+                    "transform": [
+                        1155.84,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 39,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1153.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3202.54,
+                4435.78
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 438,
+                    "width": 3203,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1153.68,
+                        1597.0
+                    ],
+                    "transform": [
+                        1153.68,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 40,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1134.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3149.76,
+                4435.78
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 449,
+                    "width": 3150,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1134.96,
+                        1597.0
+                    ],
+                    "transform": [
+                        1134.96,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 41,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1071.0,
+                1571.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                2974.55,
+                4363.22
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 461,
+                    "width": 2975,
+                    "height": 4364,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.28,
+                        1071.36,
+                        1571.0
+                    ],
+                    "transform": [
+                        1071.36,
+                        0.0,
+                        -0.0,
+                        1571.28,
+                        0.0,
+                        -0.28
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 42,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1125.0,
+                1589.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3124.67,
+                4413.42
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 475,
+                    "width": 3125,
+                    "height": 4414,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.76,
+                        1125.12,
+                        1589.0
+                    ],
+                    "transform": [
+                        1125.12,
+                        0.0,
+                        -0.0,
+                        1589.76,
+                        0.0,
+                        -0.76
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        },
+        {
+            "page_number": 43,
+            "page_rotation": 0,
+            "page_language": null,
+            "page_rect": [
+                0.0,
+                0.0,
+                1152.0,
+                1597.0
+            ],
+            "estimated_scale": 2.78,
+            "estimated_ppi": 199,
+            "estimated_default_render_res": [
+                0.0,
+                0.0,
+                3199.76,
+                4435.78
+            ],
+            "has_text_layer": true,
+            "image_data": [
+                {
+                    "xref": 486,
+                    "width": 3198,
+                    "height": 4437,
+                    "depth": 1,
+                    "label": "im1",
+                    "bbox": [
+                        0.0,
+                        -0.44,
+                        1152.0,
+                        1597.0
+                    ],
+                    "transform": [
+                        1152.0,
+                        0.0,
+                        -0.0,
+                        1597.44,
+                        0.0,
+                        -0.44
+                    ],
+                    "mode": "1",
+                    "mask": null
+                }
+            ],
+            "page_without_images_color_mode": "Bitonal"
+        }
+    ],
+    "imagestack_image_format": "Bitonal"
+},"uniq":1548922253,"workable_servers":["ia801504.us.archive.org","ia601504.us.archive.org"]}

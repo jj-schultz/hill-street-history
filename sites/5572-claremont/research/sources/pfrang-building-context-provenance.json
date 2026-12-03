@@ -1,0 +1,38 @@
+{
+  "retrieved": "2026-12-03",
+  "primary": {
+    "url": "https://archive.org/details/oakland-tribune-1912-06-09/page/n36/mode/1up",
+    "pdf_page_1based": 37,
+    "printed_page": 45,
+    "pdf_sha256": "9b82fc4cf7c711bd452221a4e792e86c206a94461f7e3b6d8f762e180f54667e",
+    "article_pdf_rect": [
+      343,
+      88,
+      820,
+      630
+    ],
+    "report_pdf_rect": [
+      343,
+      540,
+      820,
+      630
+    ],
+    "render_scale": 4,
+    "public_width": 1400,
+    "reading": "Wickham Havens Incorporated report C. J. Pfrang purchased 46 lots; amount close to $50,000; bungalows planned under Havenscourt architectural bureau.",
+    "limits": "Developer-attributed purchase/plans, not independent sale verification or completion evidence; no architect identified for 5572."
+  },
+  "later_study": {
+    "url": "https://static1.squarespace.com/static/601ecc4b7b0ff91513eaa91e/t/64595bc21197690497b61231/1683577796859/VOL%2B11%2BNO%2B03.pdf",
+    "publication": "Oakland Heritage Alliance News",
+    "volume": 11,
+    "issue": 3,
+    "date": "Winter 1991\u201392",
+    "article": "The Pfrang Brothers of Rockridge",
+    "author": "Jennifer Katz",
+    "pages": "1\u20134",
+    "sha256": "b3d07c443b3fbf7b16c223a7443c66f03458274e2a1a93b0a2561c97c39817cf",
+    "limits": "Later research/family recollections, not contemporary permit evidence for this house. No modern article images republished."
+  },
+  "other_leads": "LocalWiki 1928 clippings identify Herbert C./H.C.; 1930 caption identifies C.J. at Golden Gate/Acacia/Ocean View. Original1930IA metadata returns empty object, not verified issue date/coverage; no clipping or specific commission published from that lead."
+}
