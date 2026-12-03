@@ -111,5 +111,34 @@
     "label": "Approximate modern county lot on the 2014 regional watershed map, aligned to nearby street junctions and checked against the printed scale",
     "approximate": true,
     "inset": true
+  },
+  {
+    "source": "aerial-1965-cas65130-6191.jpg",
+    "points": [
+      [
+        657.1157384062982,
+        966.1067356569905
+      ],
+      [
+        653.2888654257029,
+        971.4070985220999
+      ],
+      [
+        639.9068858070385,
+        963.3755101466819
+      ],
+      [
+        643.7340869680806,
+        958.0749452842806
+      ],
+      [
+        657.1157384062982,
+        966.1067356569905
+      ]
+    ],
+    "label": "Approximate modern lot on May 14, 1965 aerial photograph, aligned using three street junctions and checked against two others",
+    "approximate": true,
+    "inset": true,
+    "inset_top": false
   }
 ]

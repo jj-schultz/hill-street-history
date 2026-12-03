@@ -1,0 +1,25 @@
+{
+ "spatialReference": {
+  "wkid": 4326,
+  "latestWkid": 4326
+ },
+ "candidates": [
+  {
+   "address": "College Ave & Birch Ct, Oakland, California, 94618",
+   "location": {
+    "x": -122.251933013206,
+    "y": 37.845982796441
+   },
+   "score": 100,
+   "attributes": {
+    
+   },
+   "extent": {
+    "xmin": -122.252933013206,
+    "ymin": 37.844982796441,
+    "xmax": -122.250933013206,
+    "ymax": 37.846982796441
+   }
+  }
+ ]
+}

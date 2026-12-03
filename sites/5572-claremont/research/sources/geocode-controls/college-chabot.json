@@ -1,0 +1,25 @@
+{
+ "spatialReference": {
+  "wkid": 4326,
+  "latestWkid": 4326
+ },
+ "candidates": [
+  {
+   "address": "College Ave & Chabot Rd, Oakland, California, 94618",
+   "location": {
+    "x": -122.252039966291,
+    "y": 37.84712298673
+   },
+   "score": 100,
+   "attributes": {
+    
+   },
+   "extent": {
+    "xmin": -122.253039966291,
+    "ymin": 37.84612298673,
+    "xmax": -122.251039966291,
+    "ymax": 37.84812298673
+   }
+  }
+ ]
+}

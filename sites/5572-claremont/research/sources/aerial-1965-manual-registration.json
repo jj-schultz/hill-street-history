@@ -1,0 +1,110 @@
+{
+  "source": "aerial-1965-cas65130-6191.tif",
+  "review_width": 1600,
+  "native_width": 5617,
+  "world_crs": "EPSG:26910",
+  "world_origin": [
+    565678.4282046893,
+    4189108.575923933
+  ],
+  "centered_world_to_review_affine": [
+    [
+      0.548054871406702,
+      -0.020992503311888497
+    ],
+    [
+      0.047069141436619465,
+      -0.5292205865159846
+    ],
+    [
+      796.9999999999501,
+      782.0000000000839
+    ]
+  ],
+  "controls_review_pixels": {
+    "claremont-college": [
+      866,
+      642
+    ],
+    "forest-claremont": [
+      658,
+      929
+    ],
+    "college-chabot": [
+      867,
+      775
+    ]
+  },
+  "independent_checks": {
+    "college-birch": {
+      "observed_review_pixels": [
+        870,
+        846
+      ],
+      "predicted_review_pixels": [
+        866.7615689720317,
+        841.6908058974657
+      ],
+      "residual_review_pixels": 5.390416434397672
+    },
+    "claremont-chabot": {
+      "observed_review_pixels": [
+        721.5,
+        842.5
+      ],
+      "predicted_review_pixels": [
+        720.964233766595,
+        842.1856834975904
+      ],
+      "residual_review_pixels": 0.6211604627984182
+    }
+  },
+  "county_parcel_review_pixels": [
+    [
+      657.1157384062982,
+      966.1067356569905
+    ],
+    [
+      653.2888654257029,
+      971.4070985220999
+    ],
+    [
+      639.9068858070385,
+      963.3755101466819
+    ],
+    [
+      643.7340869680806,
+      958.0749452842806
+    ],
+    [
+      657.1157384062982,
+      966.1067356569905
+    ]
+  ],
+  "county_parcel_native_pixels": [
+    [
+      2306.8869391426106,
+      3391.6384588658225
+    ],
+    [
+      2293.4522231851083,
+      3410.246045249147
+    ],
+    [
+      2246.4731109863346,
+      3382.0501503086953
+    ],
+    [
+      2259.9089790623184,
+      3363.4418547886276
+    ],
+    [
+      2306.8869391426106,
+      3391.6384588658225
+    ]
+  ],
+  "accepted": true,
+  "limits": "Manual alignment, non-orthorectified 1965 aerial. Independent residuals do not prove surveyed lot accuracy.",
+  "acceptance_scope": "Approximate orientation of modern county lot; not a surveyed boundary or exact historic footprint.",
+  "validation_note": "Three manually identified street junctions set the affine transform. Two additional junctions were checked independently, with residuals 0.62 and 5.39 review pixels. No independent accuracy for the lot itself is established. Do not use the regional aerial for legal boundaries or exact building placement."
+}

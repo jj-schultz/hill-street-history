@@ -16,7 +16,7 @@ def overlay(name,points,label,approximate=False,inset=False,inset_top=False):
     pts=' '.join(f'{x:.2f},{y:.2f}'for x,y in points)
     center=[sum(p[i]for p in points[:-1])/len(points[:-1])for i in [0,1]]
     stroke=max(2.2,w/650)
-    parts=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc"><title id="title">{html.escape(label)}</title><desc id="desc">Original historical map with a red lot outline added for orientation. '+('Historical alignment is approximate.'if approximate else'The outline follows the property lines shown on this map.')+f'</desc><defs><image id="source" width="{w}" height="{h}" href="{uri}"/></defs><use href="#source"/>']
+    parts=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc"><title id="title">{html.escape(label)}</title><desc id="desc">Original historical map or aerial photograph with a red lot outline added for orientation. '+('Historical alignment is approximate.'if approximate else'The outline follows the property lines shown on this map.')+f'</desc><defs><image id="source" width="{w}" height="{h}" href="{uri}"/></defs><use href="#source"/>']
     parts+=[f'<polygon points="{pts}" fill="none" stroke="white" stroke-width="{stroke+2}" stroke-linejoin="round"/><polygon points="{pts}" fill="none" stroke="#d71920" stroke-width="{stroke}" stroke-linejoin="round"/>']
     if inset:
         box=min(w*.28,500);x=w-box-30;y=30 if inset_top else h-box-70;view=100
