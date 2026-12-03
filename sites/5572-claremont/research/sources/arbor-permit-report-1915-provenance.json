@@ -1,0 +1,30 @@
+{
+  "source": "https://archive.org/download/oakland-tribune-1915-11-14/oakland-tribune-1915-11-14.pdf",
+  "source_sha256": "d727edf458ed7663b19cc48ca2d62160b0e9d205df602603adfbd229a02fb4e6",
+  "published": "1915-11-14",
+  "printed_page": 40,
+  "pdf_page": 40,
+  "clip_pdf_points": [
+    29,
+    681,
+    201,
+    710
+  ],
+  "render_scale": 6,
+  "public_asset": "arbor-permit-report-1915.jpg",
+  "reading": "Boyd Carlos Company; one-story five-room dwelling, east side of Arbor avenue, 157 feet north of Hudson; additional cost. Numeric amount omitted because surviving print is unclear and OCR is unreliable. Newspaper permit report, not original permit or completion certificate. No exact modern address or identification of company partners inferred.",
+  "preceding_week": {
+    "source": "https://archive.org/download/oakland-tribune-1915-11-07/oakland-tribune-1915-11-07.pdf",
+    "sha256": "73d2f38a6b967dc58eba06eb6fda4bf84176425f4efed35f0bfde83c71a13787",
+    "printed_page": 47,
+    "pdf_page": 47,
+    "clip_pdf_points": [
+      49,
+      890,
+      218,
+      932
+    ],
+    "public_asset": "arbor-building-report-1915.jpg",
+    "reading": "Boyd, Carlos & Company: 1-story garage north side Hudson100feetwestMiles; 1-story5-roomdwelling eastsideArbor, northHudson. PublicationNovember7predatesplatfilingNovember9; notcompletionproof."
+  }
+}
