@@ -1,0 +1,29 @@
+{
+  "item": "polksoaklandcali1935rlpo",
+  "volume": 1935,
+  "misleading_general_metadata_date": 1928,
+  "visible_printed_page": 641,
+  "source_url": "https://archive.org/download/polksoaklandcali1935rlpo/page/n642.jpg",
+  "physical_scan_filename": "polksoaklandcali1935rlpo_0659.jpg",
+  "hocr_index": 659,
+  "image_shortcut_index": 642,
+  "pdf_page_1based": 643,
+  "title_pdf_page_1based": 5,
+  "pdf_bytes_verified": 135095752,
+  "pdf_pages": 990,
+  "crop_box": [
+    800,
+    105,
+    1460,
+    397
+  ],
+  "native_dimensions": [
+    2388,
+    3154
+  ],
+  "public_crop_dimensions": [
+    1100,
+    487
+  ],
+  "verification": "Visually read original page641: OLSON heading at top of middle column, Frank W r5572 Claremont av. No occupation on this entry. Visually read original title page: VOL1935 XLIII, copyright1935, R.L.Polk &Co. Does not resolve identity/continuity with1918FrankW or1921FredW."
+}
