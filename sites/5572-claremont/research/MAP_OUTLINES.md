@@ -19,3 +19,14 @@ User rule, December 3, 2026: “For every map that shows the location, show a re
 - 1931 and1965 aerials: image centers are indexed near the site, but frame registration remains unresolved. Use multiple stable road intersections and check independent residuals before drawing a small lot outline.
 
 External links to unmodified original documents remain source citations. Preserve original scans privately and generate separate annotated display assets. Update captions to explain red outlines and any approximate alignment. Review the full History page and all six pages before the next publication. Latest verified public edition: December3,1:17PM Pacific; do not claim these drafts are live.
+
+
+## Published outline update — December 3, 1:44 PM Pacific
+
+Eight self-contained annotated SVGs are now displayed:1857full/detail,1868VernonPark,1911full/block,1915ClaremontOaks,and1950house/block. ModernparcelSVG isred;newUSGSterrain map uses the actual county polygon inred. Originals moved to sources/public-map-originals, outsidepublicoutput; originalarchival external links retained. Captions explicitly distinguish approximate modern overlays from historical lot lines.
+
+1857alignment: CityofBerkeley HistoricMapsPhotosMapServer layer14 georeferences the same map. SIFTfit to countycopy:521inliers,483distinctreferencepointlocations,104held-outcorrespondences,median1.04px,95thpercentile2.38px. Transferfull→detail:1869inliers,median0.26px,95thpercentile0.87px. These residuals check image-copy alignment, not the municipality’s absolute geographic accuracy; all lot positions remain labeledapproximate.
+
+1911uses printedscale1.5pixels/foot (0–150feet≈224.4pixels), Forest/Claremontstreetintersection, and the countyparcel’sstreetbearing. 1868uses Forest/Telegraphstreettie and originalblockQgeometry, with approximatealignmentexplicit. 1915outlinesonlythewesternportionoflot12.1950tracesexistinglotlinesandtransfersidenticalpointsintoblockexcerpt. Geometryandcontrolsareinmap-outline-manifest.json,map-outline-extra.json,andmap-outline-control-validation.json.
+
+Remaining: watershedandtwoaerials. Watershedcandidateintersectionsgave3.75pxfourthcontrolresidual,butvisualfreewaycheckdidnotcorroborateit; candidatewasREJECTED andnotpublished. Existingunoutlinedwatershedimageisretainedpendingbetteralignment. Aerialfitsfrommodernand1996referencesfailed; a1965→1931fitwith13nominalinlierswasdegenerate(only4distinctreferenceand2distincttargetlocations),explicitlyREJECTED. Neveruseitsnear-zeroheld-outresidualasvalidation. Noaerialoutlinepublished.

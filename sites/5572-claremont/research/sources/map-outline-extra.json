@@ -1,0 +1,87 @@
+[
+  {
+    "source": "sanborn-1911-sheet295.jpg",
+    "points": [
+      [
+        942.5515263119302,
+        343.2624574098811
+      ],
+      [
+        942.5529517870127,
+        400.0658379137915
+      ],
+      [
+        792.5941103638376,
+        400.17643572228434
+      ],
+      [
+        792.5941103638376,
+        343.370071145817
+      ],
+      [
+        942.5515263119302,
+        343.2624574098811
+      ]
+    ],
+    "label": "Approximate future modern lot, using Forest/Claremont intersection, street bearing and printed scale",
+    "approximate": true,
+    "inset": false
+  },
+  {
+    "source": "sanborn-1911-block.jpg",
+    "points": [
+      [
+        162.55152631193016,
+        253.2624574098811
+      ],
+      [
+        162.55295178701272,
+        310.0658379137915
+      ],
+      [
+        12.594110363837558,
+        310.17643572228434
+      ],
+      [
+        12.594110363837558,
+        253.370071145817
+      ],
+      [
+        162.55152631193016,
+        253.2624574098811
+      ]
+    ],
+    "label": "Same approximate future lot transferred into the block excerpt",
+    "approximate": true,
+    "inset": false
+  },
+  {
+    "source": "vernon-park-1868.jpg",
+    "points": [
+      [
+        1148.9197127398716,
+        392.6544838337669
+      ],
+      [
+        1140.7862831170303,
+        398.0371939937618
+      ],
+      [
+        1126.5608282528055,
+        376.5753613650111
+      ],
+      [
+        1134.6948202325902,
+        371.1925725548594
+      ],
+      [
+        1148.9197127398716,
+        392.6544838337669
+      ]
+    ],
+    "label": "Approximate future modern lot using the Forest/Claremont street tie and original block Q geometry",
+    "approximate": true,
+    "inset": true,
+    "inset_top": true
+  }
+]

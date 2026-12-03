@@ -289,3 +289,12 @@ USGS dynamic elevation query/export calls timed out after bounded25seconds; no r
 Tile full download timed out at83,868,283bytes; ignored .local/.../usgs-alameda-x56y419.tif is incomplete, not a valid archived source. Rasterio HTTP ranges successfully retrieved only the complete2000x2000window aroundparcel into research/sources/usgs-claremont-dem-2km.tif,EPSG26910,1m cells, elevation27.6698–109.9481m acrosswindow. These are modern terrain values over the whole window, not a property survey. Saved rendering parameters, projected county polygon, and reproducible script. Preview uses315°azimuth/45°altitude, verticalexaggeration1, red actualcountyparceloutline, scale500m andgridnorth. No historiccreek orroadinterpretation made.
 
 User required red lot/house outlines on every location map and explicitly requested AGENTS.md remember the rule. Root rule committed/pushed e13f1e7. New terrain preview complies; modern parcelSVG changed tored in source. Full existing-map retrofit is in progress; MAP_OUTLINES.md inventories supported tracings and unresolved registrations. None of this turn’s map drafts have been published yet.
+
+
+### Thirteenth edition: red lot outlines, December 3, 2026 at 1:44 PM Pacific
+
+Applieduser’sred-outlinepreference toeighthistorical-mapdisplayassetsplusmodernparceldiagramandnewUSGSlidar-derivedterrainview. Code-nativeSVGoverlaysembedunchangedoriginalraster; redpolygonsandlabeledenlargementsareseparatevectorgraphics. Sourceoriginalsretainedprivately. Didnotusegenerativeimagery or alterhistoricmapgeometry. Methods,measurements,andrejectedfitsdocumentedinMAP_OUTLINES.md andregistrationJSON.
+
+FullHistorynarrativereview:readall15eventsandcaptions inchronologicalorder,includingalljoinsandstableanchors; onlymapcaptionschanged,with1857/1870/2026dateskeptdistinct. Readallsixsitepages. Verified15illustratedentries,7HTMLoutputs,8outlinedSVGswithparseableXMLandredpolygonstrokes,localassets/links/bookmarks/chronology,andprivate-sourceexclusion. Watershedcandidatefailedfinalvisualcheckandwasremovedbeforerelease;existingwideraerialsremainunregistered. Do notclaimtheentireoutlineauditcomplete.
+
+Cloudflareverified41/41filesuploadedandSuccess. LiveHistoryhas15entries;1950imageusesoutlinedSVGandloadswidth1000;itscaptionexplainstheredlotlines. LiveLand&placehasTerrainbeneaththestreetsandnewterrainimage loadedwidth1600. Thisverifiedreleaseiswithin30minutesof1:17PMedition. Finalverificationtime:1:44 PM Pacific.

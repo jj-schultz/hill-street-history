@@ -1,0 +1,25 @@
+{
+ "spatialReference": {
+  "wkid": 4326,
+  "latestWkid": 4326
+ },
+ "candidates": [
+  {
+   "address": "Hudson St & Claremont Ave, Oakland, California, 94618",
+   "location": {
+    "x": -122.257600017943,
+    "y": 37.842906009333
+   },
+   "score": 100,
+   "attributes": {
+    
+   },
+   "extent": {
+    "xmin": -122.258600017943,
+    "ymin": 37.841906009333,
+    "xmax": -122.256600017943,
+    "ymax": 37.843906009333
+   }
+  }
+ ]
+}

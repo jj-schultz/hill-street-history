@@ -1,0 +1,25 @@
+{
+ "spatialReference": {
+  "wkid": 4326,
+  "latestWkid": 4326
+ },
+ "candidates": [
+  {
+   "address": "Ashby Ave & College Ave, Berkeley, California, 94705",
+   "location": {
+    "x": -122.253053003109,
+    "y": 37.857040999391
+   },
+   "score": 100,
+   "attributes": {
+    
+   },
+   "extent": {
+    "xmin": -122.254053003109,
+    "ymin": 37.856040999391,
+    "xmax": -122.252053003109,
+    "ymax": 37.858040999391
+   }
+  }
+ ]
+}

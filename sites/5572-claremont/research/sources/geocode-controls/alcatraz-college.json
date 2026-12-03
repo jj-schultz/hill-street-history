@@ -1,0 +1,25 @@
+{
+ "spatialReference": {
+  "wkid": 4326,
+  "latestWkid": 4326
+ },
+ "candidates": [
+  {
+   "address": "Alcatraz Ave & College Ave, Berkeley, California, 94705",
+   "location": {
+    "x": -122.252476998722,
+    "y": 37.851263018256
+   },
+   "score": 99.19,
+   "attributes": {
+    
+   },
+   "extent": {
+    "xmin": -122.253476998722,
+    "ymin": 37.850263018256,
+    "xmax": -122.251476998722,
+    "ymax": 37.852263018256
+   }
+  }
+ ]
+}

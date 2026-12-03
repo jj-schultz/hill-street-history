@@ -1,0 +1,80 @@
+{
+  "1911_scale_pixels_per_foot": 1.5,
+  "1911_anchor_pixel": [
+    740,
+    62
+  ],
+  "1911_anchor_geocode": {
+    "address": "Forest St & Claremont Ave, Oakland, California, 94618",
+    "location": {
+      "x": -122.256128993936,
+      "y": 37.84465401333
+    },
+    "score": 100,
+    "attributes": {},
+    "extent": {
+      "xmin": -122.257128993936,
+      "ymin": 37.84365401333,
+      "xmax": -122.255128993936,
+      "ymax": 37.84565401333
+    }
+  },
+  "watershed_control_names": [
+    "ashby-college",
+    "alcatraz-college",
+    "alcatraz-telegraph"
+  ],
+  "watershed_control_pixels": [
+    [
+      889,
+      514
+    ],
+    [
+      899,
+      632
+    ],
+    [
+      782,
+      648
+    ]
+  ],
+  "watershed_affine": [
+    [
+      0.16593803437313662,
+      0.009602299476682952
+    ],
+    [
+      -0.0011551322218427986,
+      -0.18334548430363207
+    ],
+    [
+      -88143.13946928356,
+      763339.1751505875
+    ]
+  ],
+  "watershed_fourth_control_pixels": [
+    794,
+    530
+  ],
+  "watershed_fourth_control_predicted": [
+    792.2413889162826,
+    526.6832843226148
+  ],
+  "watershed_fourth_residual_pixels": 3.7541065286411985,
+  "vernon1868": {
+    "anchor_image": [
+      1170,
+      337
+    ],
+    "anchor": "Forest/Claremont modern intersection, matched with Forest/Telegraph on the earlier drawing",
+    "original_block_Q_frontage_feet": 633.2,
+    "frontage_image_vector": [
+      136,
+      -90
+    ],
+    "pixels_per_meter": 0.844991408547518,
+    "approximate": true
+  },
+  "watershed_accepted": false,
+  "watershed_rejection_reason": "Final visual review did not corroborate the outline relative to the freeway; road intersection picks require refinement. Not published."
+}

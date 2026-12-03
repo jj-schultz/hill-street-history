@@ -1,0 +1,242 @@
+[
+  {
+    "source": "research/sources/public-map-originals/peralta-ranchos-1857.jpg",
+    "output": "assets/peralta-ranchos-1857-outlined.svg",
+    "width": 2400,
+    "height": 1754,
+    "points": [
+      [
+        1257.0652465038197,
+        907.1363909397002
+      ],
+      [
+        1258.2817219092121,
+        908.0622048956453
+      ],
+      [
+        1255.8424090322028,
+        911.3472931508616
+      ],
+      [
+        1254.6258436443798,
+        910.421383723167
+      ],
+      [
+        1257.0652465038197,
+        907.1363909397002
+      ]
+    ],
+    "approximate": true,
+    "basis": "Modern county lot on 1857 map, aligned through City of Berkeley GIS"
+  },
+  {
+    "source": "research/sources/public-map-originals/peralta-temescal-1857.jpg",
+    "output": "assets/peralta-temescal-1857-outlined.svg",
+    "width": 1800,
+    "height": 1473,
+    "points": [
+      [
+        720.8639173076045,
+        759.4572319102024
+      ],
+      [
+        723.8572784512003,
+        761.7353932660568
+      ],
+      [
+        717.8552534933855,
+        769.8186828239562
+      ],
+      [
+        714.8616714745469,
+        767.5402881803542
+      ],
+      [
+        720.8639173076045,
+        759.4572319102024
+      ]
+    ],
+    "approximate": true,
+    "basis": "Modern county lot on 1857 map, aligned through City of Berkeley GIS"
+  },
+  {
+    "source": "research/sources/public-map-originals/claremont-oaks-1915.png",
+    "output": "assets/claremont-oaks-1915-outlined.svg",
+    "width": 2400,
+    "height": 1599,
+    "points": [
+      [
+        708,
+        181
+      ],
+      [
+        943,
+        181
+      ],
+      [
+        943,
+        269
+      ],
+      [
+        708,
+        269
+      ],
+      [
+        708,
+        181
+      ]
+    ],
+    "approximate": true,
+    "basis": "Approximate modern parcel within original Claremont Oaks lot 12"
+  },
+  {
+    "source": "research/sources/public-map-originals/sanborn-1950-house.jpg",
+    "output": "assets/sanborn-1950-house-outlined.svg",
+    "width": 1000,
+    "height": 1044,
+    "points": [
+      [
+        164,
+        385
+      ],
+      [
+        650,
+        376
+      ],
+      [
+        650,
+        588
+      ],
+      [
+        165,
+        595
+      ],
+      [
+        164,
+        385
+      ]
+    ],
+    "approximate": false,
+    "basis": "Lot around 5572 Claremont as drawn on the October 1950 Sanborn map"
+  },
+  {
+    "source": "research/sources/public-map-originals/sanborn-1950-block.jpg",
+    "output": "assets/sanborn-1950-block-outlined.svg",
+    "width": 1000,
+    "height": 1351,
+    "points": [
+      [
+        33.19639639639636,
+        342.09009009009003
+      ],
+      [
+        222.34234234234228,
+        338.58738738738737
+      ],
+      [
+        222.34234234234228,
+        421.09549549549547
+      ],
+      [
+        33.58558558558556,
+        423.8198198198199
+      ],
+      [
+        33.19639639639636,
+        342.09009009009003
+      ]
+    ],
+    "approximate": false,
+    "basis": "Same 1950 lot tracing transferred to the block excerpt"
+  },
+  {
+    "source": "research/sources/public-map-originals/sanborn-1911-sheet295.jpg",
+    "output": "assets/sanborn-1911-sheet295-outlined.svg",
+    "width": 1623,
+    "height": 1949,
+    "points": [
+      [
+        942.5515263119302,
+        343.2624574098811
+      ],
+      [
+        942.5529517870127,
+        400.0658379137915
+      ],
+      [
+        792.5941103638376,
+        400.17643572228434
+      ],
+      [
+        792.5941103638376,
+        343.370071145817
+      ],
+      [
+        942.5515263119302,
+        343.2624574098811
+      ]
+    ],
+    "approximate": true,
+    "basis": "Approximate future modern lot, using Forest/Claremont intersection, street bearing and printed scale"
+  },
+  {
+    "source": "research/sources/public-map-originals/sanborn-1911-block.jpg",
+    "output": "assets/sanborn-1911-block-outlined.svg",
+    "width": 760,
+    "height": 1020,
+    "points": [
+      [
+        162.55152631193016,
+        253.2624574098811
+      ],
+      [
+        162.55295178701272,
+        310.0658379137915
+      ],
+      [
+        12.594110363837558,
+        310.17643572228434
+      ],
+      [
+        12.594110363837558,
+        253.370071145817
+      ],
+      [
+        162.55152631193016,
+        253.2624574098811
+      ]
+    ],
+    "approximate": true,
+    "basis": "Same approximate future lot transferred into the block excerpt"
+  },
+  {
+    "source": "research/sources/public-map-originals/vernon-park-1868.jpg",
+    "output": "assets/vernon-park-1868-outlined.svg",
+    "width": 2800,
+    "height": 1565,
+    "points": [
+      [
+        1148.9197127398716,
+        392.6544838337669
+      ],
+      [
+        1140.7862831170303,
+        398.0371939937618
+      ],
+      [
+        1126.5608282528055,
+        376.5753613650111
+      ],
+      [
+        1134.6948202325902,
+        371.1925725548594
+      ],
+      [
+        1148.9197127398716,
+        392.6544838337669
+      ]
+    ],
+    "approximate": true,
+    "basis": "Approximate future modern lot using the Forest/Claremont street tie and original block Q geometry"
+  }
+]

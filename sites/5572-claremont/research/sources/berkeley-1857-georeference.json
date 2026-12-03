@@ -1,0 +1,16 @@
+{
+ "href": "https://gis.cityofberkeley.info/arcgis/rest/directories/arcgisoutput/Planning/HistoricMapsPhotos_MapServer/_ags_map27ca740fffe743a8a1fe112fe58f3056.png",
+ "width": 1500,
+ "height": 1600,
+ "extent": {
+  "xmin": -13617086.811455801,
+  "ymin": 4552619.8461126713,
+  "xmax": -13603868.272223387,
+  "ymax": 4566719.6212939136,
+  "spatialReference": {
+   "wkid": 102100,
+   "latestWkid": 3857
+  }
+ },
+ "scale": 33306.488933129447
+}

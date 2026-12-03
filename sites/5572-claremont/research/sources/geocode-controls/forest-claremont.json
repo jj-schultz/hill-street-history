@@ -1,0 +1,25 @@
+{
+ "spatialReference": {
+  "wkid": 4326,
+  "latestWkid": 4326
+ },
+ "candidates": [
+  {
+   "address": "Forest St & Claremont Ave, Oakland, California, 94618",
+   "location": {
+    "x": -122.256128993936,
+    "y": 37.84465401333
+   },
+   "score": 100,
+   "attributes": {
+    
+   },
+   "extent": {
+    "xmin": -122.257128993936,
+    "ymin": 37.84365401333,
+    "xmax": -122.255128993936,
+    "ymax": 37.84565401333
+   }
+  }
+ ]
+}

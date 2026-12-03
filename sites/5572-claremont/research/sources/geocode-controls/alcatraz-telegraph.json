@@ -1,0 +1,25 @@
+{
+ "spatialReference": {
+  "wkid": 4326,
+  "latestWkid": 4326
+ },
+ "candidates": [
+  {
+   "address": "Alcatraz Ave & Telegraph Ave, Oakland, California, 94609",
+   "location": {
+    "x": -122.260511974925,
+    "y": 37.850193990325
+   },
+   "score": 100,
+   "attributes": {
+    
+   },
+   "extent": {
+    "xmin": -122.261511974925,
+    "ymin": 37.849193990325,
+    "xmax": -122.259511974925,
+    "ymax": 37.851193990325
+   }
+  }
+ ]
+}
