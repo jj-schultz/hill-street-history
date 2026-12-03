@@ -1,0 +1,1234 @@
+{
+  "alternate_locations": {
+    "servers": [
+      {
+        "server": "dn710207.ca.archive.org",
+        "dir": "/0/items/oakland-tribune-1913-08-16"
+      },
+      {
+        "server": "dn760103.eu.archive.org",
+        "dir": "/0/items/oakland-tribune-1913-08-16"
+      }
+    ],
+    "workable": [
+      {
+        "server": "dn710207.ca.archive.org",
+        "dir": "/0/items/oakland-tribune-1913-08-16"
+      },
+      {
+        "server": "dn760103.eu.archive.org",
+        "dir": "/0/items/oakland-tribune-1913-08-16"
+      }
+    ]
+  },
+  "created": 1796337063,
+  "d1": "ia600409.us.archive.org",
+  "d2": "ia800409.us.archive.org",
+  "dir": "/30/items/oakland-tribune-1913-08-16",
+  "files": [
+    {
+      "name": "__ia_thumb.jpg",
+      "source": "original",
+      "mtime": "1691434304",
+      "size": "27940",
+      "md5": "64f3b99354dd2b903c4dbcbcfcfe744e",
+      "crc32": "86b0cf7f",
+      "sha1": "f429cd451dacb19b6f07a2a3b0a4699c3773688b",
+      "format": "Item Tile",
+      "rotation": "0"
+    },
+    {
+      "name": "oakland-tribune-1913-08-16.pdf",
+      "source": "original",
+      "mtime": "1690230303",
+      "size": "9512216",
+      "md5": "171ac2bfa42948517bf81b73ffe62f1e",
+      "crc32": "85ab8b11",
+      "sha1": "8837cd1ea3456b4692526507b1b5320d0fc075b4",
+      "format": "Text PDF"
+    },
+    {
+      "name": "oakland-tribune-1913-08-16_archive.torrent",
+      "source": "metadata",
+      "btih": "d66b5dd3bd86334aef3c05800d8bb1b91bad0c09",
+      "mtime": "1691434305",
+      "size": "5574",
+      "md5": "20e73c378de29112e7d2eab201819f16",
+      "crc32": "48efa808",
+      "sha1": "32560916c02f46691c174429692dc452abf55d32",
+      "format": "Archive BitTorrent"
+    },
+    {
+      "name": "oakland-tribune-1913-08-16_chocr.html.gz",
+      "source": "derivative",
+      "ocr_module_version": "0.0.21",
+      "ocr_degraded": "pdf-text-convert",
+      "ocr_converted": "pdf-to-hocr 1.1.37",
+      "format": "chOCR",
+      "original": "oakland-tribune-1913-08-16_text_pdfmeta.json",
+      "mtime": "1691434207",
+      "size": "4402303",
+      "md5": "3da06f7c31c24027ec7cbbb9543327d4",
+      "crc32": "9d4b195e",
+      "sha1": "a7ca1b9f4ddc189a46fbc57a330a390797b0be79"
+    },
+    {
+      "name": "oakland-tribune-1913-08-16_djvu.txt",
+      "source": "derivative",
+      "format": "DjVuTXT",
+      "original": "oakland-tribune-1913-08-16_djvu.xml",
+      "mtime": "1691434273",
+      "size": "499588",
+      "md5": "ca36b95d42aa79cf539691eed2a93551",
+      "crc32": "a997299c",
+      "sha1": "90ea5e8a015517079fec23f656c43abbb3590b96"
+    },
+    {
+      "name": "oakland-tribune-1913-08-16_djvu.xml",
+      "source": "derivative",
+      "format": "Djvu XML",
+      "original": "oakland-tribune-1913-08-16_hocr.html",
+      "mtime": "1691434236",
+      "size": "7373504",
+      "md5": "0abb48cf55b0c0dd7cc58aa15d2b92aa",
+      "crc32": "8f5d3a1b",
+      "sha1": "9139af015c3116f921e3e9f5f97ba7b1c92b94b3"
+    },
+    {
+      "name": "oakland-tribune-1913-08-16_files.xml",
+      "source": "original",
+      "format": "Metadata",
+      "md5": "8f2845ce8f648dc709042bcdc8a590e4",
+      "summation": "md5"
+    },
+    {
+      "name": "oakland-tribune-1913-08-16_hocr.html",
+      "source": "derivative",
+      "hocr_char_to_word_module_version": "1.2.0",
+      "hocr_char_to_word_hocr_version": "1.1.45",
+      "ocr_module_version": "0.0.21",
+      "ocr_degraded": "pdf-text-convert",
+      "ocr_converted": "pdf-to-hocr 1.1.37",
+      "format": "hOCR",
+      "original": "oakland-tribune-1913-08-16_chocr.html.gz",
+      "mtime": "1691434225",
+      "size": "13791199",
+      "md5": "d02dc5134df9733bc3157c8c43b79bf1",
+      "crc32": "a5dd65c9",
+      "sha1": "d56b1d8a16ee93aeff13f938da9c716902c16cdc"
+    },
+    {
+      "name": "oakland-tribune-1913-08-16_hocr_pageindex.json.gz",
+      "source": "derivative",
+      "hocr_pageindex_module_version": "1.0.0",
+      "hocr_pageindex_hocr_version": "1.1.15",
+      "format": "OCR Page Index",
+      "original": "oakland-tribune-1913-08-16_hocr.html",
+      "mtime": "1691434242",
+      "size": "258",
+      "md5": "63a4210edfd89bcfcce3dcb6991124df",
+      "crc32": "b5c76bbc",
+      "sha1": "dc1a9ecbcb722dd7aabf492dfbeacf607e79eab8"
+    },
+    {
+      "name": "oakland-tribune-1913-08-16_hocr_searchtext.txt.gz",
+      "source": "derivative",
+      "hocr_fts_text_module_version": "1.1.0",
+      "hocr_fts_text_hocr_version": "1.1.15",
+      "word_conf_0_10": "0",
+      "word_conf_11_20": "0",
+      "word_conf_21_30": "0",
+      "word_conf_31_40": "0",
+      "word_conf_41_50": "0",
+      "word_conf_51_60": "0",
+      "word_conf_61_70": "0",
+      "word_conf_71_80": "0",
+      "word_conf_81_90": "0",
+      "word_conf_91_100": "81967",
+      "format": "OCR Search Text",
+      "original": "oakland-tribune-1913-08-16_hocr.html",
+      "mtime": "1691434264",
+      "size": "247699",
+      "md5": "453830f4ba37b2d884366ea4b4846731",
+      "crc32": "2148017c",
+      "sha1": "ddde0226346e443aacba39cb0f3093184d0ce6ee"
+    },
+    {
+      "name": "oakland-tribune-1913-08-16_meta.sqlite",
+      "source": "original",
+      "mtime": "1690230347",
+      "size": "20480",
+      "md5": "0d01595b1f78fa0bf2db49c32b2e3bf0",
+      "crc32": "ad274d9d",
+      "sha1": "cdcdc581690e8de278bcd02faf8f36eaaea517f9",
+      "format": "Metadata"
+    },
+    {
+      "name": "oakland-tribune-1913-08-16_meta.xml",
+      "source": "original",
+      "mtime": "1691434292",
+      "size": "1073",
+      "md5": "e50f0e8188ecf27c44d873af5ee481b3",
+      "crc32": "de312baf",
+      "sha1": "3744e7b24b3077e79ce40fab1cd4ae89daab6b88",
+      "format": "Metadata"
+    },
+    {
+      "name": "oakland-tribune-1913-08-16_page_numbers.json",
+      "source": "derivative",
+      "hocr_pagenumber_module_version": "1.0.3",
+      "hocr_pagenumber_hocr_version": "1.1.50",
+      "hocr_pagenumber_confidence": "0",
+      "format": "Page Numbers JSON",
+      "original": "oakland-tribune-1913-08-16_hocr.html",
+      "mtime": "1691434291",
+      "size": "3195",
+      "md5": "f084f9b0f3d0806a1bd4599da71b0b13",
+      "crc32": "7a574395",
+      "sha1": "136e40deaf8d08df6c83168e38a0dc33e77d2391"
+    },
+    {
+      "name": "oakland-tribune-1913-08-16_scandata.xml",
+      "source": "derivative",
+      "format": "Scandata",
+      "original": "oakland-tribune-1913-08-16_djvu.xml",
+      "mtime": "1691434291",
+      "size": "6009",
+      "md5": "2c552b34619aac78f0c8fbeb16819061",
+      "crc32": "96a92afd",
+      "sha1": "a6a460d5e999a0d8c00bbc02354ee28e83d8a6b6"
+    },
+    {
+      "name": "oakland-tribune-1913-08-16_text_pdfmeta.json",
+      "source": "derivative",
+      "pdf_metadata_json_module_version": "1.0.0",
+      "format": "Text PDF Metadata JSON",
+      "original": "oakland-tribune-1913-08-16.pdf",
+      "mtime": "1691434145",
+      "size": "23591",
+      "md5": "d2e41dab178d3b698e65170c48f3ee8c",
+      "crc32": "6de131e9",
+      "sha1": "9fdf91d1b683ff6b452ac0b017c02a64a057ff9b"
+    },
+    {
+      "name": "oakland-tribune-1913-08-16_tif.zip",
+      "source": "derivative",
+      "format": "Single Page Processed TIFF ZIP",
+      "original": "oakland-tribune-1913-08-16_text_pdfmeta.json",
+      "mtime": "1691434188",
+      "size": "7851430",
+      "md5": "3d64f2cc936970f56eed3151a1749a9b",
+      "crc32": "4d55b440",
+      "sha1": "c0ab2f550d128b05bde79b76b2f70b85561c38dc",
+      "filecount": "18"
+    }
+  ],
+  "files_count": 16,
+  "item_last_updated": 1691434305,
+  "item_size": 43766059,
+  "metadata": {
+    "identifier": "oakland-tribune-1913-08-16",
+    "collection": [
+      "newspaperarchive-oakland-tribune",
+      "newspaperarchive",
+      "newspapers"
+    ],
+    "coverage": "Oakland, California",
+    "date": "1913-08-16",
+    "language": "eng",
+    "mediatype": "texts",
+    "scanner": "Internet Archive Python library 3.0.0",
+    "title": "Oakland Tribune (1913-08-16)",
+    "uploader": "jake@archive.org",
+    "publicdate": "2023-07-24 20:25:17",
+    "addeddate": "2023-07-24 20:25:17",
+    "identifier-access": "http://archive.org/details/oakland-tribune-1913-08-16",
+    "identifier-ark": "ark:/13960/s22m02t8k28",
+    "imagecount": "18",
+    "ocr_module_version": "0.0.21",
+    "ocr_degraded": "pdf-text-convert",
+    "ocr_converted": "pdf-to-hocr 1.1.37",
+    "page_number_confidence": "0",
+    "page_number_module_version": "1.0.3"
+  },
+  "page_numbers": {
+    "identifier": "oakland-tribune-1913-08-16",
+    "format-version": "2",
+    "archive-hocr-tools-version": "1.1.50",
+    "confidence": 0,
+    "pages": [
+      {
+        "leafNum": 0,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 1,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 2,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 3,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 4,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 5,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 6,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 7,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 8,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 9,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 10,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 11,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 12,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 13,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 14,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 15,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 16,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 17,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      }
+    ]
+  },
+  "server": "ia800409.us.archive.org",
+  "text_pdfmeta": {
+    "version": {
+      "analysis": "0.0.1",
+      "spec": "0.0.1",
+      "pymupdf": "1.19.2",
+      "mupdf": "1.19.0"
+    },
+    "page_count": 18,
+    "page_data": [
+      {
+        "page_number": 0,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          1153.0,
+          1689.0
+        ],
+        "estimated_scale": 2.78,
+        "estimated_ppi": 199,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          3201.87,
+          4690.33
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 11,
+            "width": 3203,
+            "height": 4692,
+            "depth": 1,
+            "label": "im1",
+            "bbox": [
+              0.0,
+              -0.6,
+              1153.68,
+              1689.0
+            ],
+            "transform": [
+              1153.68,
+              0.0,
+              -0.0,
+              1689.6,
+              0.0,
+              -0.6
+            ],
+            "mode": "1",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 1,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          1113.0,
+          1684.0
+        ],
+        "estimated_scale": 2.78,
+        "estimated_ppi": 199,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          3091.0,
+          4676.77
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 23,
+            "width": 3092,
+            "height": 4678,
+            "depth": 1,
+            "label": "im1",
+            "bbox": [
+              0.0,
+              -0.8,
+              1113.36,
+              1684.0
+            ],
+            "transform": [
+              1113.36,
+              0.0,
+              -0.0,
+              1684.8,
+              0.0,
+              -0.8
+            ],
+            "mode": "1",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 2,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          1134.0,
+          1689.0
+        ],
+        "estimated_scale": 2.78,
+        "estimated_ppi": 199,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          3149.33,
+          4690.67
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 34,
+            "width": 3150,
+            "height": 4692,
+            "depth": 1,
+            "label": "im1",
+            "bbox": [
+              0.0,
+              -0.6,
+              1134.24,
+              1689.0
+            ],
+            "transform": [
+              1134.24,
+              0.0,
+              -0.0,
+              1689.6,
+              0.0,
+              -0.6
+            ],
+            "mode": "1",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 3,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          1127.0,
+          1694.0
+        ],
+        "estimated_scale": 2.78,
+        "estimated_ppi": 199,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          3130.22,
+          4705.05
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 47,
+            "width": 3131,
+            "height": 4706,
+            "depth": 1,
+            "label": "im1",
+            "bbox": [
+              0.0,
+              -0.64,
+              1127.28,
+              1694.0
+            ],
+            "transform": [
+              1127.28,
+              0.0,
+              -0.0,
+              1694.64,
+              0.0,
+              -0.64
+            ],
+            "mode": "1",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 4,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          1146.0,
+          1697.0
+        ],
+        "estimated_scale": 2.78,
+        "estimated_ppi": 199,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          3182.88,
+          4713.22
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 59,
+            "width": 3181,
+            "height": 4714,
+            "depth": 1,
+            "label": "im1",
+            "bbox": [
+              0.0,
+              -0.28,
+              1146.0,
+              1697.0
+            ],
+            "transform": [
+              1146.0,
+              0.0,
+              -0.0,
+              1697.28,
+              0.0,
+              -0.28
+            ],
+            "mode": "1",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 5,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          1129.0,
+          1684.0
+        ],
+        "estimated_scale": 2.78,
+        "estimated_ppi": 200,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          3136.44,
+          4678.27
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 71,
+            "width": 3137,
+            "height": 4678,
+            "depth": 1,
+            "label": "im1",
+            "bbox": [
+              0.0,
+              -0.56,
+              1129.2,
+              1684.0
+            ],
+            "transform": [
+              1129.2,
+              0.0,
+              -0.0,
+              1684.56,
+              0.0,
+              -0.56
+            ],
+            "mode": "1",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 6,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          1149.0,
+          1689.0
+        ],
+        "estimated_scale": 2.78,
+        "estimated_ppi": 199,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          3190.76,
+          4690.33
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 82,
+            "width": 3192,
+            "height": 4692,
+            "depth": 1,
+            "label": "im1",
+            "bbox": [
+              0.0,
+              -0.6,
+              1149.84,
+              1689.0
+            ],
+            "transform": [
+              1149.84,
+              0.0,
+              -0.0,
+              1689.6,
+              0.0,
+              -0.6
+            ],
+            "mode": "1",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 7,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          1130.0,
+          1687.0
+        ],
+        "estimated_scale": 2.78,
+        "estimated_ppi": 199,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          3138.67,
+          4685.78
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 94,
+            "width": 3139,
+            "height": 4687,
+            "depth": 1,
+            "label": "im1",
+            "bbox": [
+              0.0,
+              -0.44,
+              1130.88,
+              1687.0
+            ],
+            "transform": [
+              1130.88,
+              0.0,
+              -0.0,
+              1687.44,
+              0.0,
+              -0.44
+            ],
+            "mode": "1",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 8,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          1149.0,
+          1689.0
+        ],
+        "estimated_scale": 2.78,
+        "estimated_ppi": 199,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          3190.76,
+          4690.33
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 106,
+            "width": 3192,
+            "height": 4692,
+            "depth": 1,
+            "label": "im1",
+            "bbox": [
+              0.0,
+              -0.6,
+              1149.84,
+              1689.0
+            ],
+            "transform": [
+              1149.84,
+              0.0,
+              -0.0,
+              1689.6,
+              0.0,
+              -0.6
+            ],
+            "mode": "1",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 9,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          1130.0,
+          1690.0
+        ],
+        "estimated_scale": 2.78,
+        "estimated_ppi": 199,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          3138.67,
+          4694.11
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 118,
+            "width": 3139,
+            "height": 4695,
+            "depth": 1,
+            "label": "im1",
+            "bbox": [
+              0.0,
+              -0.32,
+              1130.64,
+              1690.0
+            ],
+            "transform": [
+              1130.64,
+              0.0,
+              -0.0,
+              1690.32,
+              0.0,
+              -0.32
+            ],
+            "mode": "1",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 10,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          1149.0,
+          1697.0
+        ],
+        "estimated_scale": 2.78,
+        "estimated_ppi": 199,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          3191.22,
+          4713.22
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 130,
+            "width": 3192,
+            "height": 4714,
+            "depth": 1,
+            "label": "im1",
+            "bbox": [
+              0.0,
+              -0.28,
+              1149.84,
+              1697.0
+            ],
+            "transform": [
+              1149.84,
+              0.0,
+              -0.0,
+              1697.28,
+              0.0,
+              -0.28
+            ],
+            "mode": "1",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 11,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          1132.0,
+          1682.0
+        ],
+        "estimated_scale": 2.78,
+        "estimated_ppi": 199,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          3144.22,
+          4671.89
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 144,
+            "width": 3145,
+            "height": 4673,
+            "depth": 1,
+            "label": "im1",
+            "bbox": [
+              0.0,
+              -0.4,
+              1132.56,
+              1682.0
+            ],
+            "transform": [
+              1132.56,
+              0.0,
+              -0.0,
+              1682.4,
+              0.0,
+              -0.4
+            ],
+            "mode": "1",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 12,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          1153.0,
+          1689.0
+        ],
+        "estimated_scale": 2.78,
+        "estimated_ppi": 199,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          3201.87,
+          4690.33
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 157,
+            "width": 3203,
+            "height": 4692,
+            "depth": 1,
+            "label": "im1",
+            "bbox": [
+              0.0,
+              -0.6,
+              1153.68,
+              1689.0
+            ],
+            "transform": [
+              1153.68,
+              0.0,
+              -0.0,
+              1689.6,
+              0.0,
+              -0.6
+            ],
+            "mode": "1",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 13,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          1134.0,
+          1683.0
+        ],
+        "estimated_scale": 2.78,
+        "estimated_ppi": 199,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          3149.33,
+          4674.0
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 169,
+            "width": 3150,
+            "height": 4675,
+            "depth": 1,
+            "label": "im1",
+            "bbox": [
+              0.0,
+              -0.36,
+              1134.72,
+              1683.0
+            ],
+            "transform": [
+              1134.72,
+              0.0,
+              -0.0,
+              1683.36,
+              0.0,
+              -0.36
+            ],
+            "mode": "1",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 14,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          1153.0,
+          1689.0
+        ],
+        "estimated_scale": 2.78,
+        "estimated_ppi": 199,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          3201.87,
+          4690.33
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 178,
+            "width": 3203,
+            "height": 4692,
+            "depth": 1,
+            "label": "im1",
+            "bbox": [
+              0.0,
+              -0.6,
+              1153.68,
+              1689.0
+            ],
+            "transform": [
+              1153.68,
+              0.0,
+              -0.0,
+              1689.6,
+              0.0,
+              -0.6
+            ],
+            "mode": "1",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 15,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          1133.0,
+          1684.0
+        ],
+        "estimated_scale": 2.78,
+        "estimated_ppi": 200,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          3147.22,
+          4677.78
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 190,
+            "width": 3148,
+            "height": 4678,
+            "depth": 1,
+            "label": "im1",
+            "bbox": [
+              0.0,
+              -0.32,
+              1133.28,
+              1684.0
+            ],
+            "transform": [
+              1133.28,
+              0.0,
+              -0.0,
+              1684.32,
+              0.0,
+              -0.32
+            ],
+            "mode": "1",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 16,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          1153.0,
+          1689.0
+        ],
+        "estimated_scale": 2.78,
+        "estimated_ppi": 199,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          3201.87,
+          4690.33
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 202,
+            "width": 3203,
+            "height": 4692,
+            "depth": 1,
+            "label": "im1",
+            "bbox": [
+              0.0,
+              -0.6,
+              1153.68,
+              1689.0
+            ],
+            "transform": [
+              1153.68,
+              0.0,
+              -0.0,
+              1689.6,
+              0.0,
+              -0.6
+            ],
+            "mode": "1",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 17,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          1127.0,
+          1686.0
+        ],
+        "estimated_scale": 2.78,
+        "estimated_ppi": 199,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          3130.22,
+          4682.83
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 215,
+            "width": 3131,
+            "height": 4684,
+            "depth": 1,
+            "label": "im1",
+            "bbox": [
+              0.0,
+              -0.72,
+              1127.28,
+              1686.0
+            ],
+            "transform": [
+              1127.28,
+              0.0,
+              -0.0,
+              1686.72,
+              0.0,
+              -0.72
+            ],
+            "mode": "1",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      }
+    ],
+    "imagestack_image_format": "Bitonal"
+  },
+  "uniq": 590863021,
+  "workable_servers": [
+    "ia800409.us.archive.org",
+    "ia600409.us.archive.org"
+  ]
+}

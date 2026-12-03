@@ -1,0 +1,34 @@
+{
+  "retrieved": "2026-12-03",
+  "sources": [
+    {
+      "url": "https://archive.org/download/oakland-tribune-1913-08-17/oakland-tribune-1913-08-17.pdf",
+      "pdf_page": 20,
+      "printed_page": 20,
+      "clip_pdf_points": [
+        324,
+        986,
+        482,
+        1064
+      ],
+      "output": "hatch-obituary-1913.jpg",
+      "width": 900,
+      "sha256": "59152d22faeb053ed7c52525bc7d2444cdf664323c6a886e862fae48e213e408"
+    },
+    {
+      "url": "https://archive.org/download/oakland-tribune-1913-08-16/oakland-tribune-1913-08-16.pdf",
+      "pdf_page": 14,
+      "printed_page": 14,
+      "clip_pdf_points": [
+        483,
+        1138,
+        645,
+        1195
+      ],
+      "output": "hatch-death-notice-1913.jpg",
+      "width": 1000,
+      "sha256": "33ec3cf5fc2d77adad25e1ba38ce19b1c34a1de51611a48f5dcd7e2d346db140"
+    }
+  ],
+  "reading": "Both notices name Addie A. Hatch. August16 death notice gives August15; August17 obituary datelined August16 says early this morning. Do not silently resolve death date. Obituary headline spells given name Zethania. Land grantor identity remains a supported lead, not a complete deed/probate chain."
+}
