@@ -1,0 +1,23 @@
+{
+  "records": [
+    {
+      "source_url": "https://archive.org/download/oaklandalamedabe1940pacirich/page/n2.jpg",
+      "original": "gill-phone-1940-title-original.jpg",
+      "sha256": "b7e8f38ef38cc6a539b11856e96a2305a2786eb15407435a6ea646e9148f21cf"
+    },
+    {
+      "source_url": "https://archive.org/download/oaklandalamedabe1940pacirich/page/n62.jpg",
+      "original": "gill-phone-1940-page61-original.jpg",
+      "sha256": "68362833fb0ae3ecd8332b73c15716570a0685890acefe41b04c224dd5326adb"
+    }
+  ],
+  "crop": [
+    1900,
+    2780,
+    2560,
+    2990
+  ],
+  "width": 1100,
+  "height": 350,
+  "reading": "December 1940 title; printed page61, right column under Claremont Ave Oakland: 5572 Gill Dave L r. Subscriber record; no ownership, arrival date or continuous residence inferred."
+}
