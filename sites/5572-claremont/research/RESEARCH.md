@@ -183,3 +183,28 @@ Findingchangesdateevidence:laterlistings1916contradictoriginalJanuary1917new-bui
 ### Seventh-edition release verified at 12:48 PM Pacific
 
 Dashboard showed25/25filesuploaded andSuccess. LiveHistory displayedtenentries,newJanuary171917dateandPfrangowner/builderstory,and1975certificateentry. Bothpermitimagesloadednaturalsize1600;occupancyimageloaded1400. Preservedhouse-1916bookmarkandaddedpermit-1917andoccupancy-1975. Fullnarrative/page/localbuildcheckscompletedbeforerelease. Publishedabout5minutesaftersixthedition. OriginalcityTIFFsandworkingmaterialexcludedfrompublicoutput. CIcredentialsstillpending;researchcontinueswithoutnewsecuritygrant.
+
+
+### Building-file review and Pfrang identity, December 3, 2026
+
+Reviewed all 21 images in city file 11284118, including readable full-size records and enlarged application details. The file contains:
+
+- Images 1–3: microfiche cover and 1917 new-house application, front and reverse.
+- Images 4–5: 1933 garage alteration application. Work description: extend front of garage four feet, install new doors, repair roof; garage at rear of lot. Reverse entered September 23, 1933. A final notation is present but its exact handwriting/date remains untranscribed; site describes proposed work without claiming a completion date. Owner’s surname is uncertain in this scan; do not publish an expanded name yet.
+- Images 6–8: bathroom alteration/kitchen enlargement application, inspection notes, and sketch. January 27, 1975 issue stamp, final April 3, 1975. Sketch identifies non-bearing wall removal to enlarge kitchen. Earlier application number readings from thumbnail were unreliable; use native scan before quoting number.
+- Images 9–10: garage repair card issued March 21, 1975, final April 3, 1975. Replace studs, cover walls with exterior plywood, new door, reroof. Do not infer an ADU conversion.
+- Images 11–13: structural pest-control and repair permits issued September 23, 1974; reverse of structural repair card has final October 3, 1974. Distinct from April 1975 finals on other cards.
+- Image 14: March 21, 1974 termite inspection report, historical condition only.
+- Images 15–16: October 7, 1974 city survey, kitchen remodeling in progress and required repairs; report is not a present-day condition assessment.
+- Image 17: September 30, 1974 city research summary references original permit 44671, January 17, 1917, C. J. Pfrang, $2,500, final February 6, 1917. This corroborates the 1975 certificate’s retrospective completion date. Newly checked here; no need to rely on vague 1917 handling stamps alone.
+- Images 18–19: plumbing card and reverse, 1974–75 inspections with final April 16, 1975.
+- Image 20: May 18, 1987 plumbing permit, PG&E as applicant/owner field, relocate gas meter; final June 1, 1987.
+- Image 21: February 24, 1984 roofing permit, Eagle Roofing, proposed composition shingles over existing roofing and repair of wood shingles in front; $475. Not yet added as a separate public event.
+
+The 1917 directory OCR and generated page-number metadata mislabeled the Pfrang page as 1018. Scan n1030 actually shows Parker at printed page1018, retained as research-only `directory-1917-leaf1030-parker.jpg`. The hOCR text/page index correctly points Pfrang to leaf1060. Downloaded and visually checked n1060: printed page1048, heading1917, `Pfrang Chris J contr bldr 5487 Claremont av r 5468 Locksley av`. Saved original as `directory-1917-leaf1060-pfrang.jpg`; public crop verified. This matches the permit’s initials, surname, profession, and business address. Published Chris J.; did not expand Chris to Christof or invent family relationships among neighboring Pfrang entries. Attempt to retrieve a 1913 directory PDF from sfgenealogy returned403; no file or claim derived from that attempt.
+
+Eighth-edition narrative review: read every paragraph and caption across all twelve History entries, then all six site pages. Added1933garage after1918; garage application now carries into1943Gill. Added1974–75repair entry after1950map, and revised1975certificate opening to pick up those repair files. Checked application versus completion wording, stamp dates, scan numbers, directory printed page, and stable anchors. Source TIFFs remain outside public output. Build/link/image/chronology checks and release verification follow.
+
+### Eighth-edition release verified December 3 at 12:54 PM Pacific
+
+Cloudflare reported 30/30 files uploaded and Success. Live History has twelve entries, a new 1930s decade link, and working garage-1933 and repairs-1974 bookmarks. Both garage images and both repair images loaded at natural width1600. Read the live new stories and checked their distinct 1933,1974,and1975 dates. All earlier anchors retained. This follows the12:48edition by about six minutes; earlier cadence failures remain documented.
