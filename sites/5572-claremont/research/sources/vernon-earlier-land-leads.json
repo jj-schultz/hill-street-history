@@ -1,0 +1,44 @@
+{
+  "dedication_crop": [
+    1370,
+    1730,
+    3270,
+    2900
+  ],
+  "dedication_source_sha256": "d09c31b5fbf3a9b8a0e8f2c3b2071e8f2edd2bd29d8803f459ea92fa99faeb29",
+  "atlas": [
+    {
+      "catalog": "https://www.davidrumsey.com/maps6494.html",
+      "list_no": "0999.056",
+      "preview_file": "atlas-1878-0999.056-preview.jpg",
+      "sha256": "f98110ef23f059de97ee9125722efcd56272113a42887cffbccf012b642a1a36",
+      "dimensions": [
+        384,
+        224
+      ],
+      "limit": "Small catalog preview only. Landowner labels and exact modern parcel location are not verified. Not published."
+    },
+    {
+      "catalog": "https://www.davidrumsey.com/maps6475.html",
+      "list_no": "0999.065",
+      "preview_file": "atlas-1878-0999.065-preview.jpg",
+      "sha256": "1f43562f4f5440e921eeee2201053bacd04503d1592a8239dc02217bf5511a90",
+      "dimensions": [
+        384,
+        224
+      ],
+      "limit": "Small catalog preview only. Landowner labels and exact modern parcel location are not verified. Not published."
+    }
+  ],
+  "identity_leads": [
+    {
+      "name": "Edward Martin",
+      "status": "Signature readable on original dedication; banker namesake is a lead only, not established identity."
+    },
+    {
+      "name": "Sutton",
+      "status": "Initialed signature; possible O. P. reading, not expanded publicly. Official Assembly records list Owen P. Sutton for San Francisco in 1863; no independent link to this map established.",
+      "source": "https://archive.senate.ca.gov/sites/archive.senate.ca.gov/files/assembly_service_and_officers_1849_2022.pdf#page=164"
+    }
+  ]
+}
