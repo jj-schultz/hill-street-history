@@ -1,0 +1,23 @@
+{
+  "feature": {
+    "attributes": {
+      "FID": 96202,
+      "Held": "YES",
+      "FlightID": "C_165",
+      "Scale": 15000,
+      "BeginDate": -1322697600000,
+      "Frame": "D-15",
+      "LatLongFli": 0,
+      "Scan": "<a data-on=\"click\" data-event-category=\"imagery\" data-event-action=\"click download link\" data-event-label=\"c-165_d-15.tif\" target=\"_blank\" href=https://mil.library.ucsb.edu/ap_images/c-165/c-165_d-15.tif>Free Download</a>",
+      "Roll": "N",
+      "Nitrate": "N",
+      "Cut_Frame": "Y",
+      "Print_": "Y"
+    },
+    "geometry": {
+      "x": -122.1388138150806,
+      "y": 37.894803284228146
+    }
+  },
+  "url": "https://mil.library.ucsb.edu/ap_images/c-165/c-165_d-15.tif"
+}
