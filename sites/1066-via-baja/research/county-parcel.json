@@ -1,0 +1,452 @@
+{
+  "displayFieldName": "APN",
+  "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "APN": "APN",
+    "APN_CHECK": "APN_CHECK",
+    "TRA": "TRA",
+    "S_STR_NM": "S_STR_NM",
+    "S_STR_SUF": "S_STR_SUF",
+    "S_STR_NBR": "S_STR_NBR",
+    "S_ODD_EVN": "S_ODD_EVN",
+    "S_FRAC": "S_FRAC",
+    "S_APT_NBR": "S_APT_NBR",
+    "S_CTY_ABBR": "S_CTY_ABBR",
+    "S_ZIP": "S_ZIP",
+    "S_ZIP_EXT": "S_ZIP_EXT",
+    "N_STR_NM": "N_STR_NM",
+    "N_STR_SUF": "N_STR_SUF",
+    "N_ODD_EVN": "N_ODD_EVN",
+    "N_STR_NBR": "N_STR_NBR",
+    "N_FRAC": "N_FRAC",
+    "N_APT_NBR": "N_APT_NBR",
+    "N_CTY_ST": "N_CTY_ST",
+    "N_ZIP": "N_ZIP",
+    "N_ZIP_EXT": "N_ZIP_EXT",
+    "DESC_": "DESC_",
+    "ACREAGE": "ACREAGE",
+    "C_DED_NBR": "C_DED_NBR",
+    "C_DED_DT": "C_DED_DT",
+    "USE_CODE": "USE_CODE",
+    "Description": "Description",
+    "LAND_VALUE": "LAND_VALUE",
+    "IMP_VAL": "IMP_VAL",
+    "PER_PRPTY": "PER_PRPTY",
+    "TOT_AREA": "TOT_AREA",
+    "XMP_CODE1": "XMP_CODE1",
+    "XMP_AMT1": "XMP_AMT1",
+    "XMP_CODE2": "XMP_CODE2",
+    "XMP_AMT2": "XMP_AMT2",
+    "TLA": "TLA",
+    "GR_LND_AR": "GR_LND_AR",
+    "YR_BUILT": "YR_BUILT",
+    "YR_HS_BLT": "YR_HS_BLT",
+    "BLDG_SQFT": "BLDG_SQFT",
+    "full_address_display": "full_address_display",
+    "full_address_search": "full_address_search",
+    "full_n_address": "full_n_address",
+    "parcel_dashes": "parcel_dashes",
+    "s_city": "s_city",
+    "assr_url": "assr_url",
+    "C_DED_DateStr": "C_DED_DateStr",
+    "ORIG_FID": "ORIG_FID",
+    "Shape.STArea()": "Shape.STArea()",
+    "Shape.STLength()": "Shape.STLength()"
+  },
+  "geometryType": "esriGeometryPolygon",
+  "spatialReference": {
+    "wkid": 102100,
+    "latestWkid": 3857
+  },
+  "fields": [
+    {
+      "name": "OBJECTID",
+      "type": "esriFieldTypeOID",
+      "alias": "OBJECTID"
+    },
+    {
+      "name": "APN",
+      "type": "esriFieldTypeString",
+      "alias": "APN",
+      "length": 15
+    },
+    {
+      "name": "APN_CHECK",
+      "type": "esriFieldTypeString",
+      "alias": "APN_CHECK",
+      "length": 1
+    },
+    {
+      "name": "TRA",
+      "type": "esriFieldTypeString",
+      "alias": "TRA",
+      "length": 30
+    },
+    {
+      "name": "S_STR_NM",
+      "type": "esriFieldTypeString",
+      "alias": "S_STR_NM",
+      "length": 30
+    },
+    {
+      "name": "S_STR_SUF",
+      "type": "esriFieldTypeString",
+      "alias": "S_STR_SUF",
+      "length": 4
+    },
+    {
+      "name": "S_STR_NBR",
+      "type": "esriFieldTypeString",
+      "alias": "S_STR_NBR",
+      "length": 5
+    },
+    {
+      "name": "S_ODD_EVN",
+      "type": "esriFieldTypeString",
+      "alias": "S_ODD_EVN",
+      "length": 1
+    },
+    {
+      "name": "S_FRAC",
+      "type": "esriFieldTypeString",
+      "alias": "S_FRAC",
+      "length": 4
+    },
+    {
+      "name": "S_APT_NBR",
+      "type": "esriFieldTypeString",
+      "alias": "S_APT_NBR",
+      "length": 9
+    },
+    {
+      "name": "S_CTY_ABBR",
+      "type": "esriFieldTypeString",
+      "alias": "S_CTY_ABBR",
+      "length": 5
+    },
+    {
+      "name": "S_ZIP",
+      "type": "esriFieldTypeInteger",
+      "alias": "S_ZIP"
+    },
+    {
+      "name": "S_ZIP_EXT",
+      "type": "esriFieldTypeString",
+      "alias": "S_ZIP_EXT",
+      "length": 4
+    },
+    {
+      "name": "N_STR_NM",
+      "type": "esriFieldTypeString",
+      "alias": "N_STR_NM",
+      "length": 30
+    },
+    {
+      "name": "N_STR_SUF",
+      "type": "esriFieldTypeString",
+      "alias": "N_STR_SUF",
+      "length": 30
+    },
+    {
+      "name": "N_ODD_EVN",
+      "type": "esriFieldTypeString",
+      "alias": "N_ODD_EVN",
+      "length": 30
+    },
+    {
+      "name": "N_STR_NBR",
+      "type": "esriFieldTypeString",
+      "alias": "N_STR_NBR",
+      "length": 30
+    },
+    {
+      "name": "N_FRAC",
+      "type": "esriFieldTypeString",
+      "alias": "N_FRAC",
+      "length": 30
+    },
+    {
+      "name": "N_APT_NBR",
+      "type": "esriFieldTypeString",
+      "alias": "N_APT_NBR",
+      "length": 30
+    },
+    {
+      "name": "N_CTY_ST",
+      "type": "esriFieldTypeString",
+      "alias": "N_CTY_ST",
+      "length": 30
+    },
+    {
+      "name": "N_ZIP",
+      "type": "esriFieldTypeInteger",
+      "alias": "N_ZIP"
+    },
+    {
+      "name": "N_ZIP_EXT",
+      "type": "esriFieldTypeString",
+      "alias": "N_ZIP_EXT",
+      "length": 30
+    },
+    {
+      "name": "DESC_",
+      "type": "esriFieldTypeString",
+      "alias": "DESC_",
+      "length": 60
+    },
+    {
+      "name": "ACREAGE",
+      "type": "esriFieldTypeDouble",
+      "alias": "ACREAGE"
+    },
+    {
+      "name": "C_DED_NBR",
+      "type": "esriFieldTypeString",
+      "alias": "C_DED_NBR",
+      "length": 30
+    },
+    {
+      "name": "C_DED_DT",
+      "type": "esriFieldTypeString",
+      "alias": "C_DED_DT",
+      "length": 30
+    },
+    {
+      "name": "USE_CODE",
+      "type": "esriFieldTypeInteger",
+      "alias": "USE_CODE"
+    },
+    {
+      "name": "Description",
+      "type": "esriFieldTypeString",
+      "alias": "Description",
+      "length": 255
+    },
+    {
+      "name": "LAND_VALUE",
+      "type": "esriFieldTypeInteger",
+      "alias": "LAND_VALUE"
+    },
+    {
+      "name": "IMP_VAL",
+      "type": "esriFieldTypeInteger",
+      "alias": "IMP_VAL"
+    },
+    {
+      "name": "PER_PRPTY",
+      "type": "esriFieldTypeInteger",
+      "alias": "PER_PRPTY"
+    },
+    {
+      "name": "TOT_AREA",
+      "type": "esriFieldTypeInteger",
+      "alias": "TOT_AREA"
+    },
+    {
+      "name": "XMP_CODE1",
+      "type": "esriFieldTypeString",
+      "alias": "XMP_CODE1",
+      "length": 2
+    },
+    {
+      "name": "XMP_AMT1",
+      "type": "esriFieldTypeInteger",
+      "alias": "XMP_AMT1"
+    },
+    {
+      "name": "XMP_CODE2",
+      "type": "esriFieldTypeString",
+      "alias": "XMP_CODE2",
+      "length": 2
+    },
+    {
+      "name": "XMP_AMT2",
+      "type": "esriFieldTypeInteger",
+      "alias": "XMP_AMT2"
+    },
+    {
+      "name": "TLA",
+      "type": "esriFieldTypeString",
+      "alias": "TLA",
+      "length": 30
+    },
+    {
+      "name": "GR_LND_AR",
+      "type": "esriFieldTypeInteger",
+      "alias": "GR_LND_AR"
+    },
+    {
+      "name": "YR_BUILT",
+      "type": "esriFieldTypeString",
+      "alias": "YR_BUILT",
+      "length": 30
+    },
+    {
+      "name": "YR_HS_BLT",
+      "type": "esriFieldTypeString",
+      "alias": "YR_HS_BLT",
+      "length": 4
+    },
+    {
+      "name": "BLDG_SQFT",
+      "type": "esriFieldTypeInteger",
+      "alias": "BLDG_SQFT"
+    },
+    {
+      "name": "full_address_display",
+      "type": "esriFieldTypeString",
+      "alias": "full_address_display",
+      "length": 100
+    },
+    {
+      "name": "full_address_search",
+      "type": "esriFieldTypeString",
+      "alias": "full_address_search",
+      "length": 50
+    },
+    {
+      "name": "full_n_address",
+      "type": "esriFieldTypeString",
+      "alias": "full_n_address",
+      "length": 100
+    },
+    {
+      "name": "parcel_dashes",
+      "type": "esriFieldTypeString",
+      "alias": "parcel_dashes",
+      "length": 11
+    },
+    {
+      "name": "s_city",
+      "type": "esriFieldTypeString",
+      "alias": "s_city",
+      "length": 30
+    },
+    {
+      "name": "assr_url",
+      "type": "esriFieldTypeString",
+      "alias": "assr_url",
+      "length": 255
+    },
+    {
+      "name": "C_DED_DateStr",
+      "type": "esriFieldTypeString",
+      "alias": "C_DED_DateStr",
+      "length": 255
+    },
+    {
+      "name": "ORIG_FID",
+      "type": "esriFieldTypeInteger",
+      "alias": "ORIG_FID"
+    },
+    {
+      "name": "Shape.STArea()",
+      "type": "esriFieldTypeDouble",
+      "alias": "Shape.STArea()"
+    },
+    {
+      "name": "Shape.STLength()",
+      "type": "esriFieldTypeDouble",
+      "alias": "Shape.STLength()"
+    }
+  ],
+  "features": [
+    {
+      "attributes": {
+        "OBJECTID": 13906,
+        "APN": "244052006",
+        "APN_CHECK": "8",
+        "TRA": "14002",
+        "S_STR_NM": "VIA BAJA",
+        "S_STR_SUF": null,
+        "S_STR_NBR": "1066",
+        "S_ODD_EVN": null,
+        "S_FRAC": null,
+        "S_APT_NBR": null,
+        "S_CTY_ABBR": "LAF",
+        "S_ZIP": 94549,
+        "S_ZIP_EXT": "2918",
+        "N_STR_NM": "VIA BAJA",
+        "N_STR_SUF": null,
+        "N_ODD_EVN": null,
+        "N_STR_NBR": "1066",
+        "N_FRAC": null,
+        "N_APT_NBR": null,
+        "N_CTY_ST": "LAFAYETTE CA",
+        "N_ZIP": 94549,
+        "N_ZIP_EXT": "2918",
+        "DESC_": "TRACT 2241 LOT 61",
+        "ACREAGE": null,
+        "C_DED_NBR": "18199175",
+        "C_DED_DT": "20181212",
+        "USE_CODE": 11,
+        "Description": "Single Family, 1 residence on 1 site, with or without",
+        "LAND_VALUE": 1166613,
+        "IMP_VAL": 454788,
+        "PER_PRPTY": 0,
+        "TOT_AREA": 21720,
+        "XMP_CODE1": "HO",
+        "XMP_AMT1": 7000,
+        "XMP_CODE2": null,
+        "XMP_AMT2": null,
+        "TLA": "2931",
+        "GR_LND_AR": null,
+        "YR_BUILT": null,
+        "YR_HS_BLT": "1968",
+        "BLDG_SQFT": null,
+        "full_address_display": "1066 VIA BAJA , LAFAYETTE",
+        "full_address_search": "1066 VIA BAJA",
+        "full_n_address": "1066 VIA BAJA ",
+        "parcel_dashes": "244-052-006",
+        "s_city": "LAFAYETTE",
+        "assr_url": "gis.cccounty.us/HTML5/assessorPDF/244p05x0.pdf",
+        "C_DED_DateStr": "12/12/2018",
+        "ORIG_FID": 273380,
+        "Shape.STArea()": 21791.3359451875,
+        "Shape.STLength()": 616.7728829144124
+      },
+      "geometry": {
+        "rings": [
+          [
+            [
+              -13596016.884300772,
+              4564838.751791913
+            ],
+            [
+              -13596009.900159627,
+              4564836.7587524215
+            ],
+            [
+              -13596061.158363039,
+              4564776.317271592
+            ],
+            [
+              -13596068.021572227,
+              4564781.7367151035
+            ],
+            [
+              -13596075.329752985,
+              4564786.53926675
+            ],
+            [
+              -13596083.027616119,
+              4564790.688593383
+            ],
+            [
+              -13596095.140311876,
+              4564797.54455824
+            ],
+            [
+              -13596063.786035806,
+              4564852.137635695
+            ],
+            [
+              -13596016.884300772,
+              4564838.751791913
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

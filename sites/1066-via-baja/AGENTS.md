@@ -1,0 +1,12 @@
+# 1066 Via Baja, Lafayette, California
+
+- Priority: building, land, history, then documented former residents. No historical cutoff requested.
+- Sources in pages/, public images in assets/, private working evidence in research/.
+- Distinguish original permits, county assessment data, listing claims and neighborhood context.
+- Every History entry needs a dated, attributed image. No generated historical evidence.
+- Every map showing this location needs a red lot or house outline. Label approximate historical registration.
+- Do not infer occupancy from ownership. Use dated historical records for residents, not people-search aggregators.
+- Build: python3 shared/location-history/build.py 1066-via-baja
+- Publish only dist/ to dedicated Cloudflare Pages project 1066-via-baja-history.
+- Review the full History page using the root history-narrative-review skill before every publication.
+- Publish at least every 30 minutes while research is active; log verified releases in research/RESEARCH.md.

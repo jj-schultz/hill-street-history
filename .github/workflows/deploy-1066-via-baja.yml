@@ -1,0 +1,64 @@
+name: Deploy 1066 Via Baja
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/deploy-1066-via-baja.yml
+      - sites/1066-via-baja/site.json
+      - sites/1066-via-baja/pages/**
+      - sites/1066-via-baja/assets/**
+      - sites/1066-via-baja/_redirects
+      - shared/location-history/build.py
+      - shared/location-history/archive.js
+      - shared/location-history/masthead.js
+      - shared/location-history/style.css
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: 1066-via-baja-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    environment:
+      name: 5572-claremont-production
+      url: https://1066-via-baja-history.pages.dev/
+    steps:
+      - name: Check out the release
+        uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
+        with:
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@395ad3262231945c25e8478fd5baf05154b1d79f # v6.1.0
+        with:
+          node-version: '22'
+      - name: Build 1066 Via Baja
+        run: python3 shared/location-history/build.py 1066-via-baja
+      - name: Install Wrangler
+        run: npm install --prefix "$RUNNER_TEMP/1066-via-baja-cli" --no-audit --no-fund --no-save wrangler@4.161.0
+      - name: Publish to Cloudflare Pages
+        shell: bash
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_PAGES_PROJECT: 1066-via-baja-history
+        run: |
+          : "${CLOUDFLARE_ACCOUNT_ID:?Set the Cloudflare account ID in the shared Pages credential environment}"
+          : "${CLOUDFLARE_API_TOKEN:?Set the Pages deployment token in the shared Pages credential environment}"
+
+          project=$(printf 'header = "Authorization: Bearer %s"\n' "$CLOUDFLARE_API_TOKEN" |
+            curl --config - -fsS --max-time 30 \
+              "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects/$CLOUDFLARE_PAGES_PROJECT")
+          production_branch=$(jq -er 'select(.success) | .result.production_branch | strings | select(length > 0)' <<< "$project")
+
+          "$RUNNER_TEMP/1066-via-baja-cli/node_modules/.bin/wrangler" pages deploy sites/1066-via-baja/dist \
+            --project-name="$CLOUDFLARE_PAGES_PROJECT" \
+            --branch="$production_branch" \
+            --commit-hash="$GITHUB_SHA" \
+            --commit-dirty=true
