@@ -1,0 +1,44 @@
+{
+  "source": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ca/alameda-county/ed/61-12/m-t0627-00445-00145.jpg",
+  "documentation": "https://www.archives.gov/developer/1940-census",
+  "ed": "61-12",
+  "sheet": "8B",
+  "enumerated": "1940-04-15",
+  "reference_date": "1940-04-01",
+  "rows": [
+    61,
+    62,
+    63,
+    64
+  ],
+  "sha256": "5eee22744c60e9e601b13c60240418954e5873140f57e38dcf4dfb3e5adebc93",
+  "crops": [
+    {
+      "asset": "gill-census-household-1940.jpg",
+      "crop": [
+        480,
+        2860,
+        3280,
+        3200
+      ],
+      "output_width": 1600
+    },
+    {
+      "asset": "gill-census-work-1940.jpg",
+      "crop": [
+        4200,
+        2875,
+        7100,
+        3250
+      ],
+      "output_width": 1600
+    }
+  ],
+  "transcription": {
+    "David Gill": "head, 58, salesman, National Biscuit Co",
+    "Helen Gill": "wife, 56",
+    "Barbara Gill": "daughter; handwritten age reading requires corroboration and is omitted from public prose",
+    "Walter Gill": "son, 25, clerk, Steel Co"
+  },
+  "limits": "1935 residence answers retained privately; compare directory conflicts before any continuity claim. No middle initial on census name. Do not merge 1917 namesake without native verification."
+}
