@@ -1,0 +1,325 @@
+{
+  "assets": [
+    {
+      "contentType": "image/png",
+      "id": "1c215bd8fb98b31a",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/1c215bd8fb98b31a.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=0&y=1&pageNum=1&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=266278&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "5666126a1844046a",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/5666126a1844046a.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=2&y=1&pageNum=1&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=266278&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "7fe71ddc47f65d40",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/7fe71ddc47f65d40.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=1&y=1&pageNum=1&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=266278&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "c1fb840d39480892",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/c1fb840d39480892.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=2&y=2&pageNum=1&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=266278&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "186b4bbd285a699c",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/186b4bbd285a699c.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=0&y=0&pageNum=1&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=266278&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "da54353008f18e92",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/da54353008f18e92.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=1&y=0&pageNum=1&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=266278&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "39ac5489938186a6",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/39ac5489938186a6.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=2&y=0&pageNum=1&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=266278&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "57099fd0f25e8ae1",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/57099fd0f25e8ae1.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=0&y=2&pageNum=1&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=266278&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "332e20c88fa6d9ef",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/332e20c88fa6d9ef.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=1&y=2&pageNum=1&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=266278&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "60ff644e8674e6a3",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/60ff644e8674e6a3.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=3&y=0&pageNum=1&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=266278&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "6c88cffe2340cc38",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/6c88cffe2340cc38.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=4&y=1&pageNum=1&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=266278&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "9ef1b087a3a7c8b8",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/9ef1b087a3a7c8b8.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=3&y=2&pageNum=1&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=266278&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "b65ca656894f96e8",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/b65ca656894f96e8.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=3&y=1&pageNum=1&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=266278&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "cca306f74b8f307d",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/cca306f74b8f307d.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=4&y=2&pageNum=1&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=266278&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "42116ef61e696904",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/42116ef61e696904.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=4&y=0&pageNum=1&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=266278&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "70b485e78970890a",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/70b485e78970890a.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=2&y=3&pageNum=1&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=266278&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "1049a7bef034fc32",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/1049a7bef034fc32.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=3&y=3&pageNum=1&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=266278&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "08b4e216b25c55e3",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/08b4e216b25c55e3.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=4&y=3&pageNum=1&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=266278&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "86511b3c9f9f498f",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/86511b3c9f9f498f.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=3&y=0&pageNum=2&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=1074507&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "9340d2e28f04ba14",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/9340d2e28f04ba14.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=2&y=0&pageNum=2&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=1074507&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "261d6fb8746b1307",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/261d6fb8746b1307.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=4&y=0&pageNum=2&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=1074507&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "1c097064cf926630",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/1c097064cf926630.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=4&y=1&pageNum=2&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=1074507&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "fae5cd50c1b4557c",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/fae5cd50c1b4557c.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=2&y=2&pageNum=2&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=1074507&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "5d7f0ebfc2fcbd3d",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/5d7f0ebfc2fcbd3d.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=4&y=2&pageNum=2&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=1074507&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "73f5345a69857b7f",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/73f5345a69857b7f.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=3&y=1&pageNum=2&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=1074507&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "2dc5de31524170ca",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/2dc5de31524170ca.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=2&y=1&pageNum=2&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=1074507&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "1c9d19f27b53b3f9",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/1c9d19f27b53b3f9.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=3&y=2&pageNum=2&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=1074507&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "b679f492d8d6c302",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/b679f492d8d6c302.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=2&y=3&pageNum=2&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=1074507&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "956823c46a8ebc64",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/956823c46a8ebc64.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=4&y=3&pageNum=2&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=1074507&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "51602f73af211081",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/51602f73af211081.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=3&y=3&pageNum=2&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=1074507&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "873c159b23496939",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/873c159b23496939.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=0&y=0&pageNum=2&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=1074507&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "3622823558af79df",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/3622823558af79df.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=1&y=0&pageNum=2&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=1074507&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "2a2806b605611899",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/2a2806b605611899.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=0&y=2&pageNum=2&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=1074507&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "07254020f2db7496",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/07254020f2db7496.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=1&y=1&pageNum=2&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=1074507&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "2a0d671e38d97158",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/2a0d671e38d97158.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=0&y=1&pageNum=2&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=1074507&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "2c5f14e1392ccb0c",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/2c5f14e1392ccb0c.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=1&y=2&pageNum=2&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=1074507&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "594846341be8a072",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/594846341be8a072.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=0&y=3&pageNum=2&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=1074507&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "f4f09b0c816f9609",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/f4f09b0c816f9609.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=1&y=3&pageNum=2&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=1074507&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "85d1cff595d9cbfa",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/85d1cff595d9cbfa.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=0&y=3&pageNum=1&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=266278&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    },
+    {
+      "contentType": "image/png",
+      "id": "42486b11248a46dc",
+      "kind": "image",
+      "name": "TileData.aspx",
+      "path": "/var/folders/0d/jj49c6h90ns16f_q1tvtr04h0000gn/T/browser-use/assets/79e2355a-43db-4726-9cc4-13ea928f76de/42486b11248a46dc.aspx",
+      "url": "https://records.pw.contra-costa.org/WebLink/Helper/TileData.aspx?repo=PWRecords&docID=146205&x=1&y=3&pageNum=1&scale=2500&ro=0&time=1796397589531&showAnn=1&pageID=266278&search=3cf610e2-6ab4-4d0f-bfa9-50a05f72e5d3"
+    }
+  ],
+  "failures": []
+}
