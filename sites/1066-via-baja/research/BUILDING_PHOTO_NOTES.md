@@ -9,3 +9,5 @@ Visible: photo23 shows two rear levels, gabled roof, deep eaves, tall glazing on
 2018 listing40837885, DanaGreen, syndicatedRYSE: two-story, crawlspace, slopeddown,terraceddown,updatedkitchen. Its NewConstructionYes field conflicts with1968yearbuilt andisnotused. The2026listing dimensions/currentarea do not proveoriginaldimensions. 2018newspaperphoto providesrear/poolcomparison; no specificnewworkinferredbetweenphotos.
 
 Public copies resized to1500pixelmax, fullframes, watermarkspreserved. No imagegen or fabricatedhistoricalvisual. Noformsubmissions,outsidecontactorpayment.
+
+December4followup: focused exactaddress searches for architect/designed/floorplan/brochure/PDF/tour returned existingMLS/newspaper material, no original designer or plan. Prior CDXdomain check alreadyonlyrobots2019, not repeated. Last listing image MovotoOtherindex5/sequence28,source41141457_0_ZEuMej.webp, is entrance/garage/roof photograph, not floorplan. Savedprivatelylisting-2026-photo-05.webp. No attribution from appearance.
