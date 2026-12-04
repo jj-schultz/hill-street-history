@@ -298,5 +298,35 @@
     ],
     "approximate": true,
     "basis": "Approximate modern lot on May 14, 1965 aerial photograph, aligned using three street junctions and checked against two others"
+  },
+  {
+    "source": "research/sources/public-map-originals/atlas-vernon-1878.jpg",
+    "output": "assets/atlas-vernon-1878-outlined.svg",
+    "width": 1536,
+    "height": 1100,
+    "points": [
+      [
+        762.775587352903,
+        657.6880041675001
+      ],
+      [
+        761.5197818360036,
+        662.1734573921475
+      ],
+      [
+        749.6759877101704,
+        658.8666129677953
+      ],
+      [
+        750.9319717658724,
+        654.3809556260022
+      ],
+      [
+        762.775587352903,
+        657.6880041675001
+      ]
+    ],
+    "approximate": true,
+    "basis": "Similarity transfer of existing approximate 1868 lot registration using Forest/Telegraph and Hudson/Telegraph street-center ties. Earlier Telegraph alignment used as modern Claremont orientation, as in the existing1868 registration."
   }
 ]

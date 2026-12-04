@@ -1,0 +1,66 @@
+{
+  "year": 1878,
+  "title": "Map of Oakland and vicinity, map number fifteen",
+  "pages": "108\u2013109",
+  "list_no": "0999.065",
+  "catalog": "https://www.davidrumsey.com/static/maps6475.html",
+  "collection": "https://archive.org/details/dr_map-of-oakland-and-vicinity-map-number-fifteen-published-by-thompson--00634027",
+  "image": "https://www.davidrumsey.com/rumsey/Size4/D0063/00634027.jpg",
+  "dimensions": [
+    1536,
+    898
+  ],
+  "sha256": "0bef639102b9c85bd38733c221d1048957449dd2ad0762799cf4ae4015d027fe",
+  "outline_points": [
+    [
+      762.775587352903,
+      657.6880041675001
+    ],
+    [
+      761.5197818360036,
+      662.1734573921475
+    ],
+    [
+      749.6759877101704,
+      658.8666129677953
+    ],
+    [
+      750.9319717658724,
+      654.3809556260022
+    ],
+    [
+      762.775587352903,
+      657.6880041675001
+    ]
+  ],
+  "registration": {
+    "basis": "Similarity transfer of existing approximate 1868 lot registration using Forest/Telegraph and Hudson/Telegraph street-center ties. Earlier Telegraph alignment used as modern Claremont orientation, as in the existing1868 registration.",
+    "source_anchor": [
+      1170.0,
+      337.0
+    ],
+    "destination_anchor": [
+      753.0,
+      631.0
+    ],
+    "source_frontage_vector": [
+      136.0,
+      -90.0
+    ],
+    "destination_frontage_vector": [
+      21.0,
+      -75.0
+    ],
+    "matrix": [
+      [
+        0.3611821326515265,
+        0.3124530004511957
+      ],
+      [
+        -0.3124530004511957,
+        0.3611821326515265
+      ]
+    ]
+  },
+  "limits": "Approximate orientation only; low-resolution derivative. No surveyed boundary, building footprint, exact creek crossing, ownership or actual development inferred. Plate11\u201312 does not cover future lot and is not displayed."
+}
