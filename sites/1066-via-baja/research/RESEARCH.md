@@ -119,3 +119,6 @@ Continuedhistoricalindexlead:GrantorsJuly1,1954–June30,1956,bookvalue1954R,tab
 
 ## Eleventh edition review
 Current county Permit Portal official page links to Accela CCC portal. Actual rendered homepage states access changed December31,2025 to registered project contacts. Search Building Permits reached login requirement. Updated Sources to distinguish 1980-forward record coverage from present access restrictions and direct historical-file inquiries to records request. No account, contact request or external communication. Full History reread in display order: all11 events,13figures,10joins, dated credits/anchors retained; no History wording changes required. Historical1954R grantor viewer13 examined: Ham/Hampshire/Hamilton/Hampton, not Highland; control number differs printed key. No deed or resident inference.
+
+## Eleventh edition verified release
+December4,2026 approximately7:16AMPacific, mainfba28b7, Actions47362651968success. Live Sources rendered Eleventh edition heading and revised record-coverage paragraph, including December31,2025 access change and registered-contact restriction. Full History reviewed before push,11events/13images unchanged. No county files obtained or communications sent. Next update due7:46AMwhileactive.
