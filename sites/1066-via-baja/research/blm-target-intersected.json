@@ -1,0 +1,384 @@
+{
+ "displayFieldName": "STATEABBR",
+ "fieldAliases": {
+  "OBJECTID": "OBJECTID",
+  "STATEABBR": "State Abbreviation",
+  "PRINMERCD": "Principal Meridian Code",
+  "PRINMER": "Principal Meridian Text",
+  "TWNSHPNO": "Township Number",
+  "TWNSHPFRAC": "Township Fraction",
+  "TWNSHPDIR": "Township Direction",
+  "RANGENO": "Range Number",
+  "RANGEFRAC": "Range Fraction",
+  "RANGEDIR": "Range Direction",
+  "TWNSHPDPCD": "Township Duplicate",
+  "PLSSID": "Township Identifier",
+  "STEWARD": "Data Steward",
+  "TWNSHPLAB": "Township Label",
+  "FRSTDIVID": "First Division Identifier",
+  "FRSTDIVTYP": "First Division Type Code",
+  "FRSTDIVTXT": "First Division Type Text",
+  "FRSTDIVNO": "First Division Number",
+  "FRSTDIVDUP": "First Division Duplicate",
+  "FRSTDIVLAB": "First Division Label",
+  "SECDIVID": "Second Division Identifier",
+  "SECDIVTYP": "Second Division Type Code",
+  "SECDIVNO": "Second Division Number",
+  "SECDIVSUF": "Second Division Suffix",
+  "SECDIVNOTE": "Second Division Note",
+  "SECDIVLAB": "Second Division Label",
+  "SURVTYP": "Survey Type Code",
+  "SURVNO": "Survey Number",
+  "SURVSUF": "Survey Suffix",
+  "SURVNOTE": "Survey Note",
+  "SURVLAB": "Survey Label",
+  "QSEC": "Quarter Section",
+  "QQSEC": "Quarter Quarter Section",
+  "GOVLOT": "Government Lot Number",
+  "SECDIVTXT": "Second Division Type Text",
+  "SURVID": "Survey Identifier",
+  "SURVTYPTXT": "Survey Type Text",
+  "SRVNAME": "Survey Name for PLSS Areas",
+  "SURVDIV": "Special Survey Division",
+  "SOURCEREF": "Source Doc Link or Reference",
+  "SOURCEDATE": "Source Date",
+  "RECRDAREATX": "Record Area Text",
+  "RECRDAREANO": "Record Area Number",
+  "GISACRE": "GIS Area Acres",
+  "REVISEDDATE": "Revised Date",
+  "SHAPE.STArea()": "SHAPE.STArea()",
+  "SHAPE.STLength()": "SHAPE.STLength()"
+ },
+ "fields": [
+  {
+   "name": "OBJECTID",
+   "type": "esriFieldTypeOID",
+   "alias": "OBJECTID"
+  },
+  {
+   "name": "STATEABBR",
+   "type": "esriFieldTypeString",
+   "alias": "State Abbreviation",
+   "length": 2
+  },
+  {
+   "name": "PRINMERCD",
+   "type": "esriFieldTypeString",
+   "alias": "Principal Meridian Code",
+   "length": 2
+  },
+  {
+   "name": "PRINMER",
+   "type": "esriFieldTypeString",
+   "alias": "Principal Meridian Text",
+   "length": 40
+  },
+  {
+   "name": "TWNSHPNO",
+   "type": "esriFieldTypeString",
+   "alias": "Township Number",
+   "length": 3
+  },
+  {
+   "name": "TWNSHPFRAC",
+   "type": "esriFieldTypeString",
+   "alias": "Township Fraction",
+   "length": 1
+  },
+  {
+   "name": "TWNSHPDIR",
+   "type": "esriFieldTypeString",
+   "alias": "Township Direction",
+   "length": 1
+  },
+  {
+   "name": "RANGENO",
+   "type": "esriFieldTypeString",
+   "alias": "Range Number",
+   "length": 3
+  },
+  {
+   "name": "RANGEFRAC",
+   "type": "esriFieldTypeString",
+   "alias": "Range Fraction",
+   "length": 1
+  },
+  {
+   "name": "RANGEDIR",
+   "type": "esriFieldTypeString",
+   "alias": "Range Direction",
+   "length": 1
+  },
+  {
+   "name": "TWNSHPDPCD",
+   "type": "esriFieldTypeString",
+   "alias": "Township Duplicate",
+   "length": 1
+  },
+  {
+   "name": "PLSSID",
+   "type": "esriFieldTypeString",
+   "alias": "Township Identifier",
+   "length": 50
+  },
+  {
+   "name": "STEWARD",
+   "type": "esriFieldTypeString",
+   "alias": "Data Steward",
+   "length": 50
+  },
+  {
+   "name": "TWNSHPLAB",
+   "type": "esriFieldTypeString",
+   "alias": "Township Label",
+   "length": 20
+  },
+  {
+   "name": "FRSTDIVID",
+   "type": "esriFieldTypeString",
+   "alias": "First Division Identifier",
+   "length": 50
+  },
+  {
+   "name": "FRSTDIVTYP",
+   "type": "esriFieldTypeString",
+   "alias": "First Division Type Code",
+   "length": 2
+  },
+  {
+   "name": "FRSTDIVTXT",
+   "type": "esriFieldTypeString",
+   "alias": "First Division Type Text",
+   "length": 50
+  },
+  {
+   "name": "FRSTDIVNO",
+   "type": "esriFieldTypeString",
+   "alias": "First Division Number",
+   "length": 10
+  },
+  {
+   "name": "FRSTDIVDUP",
+   "type": "esriFieldTypeString",
+   "alias": "First Division Duplicate",
+   "length": 1
+  },
+  {
+   "name": "FRSTDIVLAB",
+   "type": "esriFieldTypeString",
+   "alias": "First Division Label",
+   "length": 20
+  },
+  {
+   "name": "SECDIVID",
+   "type": "esriFieldTypeString",
+   "alias": "Second Division Identifier",
+   "length": 50
+  },
+  {
+   "name": "SECDIVTYP",
+   "type": "esriFieldTypeString",
+   "alias": "Second Division Type Code",
+   "length": 1
+  },
+  {
+   "name": "SECDIVNO",
+   "type": "esriFieldTypeString",
+   "alias": "Second Division Number",
+   "length": 50
+  },
+  {
+   "name": "SECDIVSUF",
+   "type": "esriFieldTypeString",
+   "alias": "Second Division Suffix",
+   "length": 10
+  },
+  {
+   "name": "SECDIVNOTE",
+   "type": "esriFieldTypeString",
+   "alias": "Second Division Note",
+   "length": 50
+  },
+  {
+   "name": "SECDIVLAB",
+   "type": "esriFieldTypeString",
+   "alias": "Second Division Label",
+   "length": 255
+  },
+  {
+   "name": "SURVTYP",
+   "type": "esriFieldTypeString",
+   "alias": "Survey Type Code",
+   "length": 2
+  },
+  {
+   "name": "SURVNO",
+   "type": "esriFieldTypeString",
+   "alias": "Survey Number",
+   "length": 50
+  },
+  {
+   "name": "SURVSUF",
+   "type": "esriFieldTypeString",
+   "alias": "Survey Suffix",
+   "length": 5
+  },
+  {
+   "name": "SURVNOTE",
+   "type": "esriFieldTypeString",
+   "alias": "Survey Note",
+   "length": 50
+  },
+  {
+   "name": "SURVLAB",
+   "type": "esriFieldTypeString",
+   "alias": "Survey Label",
+   "length": 255
+  },
+  {
+   "name": "QSEC",
+   "type": "esriFieldTypeString",
+   "alias": "Quarter Section",
+   "length": 4
+  },
+  {
+   "name": "QQSEC",
+   "type": "esriFieldTypeString",
+   "alias": "Quarter Quarter Section",
+   "length": 4
+  },
+  {
+   "name": "GOVLOT",
+   "type": "esriFieldTypeString",
+   "alias": "Government Lot Number",
+   "length": 255
+  },
+  {
+   "name": "SECDIVTXT",
+   "type": "esriFieldTypeString",
+   "alias": "Second Division Type Text",
+   "length": 50
+  },
+  {
+   "name": "SURVID",
+   "type": "esriFieldTypeString",
+   "alias": "Survey Identifier",
+   "length": 50
+  },
+  {
+   "name": "SURVTYPTXT",
+   "type": "esriFieldTypeString",
+   "alias": "Survey Type Text",
+   "length": 50
+  },
+  {
+   "name": "SRVNAME",
+   "type": "esriFieldTypeString",
+   "alias": "Survey Name for PLSS Areas",
+   "length": 60
+  },
+  {
+   "name": "SURVDIV",
+   "type": "esriFieldTypeString",
+   "alias": "Special Survey Division",
+   "length": 255
+  },
+  {
+   "name": "SOURCEREF",
+   "type": "esriFieldTypeString",
+   "alias": "Source Doc Link or Reference",
+   "length": 255
+  },
+  {
+   "name": "SOURCEDATE",
+   "type": "esriFieldTypeDate",
+   "alias": "Source Date",
+   "length": 8
+  },
+  {
+   "name": "RECRDAREATX",
+   "type": "esriFieldTypeString",
+   "alias": "Record Area Text",
+   "length": 20
+  },
+  {
+   "name": "RECRDAREANO",
+   "type": "esriFieldTypeDouble",
+   "alias": "Record Area Number"
+  },
+  {
+   "name": "GISACRE",
+   "type": "esriFieldTypeDouble",
+   "alias": "GIS Area Acres"
+  },
+  {
+   "name": "REVISEDDATE",
+   "type": "esriFieldTypeDate",
+   "alias": "Revised Date",
+   "length": 8
+  },
+  {
+   "name": "SHAPE.STArea()",
+   "type": "esriFieldTypeDouble",
+   "alias": "SHAPE.STArea()"
+  },
+  {
+   "name": "SHAPE.STLength()",
+   "type": "esriFieldTypeDouble",
+   "alias": "SHAPE.STLength()"
+  }
+ ],
+ "features": [
+  {
+   "attributes": {
+    "OBJECTID": 25074133,
+    "STATEABBR": "CA",
+    "PRINMERCD": "21",
+    "PRINMER": "Mount Diablo Meridian",
+    "TWNSHPNO": "001",
+    "TWNSHPFRAC": "0",
+    "TWNSHPDIR": "N",
+    "RANGENO": "003",
+    "RANGEFRAC": "0",
+    "RANGEDIR": "W",
+    "TWNSHPDPCD": null,
+    "PLSSID": "CA210010N0030W0",
+    "STEWARD": "BLM Cadastral - CA",
+    "TWNSHPLAB": "1N 3W",
+    "FRSTDIVID": null,
+    "FRSTDIVTYP": null,
+    "FRSTDIVTXT": null,
+    "FRSTDIVNO": null,
+    "FRSTDIVDUP": null,
+    "FRSTDIVLAB": null,
+    "SECDIVID": null,
+    "SECDIVTYP": null,
+    "SECDIVNO": null,
+    "SECDIVSUF": null,
+    "SECDIVNOTE": null,
+    "SECDIVLAB": null,
+    "SURVTYP": null,
+    "SURVNO": null,
+    "SURVSUF": null,
+    "SURVNOTE": null,
+    "SURVLAB": null,
+    "QSEC": null,
+    "QQSEC": null,
+    "GOVLOT": null,
+    "SECDIVTXT": null,
+    "SURVID": null,
+    "SURVTYPTXT": null,
+    "SRVNAME": null,
+    "SURVDIV": null,
+    "SOURCEREF": null,
+    "SOURCEDATE": null,
+    "RECRDAREATX": null,
+    "RECRDAREANO": null,
+    "GISACRE": 22652.95924263,
+    "REVISEDDATE": null,
+    "SHAPE.STArea()": 147570265.69209531,
+    "SHAPE.STLength()": 48593.967556542593
+   }
+  }
+ ]
+}

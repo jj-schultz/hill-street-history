@@ -1,0 +1,14 @@
+{
+ "currentVersion": 11.5,
+ "folders": [],
+ "services": [
+  {
+   "name": "Cadastral/BLM_Natl_PLSS_CadNSDI_NAD83",
+   "type": "MapServer"
+  },
+  {
+   "name": "Cadastral/BLM_Natl_PLSS_CadNSDI",
+   "type": "MapServer"
+  }
+ ]
+}
