@@ -1,0 +1,47 @@
+{
+  "source": "https://archive.org/download/15thcensuspopula103unit/page/n122.jpg",
+  "collection": "https://archive.org/details/15thcensuspopula103unit",
+  "district": "1-56",
+  "sheet": "7B, Supplement, header date blank",
+  "reference_date": "1930-04-01",
+  "lines": [
+    90,
+    91,
+    92,
+    93
+  ],
+  "address": "5572 Claremont Avenue",
+  "reading": {
+    "Frank W Olson": "head; manager in wholesale trade",
+    "Edith C Olson": "wife",
+    "Reynold F Olson": "son; clerk",
+    "Mabel C Olson": "daughter"
+  },
+  "limits": "No exact enumeration day on supplemental header. Ages not transcribed publicly. Census family ties are reported relationships to head, not proof of identity across all earlier Frank/Fred/Fredk directory variants. No named employer or moving date.",
+  "sha256": "d9d916d84a36658c1e8a45c5ce22530e0d622d6e6d72fc6ff35a781eefa35b85",
+  "crops": [
+    {
+      "asset": "olson-census-household-1930.jpg",
+      "crop": [
+        480,
+        4290,
+        3900,
+        4650
+      ],
+      "width": 1600,
+      "height": 168
+    },
+    {
+      "asset": "olson-census-work-1930.jpg",
+      "crop": [
+        5600,
+        4290,
+        7650,
+        4650
+      ],
+      "width": 1600,
+      "height": 281
+    }
+  ],
+  "route": "1940 original district description includes1930 ED1-50pt,1-52pt,1-56pt. ED1-52 was omitted from earlier notes; corrected after native reread. Target is on supplementary ED1-56sheet7B, not sampled regular sheets."
+}
