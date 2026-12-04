@@ -1,0 +1,12 @@
+# Recorded survey search, December 4, 2026
+
+Primary county Recorded Maps search: https://records.pw.contra-costa.org/WebLink/CustomSearch.aspx?SearchName=RecordedMaps&dbid=0&repo=PWRecords . Categories CornerRecord,ParcelMap,RecordofSurveyMap,SubdivisionMap. These are not building-permit files.
+
+RoadVicinity VIA BAJA (otherfieldsblank) automaticallyopenedone matchingrecord29CR24, document108408,2pages. Metadata: APN244082007,63M22Lot64,April23,1996,DonaldVegvary,CR96-00558. This is a different lot, not Lot61/APN244052006. No target-house designer/builder/footprint inferred. Did not acquire or publish neighbor's survey as target evidence.
+
+ClearedformandsearchedAPN244 052 006, otherfieldsblank:0results. APNprefix244 052, othersblank:0results. These are limited metadata searches, not proofno surveyexists. Historical mapAPNfields can containgroup/placeholders; original1956tractmap alreadylocatedbybook/pageindependently. No publicabsenceclaim added.
+
+GeneralwebsearchViaBajaLafayette1967/1968/1969yieldedcontemporarylistingnoiseandlatercity/newspaperreferences,notaverifiedearlybuildingadvertisement. People-searchresults excluded. Newprimarylead: Lafayette WeeklyRoundupwithmisleadingparentpagetitleFridaySummaryFebruary1,2013, https://www.lovelafayette.org/Home/Components/News/News/5347/356?npage=2 , actualitemisJune22,2018(postedJune25,2018),saysViaBajaamongroadsbeingreconstructedin2018. Contemporarycitynotice,notcompletion/site-specificworkevidence. Investigateactualcitypublicworksplans/contract/completiondocumentsbeforeanyHistoryentry.
+
+Street-projectdatecorrection: primaryWeeklyRoundupitemactualheadingJune22,2018,PostDateJune25,2018at9:41AM. Parentpage/breadcrumbFridaySummary2/1/13misledinitialsearchsnippet;donotdateproject2013. Currentcurl403;primarysearchresultexposedactualdateandcompleteprojectparagraph. Citysaysroadsbeinggroundinplace/cement-treated/newbase/twolayerspavingandlistsViaBajaamong2018streets. Separate2013residentnotice1827isViaRoblework,notallViaBaja.
+Primary2017councilstaff/draftresolution https://lafayette.granicus.com/MetaViewer.php?clip_id=3615&meta_id=78830&view_id= describesSB1fundsfor2018CitywideRoad&DrainRehabilitationProject,sixstreetsincludingViaBaja;anticipatedMay2018start,notproofcompletion. EarlierCIP2014–18andFeb2014planningtableslistViaBajabetweenbothViaRoblejunctionsin2018. Actualcontract/finalacceptance/plansnotyetrecovered. NoHistoryentryaddedfromplansalone. IgnoreunattributedthirdpartycopyofSB1projectlistandwrongLafayetteLouisiana/Coloradoprojects.
