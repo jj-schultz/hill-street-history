@@ -1,3 +1,7 @@
+# DO NOT SEND
+
+The user prohibited the county inquiry and all other email communications on December 4, 2026. Retained only as private research scope; no submission or contact is authorized.
+
 # Original building records request — draft only
 
 Status: Unsent. No signature, fee commitment, owner authorization, account or outside contact has been made.

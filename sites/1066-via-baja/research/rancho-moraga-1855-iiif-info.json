@@ -1,0 +1,1 @@
+{"@context":"http://iiif.io/api/image/2/context.json","@id":"https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:79520-cubanc00002474_46a_k.jpg","height":1223,"profile":["http://iiif.io/api/image/2/level2.json",{}],"protocol":"http://iiif.io/api/image","tiles":[{"scaleFactors":[1,2,4,8,16,32],"width":1024}],"width":1500}

@@ -1,0 +1,10 @@
+{
+ "currentVersion": 11.5,
+ "folders": [],
+ "services": [
+  {
+   "name": "CCMAP/Assessment_Parcels_ArcPro",
+   "type": "MapServer"
+  }
+ ]
+}

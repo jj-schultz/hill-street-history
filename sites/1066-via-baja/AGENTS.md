@@ -1,6 +1,7 @@
 # 1066 Via Baja, Lafayette, California
 
 - Priority: building, land, history, then documented former residents. No historical cutoff requested.
+- Do not send the county records inquiry or any other email communications. Continue research through public sources without contacting people by email.
 - Sources in pages/, public images in assets/, private working evidence in research/.
 - Distinguish original permits, county assessment data, listing claims and neighborhood context.
 - Every History entry needs a dated, attributed image. No generated historical evidence.

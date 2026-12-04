@@ -1,4 +1,4 @@
-# County records availability inquiry — unsent
+# County records availability inquiry — DO NOT SEND
 
 To: Records@dcd.cccounty.us
 Subject: Original building permit records — 1066 Via Baja, Lafayette
@@ -14,4 +14,4 @@ This is a preliminary availability and procedure inquiry. I am not requesting co
 Thank you.
 
 ---
-Status: Not sent. Sending this email would contact county staff on the user's behalf and requires explicit approval. No attachments, signature, owner relationship, plan-copy authorization or fee commitment are included. The more detailed research scope remains in RECORDS_REQUEST_DRAFT.md.
+Status: Do not send. On December 4, 2026, the user expressly prohibited this inquiry and all other email communications. This draft is retained only as a private list of unresolved research questions. No attachments, signature, owner relationship, plan-copy authorization or fee commitment are included. The more detailed research scope remains in RECORDS_REQUEST_DRAFT.md.
