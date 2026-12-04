@@ -1,0 +1,35 @@
+{
+  "records": [
+    {
+      "source_url": "https://archive.org/download/cb_000001/page/n6.jpg",
+      "file": "gill-city-1943-title-original.jpg",
+      "sha256": "7522b8ca078b7dbc66abb74f5718a4aa13d930a5785633f72fb601da5b9498d4",
+      "dimensions": [
+        5132,
+        6500
+      ]
+    },
+    {
+      "source_url": "https://archive.org/download/cb_000001/page/n378.jpg",
+      "file": "gill-city-1943-page377-original.jpg",
+      "sha256": "9518f4e9f49c31403d2be7843552db8911372a9cc2f2c0aa4ce82cabdb9e630a",
+      "dimensions": [
+        5083,
+        6500
+      ]
+    }
+  ],
+  "crop": [
+    2730,
+    3530,
+    4120,
+    4140
+  ],
+  "candidate_detail": "gill-city-1943-detail-review.jpg",
+  "reading": "Original title VOL1943; printed377 under Gill: David L h5572 Claremont av. No occupation on line. Telephone October1943 uses Dave L at same address. Do not infer occupation, owner status, family ties, moving date or continuous residence. Do not merge earlier David L Gill National Biscuit entry without stronger evidence.",
+  "publication_status": "Not yet published; candidate retained in private research.",
+  "candidate_dimensions": [
+    1100,
+    483
+  ]
+}
