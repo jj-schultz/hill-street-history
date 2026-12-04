@@ -8,8 +8,12 @@ Edit `pages/`, `site.json`, and approved `assets/`. Keep working evidence in `re
 
 Cloudflare Pages Direct Upload project: `5572-claremont-history`, account `842fb8bd4fed400543ab1e5f1cf5b011`. First reviewed edition was uploaded and verified through the dashboard on December 3, 2026.
 
-`.github/workflows/deploy-5572-claremont.yml` builds and uploads changes from `main`. It uses the `5572-claremont-production` GitHub environment. The environment needs `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` (account Pages Edit permission). Automated delivery is pending credential setup and a successful Actions verification; do not treat the workflow's existence as proof of deployment.
+`.github/workflows/deploy-5572-claremont.yml` builds and uploads changes from `main`. It uses the `5572-claremont-production` GitHub environment, which permits deployments only from `main`. The environment contains `CLOUDFLARE_ACCOUNT_ID` and the encrypted `CLOUDFLARE_API_TOKEN` secret.
 
-Until CLI and Actions publishing are configured, use Cloudflare's existing authenticated dashboard session: open the Pages project, create a production deployment, and upload a ZIP of the contents of the reviewed `dist/` directory (no enclosing directory and no research files). Verify the live URL after deployment.
+The token grants Cloudflare Pages Edit access to the account and expires December 3, 2027. Cloudflare scopes this permission across the account's Pages projects. The token value stays outside the repository.
 
-The active Codex heartbeat requests research and publication every 30 minutes. Record actual releases in `research/RESEARCH.md`; scheduler activity alone is not verification.
+The [GitHub Actions deployment](https://github.com/jj-schultz/hill-street-history/actions/runs/47244383501) passed after credential setup on December 3, 2026. Cloudflare production deployment `507d32f2-b55b-4c7c-928a-6559f1ab8939` published commit `a5611e0` with 94 files. The live History page contains 32 illustrated events, including the red-outlined 1878 atlas.
+
+Cloudflare dashboard Direct Upload remains a manual fallback. Both publication methods upload only the reviewed contents of `dist/`, without research files.
+
+The recurring research automation stopped after the user cleared the goal. No recurring research or publication task is active.
