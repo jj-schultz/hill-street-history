@@ -1,0 +1,44 @@
+{
+  "official_metadata": "https://nara-1950-census.s3.us-east-2.amazonaws.com/metadata/json/ca.json",
+  "documentation": "https://www.archives.gov/developer/1950-census",
+  "schedule": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-California/43290879-California-205089/43290879-California-205089-0012.jpg",
+  "earlier_address_line": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-California/43290879-California-205089/43290879-California-205089-0008.jpg",
+  "ed": "67-287",
+  "sheet": "71 (70 crossed out)",
+  "sheet_started": "1950-04-14",
+  "reference_date": "1950-04-01",
+  "lines": [
+    29,
+    30
+  ],
+  "transcription": {
+    "Eugene W Bell": "head, 51, attendant, service station",
+    "Thelma M Bell": "wife, 52, general office"
+  },
+  "limits": "No ownership, arrival/departure date, named employer or workplace address. Initial no-one-home line is not evidence of vacancy; its serial79 matches follow-up. No additional Bell continuation on next sheet.",
+  "sha256": "eec8c3f2b8a53682529ed78ed7c856fc0a71f367969a5bebffc27506dacbe6a8",
+  "crops": [
+    {
+      "name": "bell-census-household-1950.jpg",
+      "crop": [
+        420,
+        3170,
+        2320,
+        3330
+      ],
+      "width": 1500,
+      "height": 126
+    },
+    {
+      "name": "bell-census-work-1950.jpg",
+      "crop": [
+        2930,
+        3150,
+        3820,
+        3330
+      ],
+      "width": 1500,
+      "height": 303
+    }
+  ]
+}
