@@ -1,0 +1,27 @@
+# Rancho-map research, December 4, 2026
+
+Prior goal turn made concrete progress: published original1852testimony, completed177scan1968directoryOCR, verified updated website8:28AMPacific. This continuation investigates earlier mapped land context; originalhousebuilder/architect/firsthousehold remain open. Nextwebsiteupdate due8:57AMwhileactive.
+
+## 1857 reproduction registration not accepted
+
+Queried official BLM National PLSS townships/sections around(-122.24,37.86,-122.02,37.98), savedJSON. Noerror/truncation. Nine township features; relevant1N2W/1N3W andadjacenttownships explicitly SURVTYPTXT=UnsurveyedUnprotracted. Five sectionfeatures were easternrange1W only, not a usablegridatViaBaja. Cannot infer actual surveyed sectioncoordinates insideAcalanes fromdigitizedunsurveyedrectangles. No1857lotoutlinepublished. Primaryservice https://gis.blm.gov/arcgis/rest/services/Cadastral/BLM_Natl_PLSS_CadNSDI/MapServer . Source1857mapreproductionremainsprivate.
+
+## County Book2page44: different subdivision
+
+Followed observed2M44 reference from primarycatalogedboundarysurvey820AcalanesRoad. CountyRecordedMapssearchBook2Page44alltypes givesfourmatches; selected2M44 namedRanchoAcalanes, recordedFeb1,1910. Document128976: https://records.pw.contra-costa.org/WebLink/DocView.aspx?id=128976&dbid=0&repo=PWRecords . Onepage. Actualtitle SubdivisionofaPORTIONofAcalanesRancho, November1909, J.R.Shields/C.M.Stokesengineers, scale1in=200ft. OwnerMarianJ.Norton. Upperedge OaklandandWalnutCreekRoad; centralroad21parcels. Not the1857wholegrantmap; do not assign its lots/owner toViaBaja. Need locationcheck before using as geographiccontext. CatalogCityWalnutCreeknotproofofmodernmunicipallocation.
+
+PDF successfully acquired by actual browser Print(asPDF)→Download&Print→generatedPDF10URL→pageAssets.list/bundle(singlePDF), application/pdf203284bytes,1page, embedded8400×6016CCITTimage. This works with browser asset bundling; unauthenticatedcurltemporaryPDFpaths previously returnedblankHTML. Saved rancho-acalanes-2M44.pdf private. Do not treatPDFgenerationdateDec4,2026orcatalogRecordDate2015asmapdate.
+
+## Boundary dataset provenance
+
+CountyAssessment_Parcels_ArcProservice hasonlyparcellayer0,norancho-boundarylayer. ThirdpartytiledArcGIS CA_Land_Grants_Tiles item258a2cce8bc943cead128bde91137a36ownerrwhitehasnosourceattributionorlicense;notusedforboundarycontrol. OriginalECAIdatasetURLcitedinolderpublications nowreturnedunrelatedgamblingHTML; retainedonlyinignored.local/via-baja-aerial-work/ecai-unrelated-response.htmlandexcludedfromevidence. Didnotfollowitsexternallinks. StateArchivesofficialdocumentation confirmsdigitizeddiseñosbutseparateUSSurveyorGeneralmapsavailablebyreferenceprocess;nodigital1857maprecoveredfromthatindex.
+
+OfficialNAHC/CNRALand_GrantsMapServerprovidespolygonlayer0. Metadata citesBurgessMcK.ShumwayCaliforniaRanchos2nded2007andGLO1866MapofPublicSurveysinCaliforniaandNevada. Expliciteducational/displayonly,notdeterminationofculture/people/boundariesforlegal/policypurposes. Consideringonlygeneralhistoricalgeographiccontext,notregistrationcontrolorlegalboundaryproof. Primaryrecorded1956tractalreadyestablishesranchoassociationindependently.
+
+UnrelatedECAIresponseSHA256 00c3f8840e6e790f4579d9e63871237b6d5b9aac4653dd0dcccd8f395223f185, 560703bytes; rawresponseexcludedfromGit/publishedoutput. No source facts takenfromthatpage.
+
+## Accepted regional context map
+NAHC/CNRA layer0 query UPPER(Grant_Name) LIKE '%ACALANES%' returns exactlyonefeatureOBJECTID333, nine-pointclosedring, year1834. Saved nahc-acalanes-boundary.json andservice/layer metadata. No error/truncation. Moderncountyparcel244052006 wholly inside this dataset polygon: allverticesinside and noedgecrossings. UTM10N minimumdataset-boundarymarginabout892m is onlyanumericalcheck, notlegalboundaryevidence, andnotpublishedasmeasuredhistoricdistance.
+Reproducible register_rancho_context.py reusesoriginalConcord1897GeoPDFNAD27polyconicCTMandfull4915×6000JPEG. WGS84boundaryandcounty3857parceltransformedintoGeoPDFpixelcoordinates. Crop1516×1142plusheader/footercreates1516×1304SVG. Goldboundarydashed/translucent; actualcountyparcellineinredwithwhitehaloandlabel. Notaregistrationof1857scan. Sourceyearsof1897base,undatedNAHCdataretrieved2026,andmoderncountylotkeptdistinct. Datasetmetadataexplicitlyeducational/displayonlyandpubliccaptioncarriesequivalentlimit. Noearlierhouse/corralpositionassigned.
+Localbrowserfull-pageSVGvisuallyinspected: allfourgrantoutlineedges visible, redlot/leaderlegible, Lafayette/valley/ridgecontextretained. Land#rancho-settingprose/captionreadrendered. Originalrecordedtractindependentlyestablishesgrantconnection; contextpolygonisadditionalorientation,notreplacementlegalproof.
+County820AcalanesRoadmatchedoneparcel252040049, legalT218PM24PclA, bounds(-122.15922,37.88240,-122.15739,37.88363), southwestoftarget. 2M44mapis1909–10subdivisionofaPORTIONofrancho,notthisLot61/Tract2241;no1910ownerorlotconnectionpublished.

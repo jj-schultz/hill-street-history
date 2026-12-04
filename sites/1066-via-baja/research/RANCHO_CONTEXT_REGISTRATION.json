@@ -1,0 +1,117 @@
+{
+  "purpose": "Educational regional context; no 1857 scan registration",
+  "grant_source": "https://gis.cnra.ca.gov/arcgis/rest/services/NAHC/Land_Grants/MapServer/0",
+  "grant_attributes": {
+    "OBJECTID": 333,
+    "surveyID": 110,
+    "TableID": 1,
+    "Shape_Leng": 0.1591813161,
+    "Grant_Name": "Acalanes",
+    "Year": 1834,
+    "Grantor": "Jos\u00e9 Figueroa",
+    "Grantee": "Candelario Valencia",
+    "Location": "Lafayette;\u00a0Moraga",
+    "Present_Co": "Contra Costa",
+    "Shape_Length": 15251.977146665065,
+    "Shape_Area": 14065532.545056483
+  },
+  "base": "USGS Concord November 1897, surveyed 1893\u201394",
+  "projection": "+proj=poly +lon_0=-122.125 +lat_0=0 +x_0=0 +y_0=0 +datum=NAD27 +units=m +no_defs +type=crs",
+  "ctm": [
+    22.04861111111374,
+    -1.330161121202247e-12,
+    -1.678997634404693e-16,
+    22.04861111111348,
+    -13461.96316598335,
+    4176915.236355289
+  ],
+  "image_size": [
+    6643,
+    8000
+  ],
+  "crop": [
+    2763,
+    2624,
+    4279,
+    3766
+  ],
+  "grant_outline_pixels": [
+    [
+      3113.5305116027416,
+      3583.5482946940233
+    ],
+    [
+      2949.2997696318225,
+      3585.7705156045026
+    ],
+    [
+      2943.1565473121973,
+      2804.3123767727097
+    ],
+    [
+      4092.9507627513112,
+      2804.2520671819716
+    ],
+    [
+      4098.667241902433,
+      3449.988033267611
+    ],
+    [
+      4094.1805798809105,
+      3546.1375448362232
+    ],
+    [
+      4092.896276179978,
+      3573.658461314202
+    ],
+    [
+      3530.7340545303055,
+      3577.844318104144
+    ],
+    [
+      3113.5305116027416,
+      3583.5482946940233
+    ]
+  ],
+  "county_lot_pixels": [
+    [
+      3186.60654728261,
+      3240.5169830812893
+    ],
+    [
+      3187.9949297880135,
+      3240.9116869911586
+    ],
+    [
+      3177.803614429174,
+      3252.8759599236446
+    ],
+    [
+      3176.43934361861,
+      3251.802934357428
+    ],
+    [
+      3174.9866009546586,
+      3250.85202258241
+    ],
+    [
+      3173.456376842998,
+      3250.030418265566
+    ],
+    [
+      3171.0485576710284,
+      3248.6728872145
+    ],
+    [
+      3177.282930998561,
+      3237.866012538944
+    ],
+    [
+      3186.60654728261,
+      3240.5169830812893
+    ]
+  ],
+  "county_lot_wholly_inside_contextual_polygon": true,
+  "minimum_contextual_boundary_distance_m": 891.5539858787218,
+  "limitations": "NAHC educational/display-only outline, not legal/policy boundary proof. Numerical containment is only a check against this dataset, not a survey."
+}
