@@ -1,0 +1,54 @@
+{
+  "source": "https://archive.org/download/14thcensusofpopu088unit/page/n681.jpg",
+  "microfilm": "T625 roll 88",
+  "district": "55",
+  "sheet": "2A",
+  "enumeration_date": "1920-01-07",
+  "reference_date": "1920-01-01",
+  "lines": "44\u201348",
+  "address": "5572 Claremont Avenue",
+  "names_as_written": [
+    "Fred W. Olson",
+    "Edith C.",
+    "Ralph A.",
+    "Reynold F.",
+    "Mabel C."
+  ],
+  "relationships_to_head": [
+    "head",
+    "wife",
+    "son",
+    "son",
+    "daughter"
+  ],
+  "sha256": "57499e43436d0a09f235adbc8f5c1cc4be45422480b2c38d1338eb6ddad0f65c",
+  "assets": [
+    {
+      "asset": "sites/5572-claremont/assets/olson-census-household-1920.jpg",
+      "crop_pixels": [
+        448,
+        4219,
+        4110,
+        4765
+      ],
+      "size": [
+        1800,
+        268
+      ]
+    },
+    {
+      "asset": "sites/5572-claremont/assets/olson-census-work-1920.jpg",
+      "crop_pixels": [
+        5380,
+        4219,
+        7457,
+        4765
+      ],
+      "size": [
+        1500,
+        394
+      ]
+    }
+  ],
+  "limits": "Ages omitted; no deed ownership, arrival date or continuous residence inferred. First-name variants retained. Industry read broadly as wholesale house; no employer named."
+}
