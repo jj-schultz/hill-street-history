@@ -1,0 +1,50 @@
+{
+  "collection": "https://archive.org/details/polksoaklandcali1928rlpo",
+  "year": 1928,
+  "pages": [
+    1142,
+    1143
+  ],
+  "title_original": "https://archive.org/download/polksoaklandcali1928rlpo/page/n4.jpg",
+  "firm_key_original": "https://archive.org/download/polksoaklandcali1928rlpo/page/n205.jpg",
+  "firm_key_page": 246,
+  "reading": [
+    "Frank W (Edith C) h5572 Claremont av",
+    "Ralph A slsmn r5572 Claremont av",
+    "Reynold F clk PT-CCo r5572 Claremont av"
+  ],
+  "firm_key": "P-TCCo = Postal-Telegraph Cable Co; position of hyphen differs from Reynold line",
+  "limits": "No Frank occupation in this entry. No particular company branch, duties beyond clerk, employment duration, move date or deed ownership established. SF1930 Ophir Produce identity not established.",
+  "assets": [
+    {
+      "asset": "olson-frank-edith-1928.jpg",
+      "original": "https://archive.org/download/polksoaklandcali1928rlpo/page/n1099.jpg",
+      "crop_pixels": [
+        1143,
+        1422,
+        1855,
+        1617
+      ],
+      "size": [
+        1300,
+        356
+      ],
+      "sha256_original": "cb46591b790d738b3100259a3526cb3df638b1e905c1c58b00b8f2fdfa6aa4c8"
+    },
+    {
+      "asset": "olson-ralph-reynold-1928.jpg",
+      "original": "https://archive.org/download/polksoaklandcali1928rlpo/page/n1100.jpg",
+      "crop_pixels": [
+        9,
+        1647,
+        712,
+        1886
+      ],
+      "size": [
+        1300,
+        442
+      ],
+      "sha256_original": "86b0d4c86b379b3eeee527a56a0cb078094d45a1aaf0d28aeac1e31428a75634"
+    }
+  ]
+}
