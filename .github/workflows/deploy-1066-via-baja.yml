@@ -10,6 +10,7 @@ on:
       - sites/1066-via-baja/assets/**
       - sites/1066-via-baja/_redirects
       - shared/location-history/build.py
+      - shared/location-history/build_history.py
       - shared/location-history/archive.js
       - shared/location-history/masthead.js
       - shared/location-history/style.css
@@ -39,7 +40,7 @@ jobs:
         with:
           node-version: '22'
       - name: Build 1066 Via Baja
-        run: python3 shared/location-history/build.py 1066-via-baja
+        run: python3 shared/location-history/build_history.py 1066-via-baja
       - name: Install Wrangler
         run: npm install --prefix "$RUNNER_TEMP/1066-via-baja-cli" --no-audit --no-fund --no-save wrangler@4.161.0
       - name: Publish to Cloudflare Pages

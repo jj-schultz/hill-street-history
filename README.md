@@ -13,17 +13,17 @@ Hill Street and Woodcrest keep ready-to-publish HTML and assets in `public/`. Wo
 
 ## Start a property
 
-Copy `shared/location-history/starter/` to `sites/<slug>/`. Use a lowercase slug with letters, numbers, and hyphens. Set the site title and description in `site.json`, then add evidence-led content to the six HTML fragments in `pages/`. Put reviewed images and other public files in `assets/`. Use `/assets/` URLs in the pages and place any Cloudflare redirects in the property's `_redirects` file.
+Copy `shared/location-history/starter/` to `sites/<slug>/`. Use a lowercase slug with letters, numbers, and hyphens. Set the site title and description in `site.json`, then add evidence-led content to the three HTML fragments in `pages/`: Home, History and About. Keep culture, residents, trivia, land and building-detail stories together in chronological History, with an image for every post. Do not add separate Culture, Residents or Trivia tabs. Put reviewed images and other public files in `assets/`. Use `/assets/` URLs in the pages and place any Cloudflare redirects in the property's `_redirects` file. When consolidating an existing property, preserve section bookmarks in History and redirect its retired page URLs.
 
 Keep the research scope in the property's `AGENTS.md` and working material in `research/`, starting with `research/RESEARCH.md`. The shared builder publishes the HTML pages, shared presentation, approved assets, and redirects. Use the ignored `.local/` directory for any separate publishing checkouts.
 
 From the repository root, build one property with:
 
 ```sh
-python3 shared/location-history/build.py <slug>
+python3 shared/location-history/build_history.py <slug>
 ```
 
-The output is `sites/<slug>/dist/`. Preview it with a static server to check the six pages and sources. A server with Cloudflare Pages routing also resolves extensionless URLs, redirects, and the custom 404.
+The output is `sites/<slug>/dist/`. Preview it with a static server to check all three pages and sources. A server with Cloudflare Pages routing also resolves extensionless URLs, redirects, and the custom 404. The original `build.py` entry point retains the six-page layout for properties that have not been consolidated.
 
 ## Review History before publishing
 
@@ -36,8 +36,8 @@ If `main` triggers the release, finish the review before you push or merge to `m
 Each new property gets a separate Cloudflare Pages Direct Upload project and its own public URL. GitHub Actions builds and publishes the property when its site files change on `main`. [Cloudflare Direct Upload with continuous integration](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/)
 
 1. Create the property’s Pages project and record its project name and production URL. Set up a GitHub environment named `<slug>-production` with a deployment branch rule for `main`. Store the Cloudflare account ID as the environment variable `CLOUDFLARE_ACCOUNT_ID` and a Pages Write token for that account as the environment secret `CLOUDFLARE_API_TOKEN`.
-2. Use [the Woodcrest workflow](.github/workflows/deploy-woodcrest.yml) as the model for `.github/workflows/deploy-<slug>.yml`. Set the project name, environment, production URL, concurrency group, build command, and upload directory for the new property. Keep the `main` push trigger, the `main` guard for manual runs, and Wrangler’s lookup of the Cloudflare production branch. For the shared starter, run `python3 shared/location-history/build.py <slug>` and upload `sites/<slug>/dist/`. For a ready-to-publish static site, upload its `public/`.
-3. Put the workflow file and the actual build inputs in its `push.paths` list. For the shared starter, include `sites/<slug>/site.json`, `sites/<slug>/pages/**`, `sites/<slug>/assets/**`, and `sites/<slug>/_redirects`, plus the builder, stylesheet, and navigation scripts it uses in `shared/location-history/`. For a site with its own builder, watch its source, build script, and public assets. Keep the list limited to deployment inputs so research and unrelated property edits skip the workflow. [GitHub Actions path filters](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#onpushpull_requestpull_request_targetpathspaths-ignore)
+2. Use [the Woodcrest workflow](.github/workflows/deploy-woodcrest.yml) as the model for `.github/workflows/deploy-<slug>.yml`. Set the project name, environment, production URL, concurrency group, build command, and upload directory for the new property. Keep the `main` push trigger, the `main` guard for manual runs, and Wrangler’s lookup of the Cloudflare production branch. For the shared starter, run `python3 shared/location-history/build_history.py <slug>` and upload `sites/<slug>/dist/`. For a ready-to-publish static site, upload its `public/`.
+3. Put the workflow file and the actual build inputs in its `push.paths` list. For the shared starter, include `sites/<slug>/site.json`, `sites/<slug>/pages/**`, `sites/<slug>/assets/**`, and `sites/<slug>/_redirects`, plus both `shared/location-history/build_history.py` and `shared/location-history/build.py`, the stylesheet, and the navigation scripts it uses. For a site with its own builder, watch its source, build script, and public assets. Keep the list limited to deployment inputs so research and unrelated property edits skip the workflow. [GitHub Actions path filters](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#onpushpull_requestpull_request_targetpathspaths-ignore)
 4. After merging the workflow to `main`, verify that GitHub Actions deploys to the property’s Cloudflare production URL. Check its public pages, bookmarked History entries, and representative assets.
 
 ## Existing deployments
