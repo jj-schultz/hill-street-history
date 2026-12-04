@@ -1,0 +1,411 @@
+[
+  {
+    "photos": [
+      {
+        "index": 0,
+        "url": "https://pi.movoto.com/p/12/41141457_0_ImYqrB.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 100,
+        "sequenceNum": 1
+      },
+      {
+        "index": 1,
+        "url": "https://pi.movoto.com/p/12/41141457_0_aRUY7u.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0,
+        "sequenceNum": 2
+      },
+      {
+        "index": 2,
+        "url": "https://pi.movoto.com/p/12/41141457_0_EFaU7M.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.9202393095938923,
+        "sequenceNum": 5
+      },
+      {
+        "index": 3,
+        "url": "https://pi.movoto.com/p/12/41141457_0_rq7zaR.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.5260534087896952,
+        "sequenceNum": 16
+      },
+      {
+        "index": 4,
+        "url": "https://pi.movoto.com/p/12/41141457_0_byMVUu.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.9930640911310105,
+        "sequenceNum": 19
+      },
+      {
+        "index": 5,
+        "url": "https://pi.movoto.com/p/12/41141457_0_ZEuMej.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0,
+        "sequenceNum": 28
+      }
+    ],
+    "index": 0,
+    "url": "https://pi.movoto.com/p/12/41141457_0_ImYqrB.webp",
+    "tag": "Other",
+    "images": {
+      "p": "_p.webp",
+      "l": "_l.webp",
+      "r": "_r.webp"
+    },
+    "sequenceNum": 1,
+    "matchedCategoryOrder": -1
+  },
+  {
+    "photos": [
+      {
+        "index": 6,
+        "url": "https://pi.movoto.com/p/12/41141457_0_IQyiq7.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.8467573867131972,
+        "sequenceNum": 3
+      },
+      {
+        "index": 7,
+        "url": "https://pi.movoto.com/p/12/41141457_0_Q77iBn.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.9145267758065306,
+        "sequenceNum": 4
+      }
+    ],
+    "index": 6,
+    "url": "https://pi.movoto.com/p/12/41141457_0_IQyiq7.webp",
+    "tag": "Dining",
+    "images": {
+      "p": "_p.webp",
+      "l": "_l.webp",
+      "r": "_r.webp"
+    },
+    "sequenceNum": 3,
+    "matchedCategoryOrder": 5
+  },
+  {
+    "photos": [
+      {
+        "index": 8,
+        "url": "https://pi.movoto.com/p/12/41141457_0_anbzU6.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.8927491796898578,
+        "sequenceNum": 6
+      },
+      {
+        "index": 14,
+        "url": "https://pi.movoto.com/p/12/41141457_0_qFUEzM.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.9856360104210935,
+        "sequenceNum": 12
+      },
+      {
+        "index": 19,
+        "url": "https://pi.movoto.com/p/12/41141457_0_vbnNjN.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.9891256588435742,
+        "sequenceNum": 18
+      }
+    ],
+    "index": 8,
+    "url": "https://pi.movoto.com/p/12/41141457_0_anbzU6.webp",
+    "tag": "Bath",
+    "images": {
+      "p": "_p.webp",
+      "l": "_l.webp",
+      "r": "_r.webp"
+    },
+    "sequenceNum": 6,
+    "matchedCategoryOrder": 4
+  },
+  {
+    "photos": [
+      {
+        "index": 9,
+        "url": "https://pi.movoto.com/p/12/41141457_0_YZ6jVj.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.9504547951979363,
+        "sequenceNum": 7
+      },
+      {
+        "index": 10,
+        "url": "https://pi.movoto.com/p/12/41141457_0_u3yQ2i.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.9415947561903938,
+        "sequenceNum": 8
+      },
+      {
+        "index": 11,
+        "url": "https://pi.movoto.com/p/12/41141457_0_fjiAnM.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.9475300040629598,
+        "sequenceNum": 9
+      },
+      {
+        "index": 12,
+        "url": "https://pi.movoto.com/p/12/41141457_0_umJ2Bu.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.9801403143506974,
+        "sequenceNum": 10
+      }
+    ],
+    "index": 9,
+    "url": "https://pi.movoto.com/p/12/41141457_0_YZ6jVj.webp",
+    "tag": "Kitchen",
+    "images": {
+      "p": "_p.webp",
+      "l": "_l.webp",
+      "r": "_r.webp"
+    },
+    "sequenceNum": 7,
+    "matchedCategoryOrder": 1
+  },
+  {
+    "photos": [
+      {
+        "index": 13,
+        "url": "https://pi.movoto.com/p/12/41141457_0_IINIBv.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.5626826095404281,
+        "sequenceNum": 11
+      },
+      {
+        "index": 17,
+        "url": "https://pi.movoto.com/p/12/41141457_0_EaIUyy.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.5436422380779322,
+        "sequenceNum": 15
+      },
+      {
+        "index": 18,
+        "url": "https://pi.movoto.com/p/12/41141457_0_A3MqBu.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.5384803299299818,
+        "sequenceNum": 17
+      }
+    ],
+    "index": 13,
+    "url": "https://pi.movoto.com/p/12/41141457_0_IINIBv.webp",
+    "tag": "Bedroom",
+    "images": {
+      "p": "_p.webp",
+      "l": "_l.webp",
+      "r": "_r.webp"
+    },
+    "sequenceNum": 11,
+    "matchedCategoryOrder": 3
+  },
+  {
+    "photos": [
+      {
+        "index": 15,
+        "url": "https://pi.movoto.com/p/12/41141457_0_eEAYfm.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.7104118462452124,
+        "sequenceNum": 13
+      },
+      {
+        "index": 16,
+        "url": "https://pi.movoto.com/p/12/41141457_0_mviAe3.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.7108567817575159,
+        "sequenceNum": 14
+      }
+    ],
+    "index": 15,
+    "url": "https://pi.movoto.com/p/12/41141457_0_eEAYfm.webp",
+    "tag": "Living",
+    "images": {
+      "p": "_p.webp",
+      "l": "_l.webp",
+      "r": "_r.webp"
+    },
+    "sequenceNum": 13,
+    "matchedCategoryOrder": 2
+  },
+  {
+    "photos": [
+      {
+        "index": 20,
+        "url": "https://pi.movoto.com/p/12/41141457_0_3Aij23.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.6453509437299918,
+        "sequenceNum": 20
+      },
+      {
+        "index": 21,
+        "url": "https://pi.movoto.com/p/12/41141457_0_v6mQa7.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.5558227835644607,
+        "sequenceNum": 21
+      },
+      {
+        "index": 22,
+        "url": "https://pi.movoto.com/p/12/41141457_0_zBqNqz.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.6125849534335824,
+        "sequenceNum": 22
+      },
+      {
+        "index": 23,
+        "url": "https://pi.movoto.com/p/12/41141457_0_NZQjQe.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.5253321633597856,
+        "sequenceNum": 23
+      },
+      {
+        "index": 24,
+        "url": "https://pi.movoto.com/p/12/41141457_0_6zvZvN.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.8381226048599942,
+        "sequenceNum": 24
+      },
+      {
+        "index": 26,
+        "url": "https://pi.movoto.com/p/12/41141457_0_JmrVMz.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.6712008746585637,
+        "sequenceNum": 27
+      }
+    ],
+    "index": 20,
+    "url": "https://pi.movoto.com/p/12/41141457_0_3Aij23.webp",
+    "tag": "Exterior",
+    "images": {
+      "p": "_p.webp",
+      "l": "_l.webp",
+      "r": "_r.webp"
+    },
+    "sequenceNum": 20,
+    "matchedCategoryOrder": 10
+  },
+  {
+    "photos": [
+      {
+        "index": 25,
+        "url": "https://pi.movoto.com/p/12/41141457_0_BNqyaV.webp",
+        "images": {
+          "p": "_p.webp",
+          "l": "_l.webp",
+          "r": "_r.webp"
+        },
+        "matchRate": 0.6621522305346421,
+        "sequenceNum": 26
+      }
+    ],
+    "index": 25,
+    "url": "https://pi.movoto.com/p/12/41141457_0_BNqyaV.webp",
+    "tag": "View/Area",
+    "images": {
+      "p": "_p.webp",
+      "l": "_l.webp",
+      "r": "_r.webp"
+    },
+    "sequenceNum": 26,
+    "matchedCategoryOrder": 9
+  }
+]

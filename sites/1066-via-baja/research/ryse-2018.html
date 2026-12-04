@@ -1,0 +1,120 @@
+<html><head></head><body>
+<p id="notice" style="font-family:sans-serif;color:transparent;font-size:13px;margin:20px;">
+  <strong>We couldn't verify your browser.</strong><br>
+  This site runs an automatic check to protect against automated traffic, and your browser did not pass it after several attempts.<br><br>
+  This can happen when:<br>
+  &bull; cookies or JavaScript are blocked or disabled;<br>
+  &bull; the page is opened inside another website (iframe) or an in-app browser;<br>
+  &bull; your VPN, proxy or network changes your IP address between requests;<br>
+  &bull; graphics acceleration is turned off in your browser, or the browser runs in a virtual machine or remote desktop;<br>
+  &bull; the page is loaded by an automated or remote-controlled browser.<br><br>
+  If "Continue" does not help, try opening this link directly in a regular browser (Chrome, Safari, Edge or Firefox), allow cookies for this site, or turn off your VPN/proxy.<br><br>
+  If the problem continues, contact <a href="mailto:bugreport@moatable.com" style="color:transparent;">bugreport@moatable.com</a> and include this reference: <code>21648e45a3a41df0d9ca4339fcb8f558 / 2026-12-04 02:24:04 UTC</code>
+</p>
+<script>
+(function(){
+  // 脚本放在 notice 之后：同步执行时元素已存在，封顶提示才能亮出来
+  // key 用 cf_retry2：与 PoW 页的 cf_retry（parseInt 旧格式）隔离——回滚后 PoW 读到
+  // JSON 串 parseInt 得 NaN，NaN >= 3 永假，计数上限失效造成无限刷新
+  var key = 'cf_retry2';
+  var ck = '1796351044.1f231bc184eb8528ce810772c83569bd27687d24';
+  var now = Date.now ? Date.now() : new Date().getTime();
+  var n = 0, t0 = now;
+  try {
+    var raw = JSON.parse(sessionStorage.getItem(key) || 'null');
+    if (raw && typeof raw.n === 'number' && typeof raw.t0 === 'number') { n = raw.n; t0 = raw.t0; }
+  } catch(e) {}
+  // 60 秒固定窗口（从窗口内第一次挑战起算）：窗口外重新计数——通过后因 30 分钟 TTL
+  // 过期或换网（IP 变化）触发的正常再挑战不会累计；只有 60 秒内连续失败（真挑战循环）才封顶
+  if (now - t0 > 60000) { n = 0; t0 = now; }
+  if (n >= 3) {
+    try { sessionStorage.removeItem(key); } catch(e) {}
+    // 停下时亮出提示（平时透明是为不惊扰正常用户），链接一并提亮，并给手动重载按钮
+    var el = document.getElementById('notice');
+    if (el) {
+      el.style.color = '#444';
+      var link = el.querySelector('a');
+      if (link) { link.style.color = '#06c'; }
+      // 2026-11-30: 顶部醒目提示，所有用户同一文案（不暴露按系统区分的判定）
+      el.innerHTML = '<span style="display:block;background:#fff4e5;border:1px solid #f0b866;color:#5c3b00;padding:10px 12px;margin-bottom:14px;font-size:14px;">'
+        + '<strong>Click "Continue" below to keep browsing.</strong></span>' + el.innerHTML;
+      el.innerHTML = el.innerHTML + '<br><br><button id="cf-reload" style="font-family:sans-serif;font-size:14px;padding:6px 16px;">Continue</button>';
+      // 2026-11-30: 真实用户点击才写 cf_click（服务端见 verify_cookie 第一步，直接放行）；不满足条件时照旧只 reload
+      var shown = now, moved = false;
+      var mv = function () { moved = true; };
+      var evs = ['mousemove', 'touchstart', 'keydown'];
+      for (var i = 0; i < evs.length; i++) { try { document.addEventListener(evs[i], mv, true); } catch (e) {} }
+      var btn = document.getElementById('cf-reload');
+      if (btn) {
+        btn.addEventListener('click', function (ev) {
+          var t = Date.now ? Date.now() : new Date().getTime();
+          if (ck && ev && ev.isTrusted === true && moved && t - shown >= 800) {
+            document.cookie = 'cf_click=' + ck + '; path=/; max-age=1800; SameSite=None; Secure';
+          }
+          location.reload();
+        });
+      }
+    }
+    return;
+  }
+  try { sessionStorage.setItem(key, JSON.stringify({n: n + 1, t0: t0})); } catch(e) {}
+
+  // 2026-11-30: gpu = renderer category (diagnostics only, logged as the 11th -fp= segment; not used to block):
+  //   s SwiftShader, v llvmpipe/softpipe, a ANGLE software / Microsoft Basic Render, q Adreno, r Mali,
+  //   i Intel, d AMD/Radeon, e NVIDIA, x Apple, m other Mesa, o other, u no WebGL / no renderer string
+  var gpu = 'u';
+  function gpuCat(r) {
+    var s = String(r || '').toLowerCase();
+    if (!s) return 'u';
+    if (/swiftshader/.test(s)) return 's';
+    if (/llvmpipe|softpipe/.test(s)) return 'v';
+    if (/angle \(software|microsoft basic render/.test(s)) return 'a';
+    if (/adreno/.test(s)) return 'q';
+    if (/mali/.test(s)) return 'r';
+    if (/intel/.test(s)) return 'i';
+    if (/amd|radeon|\bati\b/.test(s)) return 'd';
+    if (/nvidia|geforce|quadro|tesla/.test(s)) return 'e';
+    if (/apple/.test(s)) return 'x';
+    if (/mesa/.test(s)) return 'm';
+    return 'o';
+  }
+  function probeEnv() {
+    var e = '';
+    try { if (navigator.webdriver === true) e += 'w'; } catch (err) {}
+    try { if (!window.chrome) e += 'c'; } catch (err) {}
+    try { if (!navigator.languages || !navigator.languages.length) e += 'l'; } catch (err) {}
+    try { if (navigator.plugins && navigator.plugins.length === 0) e += 'p'; } catch (err) {}
+    try {
+      var cv = document.createElement('canvas');
+      var gl = cv.getContext('webgl') || cv.getContext('experimental-webgl');
+      if (gl) {
+        var dbg = gl.getExtension('WEBGL_debug_renderer_info');
+        var r = dbg ? String(gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL)) : '';
+        if (/swiftshader|llvmpipe|mesa offscreen|angle \(software/i.test(r)) e += 'g';
+        gpu = gpuCat(r);
+      }
+    } catch (err) {}
+    return e;
+  }
+  var env = probeEnv();
+  var touch = 'n';
+  try { if ((navigator.maxTouchPoints || 0) > 0) touch = 't'; } catch (err) {}
+  try { document.cookie = 'cf_gpu=' + gpu + touch + '; path=/; max-age=1800; SameSite=None; Secure'; } catch (err) {}
+
+  var _a = '1796351044.787', _b = 'bf54b2157f0e81', _c = '4b6199e8837674944352359';
+  window['\x64\x6f\x63\x75\x6d\x65\x6e\x74']['\x63\x6f\x6f\x6b\x69\x65'] = '\x63\x66\x5f\x70\x61\x73\x73\x5f\x6a\x73' + '=' + (_a + _b + _c) + '; path=/; max-age=1800; SameSite=None; Secure';
+  window['\x64\x6f\x63\x75\x6d\x65\x6e\x74']['\x63\x6f\x6f\x6b\x69\x65'] = '\x63\x66\x5f\x65\x6e\x76' + '=' + (env || 'n') + '; path=/; max-age=1800; SameSite=None; Secure';
+  var fb = function () { window['\x6c\x6f\x63\x61\x74\x69\x6f\x6e']['\x72\x65\x6c\x6f\x61\x64'](); };
+  if (!window.fetch) { fb(); return; }
+  window.fetch(location.href, {credentials: 'same-origin', cache: 'no-store', headers: {'Accept': 'text/html'}})
+    .then(function (r) {
+      if (r.status === 218) { fb(); return; }
+      if (r.redirected && r.url && r.url !== location.href) { location.replace(r.url); return; }
+      var ct = r.headers.get('content-type') || '';
+      if (ct.indexOf('text/html') < 0) { fb(); return; }
+      return r.text().then(function (h) { document.open(); document.write(h); document.close(); });
+    })['catch'](fb);
+})();
+</script>
+</body></html>
+
