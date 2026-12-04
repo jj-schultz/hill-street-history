@@ -1,0 +1,57 @@
+{
+  "completed_scans": 177,
+  "expected_scans": 177,
+  "characters": 9372972,
+  "via_baja_contexts": [
+    {
+      "scan": 41,
+      "context": "ks Mayo L 1441 OakmntDr(WC)\nBanks Thos C 305GilBlas(D)\nBanks Wm H 1062ViaBajaLaf\nBankson M J Mrs 31RahnCt(WC)\n-837-2853\n-687-22"
+    },
+    {
+      "scan": 41,
+      "context": "7-6904\nBARCELON REALTY\nBarkowska Michael D 4167PhoenixCncd\n--685-6994\nViaBajaLaf\n284-1634\n3608HappyVlyRd Laf --\n284-7101\nBarksd"
+    },
+    {
+      "scan": 41,
+      "context": "ks Mayo L 1441 OakmntDr(WC)\nBanks Thos C 305GilBlas(D)\nBanks Wm H 1062ViaBajaLaf\nBankson M J Mrs 31RahnCt(WC)\n-682-7895\n-685-80"
+    },
+    {
+      "scan": 41,
+      "context": "00 y=1000]\n877 LarksprCt(C)\n40CherokeeDr(C)\n1 OakmntDr(WC)\nsilBlas(D)\nViaBajaLaf\n1RahnCt(WC)\nSr\nSnRamn\nServ\n/ Martnz\n30 SnLuisC"
+    },
+    {
+      "scan": 63,
+      "context": "ar Stanley P 1588RamonaWyAlamo\n-939-1497\n934-3184\nDittmeyer Ray E 1070ViaBaja(L)\n283-3891\n-825-0865\nDitto Saml J 4 SierraVstaPI"
+    },
+    {
+      "scan": 63,
+      "context": "L 2335 ShannonLn(WC)-\n-934-2817\ny P 1588RamonaWyAlamo\n-939-1497\nE 1070ViaBaja(L)\n283-3891\nSierraVstaPI(D)\n837-4503\nJ 640MoragaR"
+    },
+    {
+      "scan": 121,
+      "context": "MinrRd(0) -----\nGloria 523FreyaWy(PH)\n-689-1363 Reid Richard D Dr 1068ViaBaja(L)\noe Shop 472 SunVlyMallCncd\n687-8720 Reid Robt "
+    },
+    {
+      "scan": 125,
+      "context": "84-4817\nRowland C C Mrs 1249LeisreLn(WC)\n\u2022935-2896\nRubey Norman A 1057ViaBaja(L)\nRoundhill Country Club Tennis Pro Shop\nRowland"
+    },
+    {
+      "scan": 125,
+      "context": "\n284-1653\nRubey Albert R Diablo\n837-2447\n-935-2896\nRubey Norman A 1057ViaBaja(L)\n934-4863\nRubiales Diego 1599ClaycrdAv(C)\n283-6"
+    },
+    {
+      "scan": 136,
+      "context": "an John M 134ArrebaMartnz\nIvin 3643VillageRd(C)\nStyles Burchard H 1060ViaBaja(L)\nSullivan John Milton Dr\n687-3480\n2816 TiceCrkD"
+    },
+    {
+      "scan": 136,
+      "context": "ebaMartnz\n837-2132\n\u2022933-2175\n228-5570\n-682-8407\nStyles Burchard H 1060ViaBaja(L)\n837-2738\n-283-3273\nSullivan John Milton Dr\n281"
+    },
+    {
+      "scan": 151,
+      "context": "096\nZappettini Donald M 36HaciendaCir(0) --254-5778\nZarafonitis N 1055ViaBaja(L)\n-284-1472\nZaragoza Arthur F 2011RainierDrMartn"
+    }
+  ],
+  "verified_target_entry": false,
+  "limit": "OCR coverage, not a visual absence proof. Duplicate overlapping tiles. Every candidate requires original-page inspection."
+}
