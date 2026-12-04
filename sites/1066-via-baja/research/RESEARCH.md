@@ -13,3 +13,10 @@ Original tract MB63-22, deed18199175 and pre1968 aerial/topographic imagery are 
 
 ## Review
 First edition full History narrative review: two entries, one transition. 2018 entry carries house/Lot61 forward from1968. Dates and later-map qualification checked. Every event has an image and citation. All six page sources reviewed.
+
+## First release verified
+December3 2026 5:57PM Pacific. GitHub Actions47247648278 success;13files uploaded; deployment https://f754cf7b.1066-via-baja-history.pages.dev . Live production History fetched/read and rendered in IAB; both images complete, stable anchors and red boundary visible. Next publication due6:27PM while active. CLI route reused existing main-only Claremont credential environment; own Cloudflare project and concurrency.
+
+## Original tract record
+Laserfiche Recorded Maps search Book63 Page22 Subdivision Map resolves document131174, two sheets, 63M22; metadata DateRecorded3/28/1956, PermitSD56-02241, nameHAPPY VALLEY HIGHLANDS #2. Downloaded63M22.pdf via browser; originals in research. Read both rendered sheets. TitleDecember1955,Bryan&Murphy civil engineers Berkeley. Sheet1 prior deed:GeorgeDEGNAN toNorthAmericanTitleGuarantyCorporationContraCostaDivision, May6 1954 recordedJan6 1955 OR2452p449. Survey December1954,on orderHighlandEstatesInc owner;F.E.Bryan RCE6131 certifiedMarch21 1956. Highland presidentGibsonKingren,secretaryMorrisTepping. Sheet2Lot61 shares sanitary sewer easement along rear withTract2034; do not infer full present easement status.
+Second edition review: full four-event History, three joins;1954deed->1956tract->1968house->2018photo, every event image and source, later-document dates explicit. All six source pages reread. Map outline follows Lot61 manually; no changes to earlier anchors.

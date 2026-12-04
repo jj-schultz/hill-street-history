@@ -6,6 +6,7 @@ This private repository supports independent property history sites. Each proper
 | --- | --- | --- |
 | [15–21 Hill Street](https://hill-street-history.pages.dev/) | [`sites/hill-street/public/`](sites/hill-street/public/) | [`sites/hill-street/research/`](sites/hill-street/research/) |
 | [Woodcrest Drive](https://woodcrest-drive-history.pages.dev/) | [`sites/woodcrest/public/`](sites/woodcrest/public/) | [`sites/woodcrest/research/`](sites/woodcrest/research/) |
+| [1066 Via Baja](https://1066-via-baja-history.pages.dev/) | [`sites/1066-via-baja/pages/`](sites/1066-via-baja/pages/) | [`sites/1066-via-baja/research/`](sites/1066-via-baja/research/) |
 | [5572 Claremont Avenue](https://5572-claremont-history.pages.dev/) | [`sites/5572-claremont/pages/`](sites/5572-claremont/pages/) | [`sites/5572-claremont/research/`](sites/5572-claremont/research/) |
 
 Hill Street and Woodcrest keep ready-to-publish HTML and assets in `public/`. Woodcrest also keeps its page source in `content/` and rebuilds with `python3 sites/woodcrest/build.py`. A new property can use the shared starter to generate its own `dist/` inside its property directory.
