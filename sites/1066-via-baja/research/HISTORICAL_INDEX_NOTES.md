@@ -18,3 +18,6 @@ Changing only `imgIndex=1` to `imgIndex=2` returned the same 4194304-byte JPEG a
 The browser asset-bundle call stalled overnight and returned an expired-continuation error. It did not supply a verified output path. Do not repeat that export method for these images. On recovery the old browser session had expired to the recorder's portal; the existing tab was observed there before restarting the lookup. Lightweight documented browser tab handles and DOM snapshots worked; the automatic accessibility snapshot on `cua.getTab` timed out once. No recorded document was ordered or purchased.
 
 Source: https://crsecurepayment.com/RW/?ln=en
+
+## 1954–56 grantor book navigation
+Selected 1954R / H-K. First-sheet finding key points Hi through Hik to printed page 13; company names may use a separate corporations/firms/special sequence. Footer reads “Assign the first ‘set’ or name of unit to page 89,” not 99. Index Page control 13 opened observed image docid 13300334, saved index-1954R-HK-viewer13.jpg (8928 x 5880). Visually inspected: Ham/Hampshire/Hamilton/Hampton entries, 1955; right printed page header 5 with superscript -3. Thus viewer control 13 does not directly equal the printed finding-key page 13. No Highland Estates deed or Lot 61 transaction identified. Do not infer ownership from these unrelated names.
