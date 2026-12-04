@@ -1,0 +1,170 @@
+{
+  "method": "Local affine least-squares fit of four manually matched road junctions; approximate, not orthorectified",
+  "controls": [
+    {
+      "description": "Via Roble / Via Baja north",
+      "modern_px": [
+        773,
+        700
+      ],
+      "historical_detail_px": [
+        535,
+        412
+      ],
+      "residual_px": 12.227757399476982,
+      "affine_residual_px": 9.812865027773414
+    },
+    {
+      "description": "Via Alta / Via Baja",
+      "modern_px": [
+        903,
+        975
+      ],
+      "historical_detail_px": [
+        645,
+        674
+      ],
+      "residual_px": 21.376229498477972,
+      "affine_residual_px": 22.21450562280561
+    },
+    {
+      "description": "Via Roble / Via Baja south",
+      "modern_px": [
+        1108,
+        1145
+      ],
+      "historical_detail_px": [
+        805,
+        785
+      ],
+      "residual_px": 11.580510022614977,
+      "affine_residual_px": 9.211051505935083
+    },
+    {
+      "description": "Via Paraiso / Via Baja",
+      "modern_px": [
+        711,
+        1330
+      ],
+      "historical_detail_px": [
+        484,
+        948
+      ],
+      "residual_px": 2.556402685529427,
+      "affine_residual_px": 3.190589089095502
+    }
+  ],
+  "similarity_a": [
+    0.8307016052334631,
+    0.0018622367831222287
+  ],
+  "similarity_b": [
+    -106.64345691024914,
+    -158.730044818971
+  ],
+  "historical_detail_source_crop": [
+    2700,
+    2500,
+    4400,
+    4300
+  ],
+  "historical_detail_size": [
+    1133,
+    1200
+  ],
+  "lot_detail_pixels": [
+    [
+      654.9290308666747,
+      519.1517295263989
+    ],
+    [
+      662.1466663039054,
+      521.2532628058068
+    ],
+    [
+      608.8781616896581,
+      586.3954404086398
+    ],
+    [
+      601.7991769617252,
+      580.6159544022848
+    ],
+    [
+      594.2574049448168,
+      575.5009183533834
+    ],
+    [
+      586.309902042415,
+      571.0890294758601
+    ],
+    [
+      573.805686505437,
+      563.7959787976984
+    ],
+    [
+      606.4592803362659,
+      505.0371780780889
+    ],
+    [
+      654.9290308666747,
+      519.1517295263989
+    ]
+  ],
+  "warning": "Manual road-junction matching; terrain relief and photographic distortion remain. No exact footprint or vacancy claim.",
+  "affine_coefficients": [
+    [
+      -87.07379136346906,
+      0.8097655636566914,
+      -0.0030928866328337086
+    ],
+    [
+      -163.11410922758523,
+      -0.004196766940644192,
+      0.8400299126187688
+    ]
+  ],
+  "public_crop_original_pixels": [
+    3100,
+    2800,
+    4100,
+    3800
+  ],
+  "public_polygon_pixels": [
+    [
+      582.6825705854785,
+      478.7275942895985
+    ],
+    [
+      593.5122089290726,
+      481.8798942087101
+    ],
+    [
+      513.5859442828059,
+      579.5931606129598
+    ],
+    [
+      502.96434319058517,
+      570.9239316034273
+    ],
+    [
+      491.6483569339707,
+      563.2513775300749
+    ],
+    [
+      479.7235952975334,
+      556.6335442137902
+    ],
+    [
+      460.96175380339173,
+      545.6939681965478
+    ],
+    [
+      509.95655478521803,
+      457.5557671171332
+    ],
+    [
+      582.6825705854785,
+      478.7275942895985
+    ]
+  ]
+}

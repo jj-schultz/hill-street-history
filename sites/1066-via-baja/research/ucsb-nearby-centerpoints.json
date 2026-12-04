@@ -1,0 +1,482 @@
+{
+  "objectIdFieldName": "FID",
+  "uniqueIdField": {
+    "name": "FID",
+    "isSystemMaintained": true
+  },
+  "globalIdFieldName": "",
+  "geometryType": "esriGeometryPoint",
+  "spatialReference": {
+    "wkid": 4326,
+    "latestWkid": 4326
+  },
+  "fields": [
+    {
+      "name": "FID",
+      "type": "esriFieldTypeOID",
+      "alias": "FID",
+      "sqlType": "sqlTypeInteger",
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Held",
+      "type": "esriFieldTypeString",
+      "alias": "Held",
+      "sqlType": "sqlTypeNVarchar",
+      "length": 50,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "FlightID",
+      "type": "esriFieldTypeString",
+      "alias": "FlightID",
+      "sqlType": "sqlTypeNVarchar",
+      "length": 50,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Scale",
+      "type": "esriFieldTypeInteger",
+      "alias": "Scale",
+      "sqlType": "sqlTypeInteger",
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "BeginDate",
+      "type": "esriFieldTypeDate",
+      "alias": "BeginDate",
+      "sqlType": "sqlTypeTimestamp2",
+      "length": 8,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Frame",
+      "type": "esriFieldTypeString",
+      "alias": "Frame",
+      "sqlType": "sqlTypeNVarchar",
+      "length": 50,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "LatLongFli",
+      "type": "esriFieldTypeInteger",
+      "alias": "LatLongFli",
+      "sqlType": "sqlTypeInteger",
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Scan",
+      "type": "esriFieldTypeString",
+      "alias": "Scan",
+      "sqlType": "sqlTypeNVarchar",
+      "length": 254,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Roll",
+      "type": "esriFieldTypeString",
+      "alias": "Roll",
+      "sqlType": "sqlTypeNVarchar",
+      "length": 10,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Nitrate",
+      "type": "esriFieldTypeString",
+      "alias": "Nitrate",
+      "sqlType": "sqlTypeNVarchar",
+      "length": 10,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Cut_Frame",
+      "type": "esriFieldTypeString",
+      "alias": "Cut_Frame",
+      "sqlType": "sqlTypeNVarchar",
+      "length": 10,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Print_",
+      "type": "esriFieldTypeString",
+      "alias": "Print",
+      "sqlType": "sqlTypeNVarchar",
+      "length": 10,
+      "domain": null,
+      "defaultValue": null
+    }
+  ],
+  "features": [
+    {
+      "attributes": {
+        "FID": 14083,
+        "Held": "YES",
+        "FlightID": "BUU_1958",
+        "Scale": 20000,
+        "BeginDate": -378604800000,
+        "Frame": "6V-195",
+        "LatLongFli": 1,
+        "Scan": "<a data-on=\"click\" data-event-category=\"imagery\" data-event-action=\"click download link\" data-event-label=\"buu-1958_6v-195.tif\" target=\"_blank\" href=https://mil.library.ucsb.edu/ap_images/buu-1958/buu-1958_6v-195.tif>Free Download</a>",
+        "Roll": " ",
+        "Nitrate": " ",
+        "Cut_Frame": " ",
+        "Print_": " "
+      },
+      "geometry": {
+        "x": -122.14929932510003,
+        "y": 37.886981824370416
+      }
+    },
+    {
+      "attributes": {
+        "FID": 14086,
+        "Held": "YES",
+        "FlightID": "BUU_1958",
+        "Scale": 20000,
+        "BeginDate": -378604800000,
+        "Frame": "6V-196",
+        "LatLongFli": 1,
+        "Scan": "<a data-on=\"click\" data-event-category=\"imagery\" data-event-action=\"click download link\" data-event-label=\"buu-1958_6v-196.tif\" target=\"_blank\" href=https://mil.library.ucsb.edu/ap_images/buu-1958/buu-1958_6v-196.tif>Free Download</a>",
+        "Roll": " ",
+        "Nitrate": " ",
+        "Cut_Frame": " ",
+        "Print_": " "
+      },
+      "geometry": {
+        "x": -122.14943184871495,
+        "y": 37.90134850142994
+      }
+    },
+    {
+      "attributes": {
+        "FID": 14495,
+        "Held": "YES",
+        "FlightID": "BUU_1940",
+        "Scale": 20000,
+        "BeginDate": -946684800000,
+        "Frame": "337-59",
+        "LatLongFli": 1,
+        "Scan": "<a data-on=\"click\" data-event-category=\"imagery\" data-event-action=\"click download link\" data-event-label=\"buu-1940_337-59.tif\" target=\"_blank\" href=https://mil.library.ucsb.edu/ap_images/buu-1940/buu-1940_337-59.tif>Free Download</a>",
+        "Roll": " ",
+        "Nitrate": " ",
+        "Cut_Frame": " ",
+        "Print_": " "
+      },
+      "geometry": {
+        "x": -122.13376982261195,
+        "y": 37.89201059835796
+      }
+    },
+    {
+      "attributes": {
+        "FID": 14497,
+        "Held": "YES",
+        "FlightID": "BUU_1940",
+        "Scale": 20000,
+        "BeginDate": -946684800000,
+        "Frame": "337-60",
+        "LatLongFli": 1,
+        "Scan": "<a data-on=\"click\" data-event-category=\"imagery\" data-event-action=\"click download link\" data-event-label=\"buu-1940_337-60.tif\" target=\"_blank\" href=https://mil.library.ucsb.edu/ap_images/buu-1940/buu-1940_337-60.tif>Free Download</a>",
+        "Roll": " ",
+        "Nitrate": " ",
+        "Cut_Frame": " ",
+        "Print_": " "
+      },
+      "geometry": {
+        "x": -122.13301725606873,
+        "y": 37.90261792483657
+      }
+    },
+    {
+      "attributes": {
+        "FID": 36264,
+        "Held": "YES",
+        "FlightID": "CAS_65_130",
+        "Scale": 12000,
+        "BeginDate": -147312000000,
+        "Frame": "4-56",
+        "LatLongFli": 1,
+        "Scan": "<a data-on=\"click\" data-event-category=\"imagery\" data-event-action=\"click download link\" data-event-label=\"cas-65-130_4-56.tif\" target=\"_blank\" href=https://mil.library.ucsb.edu/ap_images/cas-65-130/cas-65-130_4-56.tif>Free Download</a>",
+        "Roll": " ",
+        "Nitrate": " ",
+        "Cut_Frame": " ",
+        "Print_": " "
+      },
+      "geometry": {
+        "x": -122.14112166134598,
+        "y": 37.88525336972101
+      }
+    },
+    {
+      "attributes": {
+        "FID": 36265,
+        "Held": "YES",
+        "FlightID": "CAS_65_130",
+        "Scale": 12000,
+        "BeginDate": -147312000000,
+        "Frame": "4-58",
+        "LatLongFli": 1,
+        "Scan": "<a data-on=\"click\" data-event-category=\"imagery\" data-event-action=\"click download link\" data-event-label=\"cas-65-130_4-58.tif\" target=\"_blank\" href=https://mil.library.ucsb.edu/ap_images/cas-65-130/cas-65-130_4-58.tif>Free Download</a>",
+        "Roll": " ",
+        "Nitrate": " ",
+        "Cut_Frame": " ",
+        "Print_": " "
+      },
+      "geometry": {
+        "x": -122.13715823189965,
+        "y": 37.902107719018794
+      }
+    },
+    {
+      "attributes": {
+        "FID": 44125,
+        "Held": "YES",
+        "FlightID": "GS_CP",
+        "Scale": 23600,
+        "BeginDate": -725760000000,
+        "Frame": "2-7",
+        "LatLongFli": 1,
+        "Scan": "<a data-on=\"click\" data-event-category=\"imagery\" data-event-action=\"click download link\" data-event-label=\"gs-cp_2-7.tif\" target=\"_blank\" href=https://mil.library.ucsb.edu/ap_images/gs-cp/gs-cp_2-7.tif>Free Download</a>",
+        "Roll": " ",
+        "Nitrate": " ",
+        "Cut_Frame": " ",
+        "Print_": " "
+      },
+      "geometry": {
+        "x": -122.12426318569693,
+        "y": 37.89610641070626
+      }
+    },
+    {
+      "attributes": {
+        "FID": 44162,
+        "Held": "YES",
+        "FlightID": "GS_CP",
+        "Scale": 23600,
+        "BeginDate": -725760000000,
+        "Frame": "2-8",
+        "LatLongFli": 1,
+        "Scan": "<a data-on=\"click\" data-event-category=\"imagery\" data-event-action=\"click download link\" data-event-label=\"gs-cp_2-8.tif\" target=\"_blank\" href=https://mil.library.ucsb.edu/ap_images/gs-cp/gs-cp_2-8.tif>Free Download</a>",
+        "Roll": " ",
+        "Nitrate": " ",
+        "Cut_Frame": " ",
+        "Print_": " "
+      },
+      "geometry": {
+        "x": -122.14906318775732,
+        "y": 37.89690642574986
+      }
+    },
+    {
+      "attributes": {
+        "FID": 96197,
+        "Held": "YES",
+        "FlightID": "C_165",
+        "Scale": 15000,
+        "BeginDate": -1322697600000,
+        "Frame": "D-13",
+        "LatLongFli": 0,
+        "Scan": "<a data-on=\"click\" data-event-category=\"imagery\" data-event-action=\"click download link\" data-event-label=\"c-165_d-13.tif\" target=\"_blank\" href=https://mil.library.ucsb.edu/ap_images/c-165/c-165_d-13.tif>Free Download</a>",
+        "Roll": "N",
+        "Nitrate": "N",
+        "Cut_Frame": "Y",
+        "Print_": "Y"
+      },
+      "geometry": {
+        "x": -122.13943330391437,
+        "y": 37.882727202591674
+      }
+    },
+    {
+      "attributes": {
+        "FID": 96200,
+        "Held": "YES",
+        "FlightID": "C_165",
+        "Scale": 15000,
+        "BeginDate": -1322697600000,
+        "Frame": "D-14",
+        "LatLongFli": 0,
+        "Scan": "<a data-on=\"click\" data-event-category=\"imagery\" data-event-action=\"click download link\" data-event-label=\"c-165_d-14.tif\" target=\"_blank\" href=https://mil.library.ucsb.edu/ap_images/c-165/c-165_d-14.tif>Free Download</a>",
+        "Roll": "N",
+        "Nitrate": "N",
+        "Cut_Frame": "Y",
+        "Print_": "Y"
+      },
+      "geometry": {
+        "x": -122.14001088192475,
+        "y": 37.89028741864939
+      }
+    },
+    {
+      "attributes": {
+        "FID": 96202,
+        "Held": "YES",
+        "FlightID": "C_165",
+        "Scale": 15000,
+        "BeginDate": -1322697600000,
+        "Frame": "D-15",
+        "LatLongFli": 0,
+        "Scan": "<a data-on=\"click\" data-event-category=\"imagery\" data-event-action=\"click download link\" data-event-label=\"c-165_d-15.tif\" target=\"_blank\" href=https://mil.library.ucsb.edu/ap_images/c-165/c-165_d-15.tif>Free Download</a>",
+        "Roll": "N",
+        "Nitrate": "N",
+        "Cut_Frame": "Y",
+        "Print_": "Y"
+      },
+      "geometry": {
+        "x": -122.1388138150806,
+        "y": 37.894803284228146
+      }
+    },
+    {
+      "attributes": {
+        "FID": 105764,
+        "Held": "YES",
+        "FlightID": "C_5750",
+        "Scale": 20000,
+        "BeginDate": -978220800000,
+        "Frame": "280-101",
+        "LatLongFli": 0,
+        "Scan": "<a data-on=\"click\" data-event-category=\"imagery\" data-event-action=\"click download link\" data-event-label=\"c-5750_280-101.tif\" target=\"_blank\" href=https://mil.library.ucsb.edu/ap_images/c-5750/c-5750_280-101.tif>Free Download</a>",
+        "Roll": " ",
+        "Nitrate": " ",
+        "Cut_Frame": " ",
+        "Print_": " "
+      },
+      "geometry": {
+        "x": -122.12270525403075,
+        "y": 37.88197827666658
+      }
+    },
+    {
+      "attributes": {
+        "FID": 105765,
+        "Held": "YES",
+        "FlightID": "C_5750",
+        "Scale": 20000,
+        "BeginDate": -978220800000,
+        "Frame": "280-102",
+        "LatLongFli": 0,
+        "Scan": "<a data-on=\"click\" data-event-category=\"imagery\" data-event-action=\"click download link\" data-event-label=\"c-5750_280-102.tif\" target=\"_blank\" href=https://mil.library.ucsb.edu/ap_images/c-5750/c-5750_280-102.tif>Free Download</a>",
+        "Roll": " ",
+        "Nitrate": " ",
+        "Cut_Frame": " ",
+        "Print_": " "
+      },
+      "geometry": {
+        "x": -122.12270196351638,
+        "y": 37.894619618175184
+      }
+    },
+    {
+      "attributes": {
+        "FID": 105766,
+        "Held": "YES",
+        "FlightID": "C_5750",
+        "Scale": 20000,
+        "BeginDate": -978220800000,
+        "Frame": "280-103",
+        "LatLongFli": 0,
+        "Scan": "<a data-on=\"click\" data-event-category=\"imagery\" data-event-action=\"click download link\" data-event-label=\"c-5750_280-103.tif\" target=\"_blank\" href=https://mil.library.ucsb.edu/ap_images/c-5750/c-5750_280-103.tif>Free Download</a>",
+        "Roll": " ",
+        "Nitrate": " ",
+        "Cut_Frame": " ",
+        "Print_": " "
+      },
+      "geometry": {
+        "x": -122.12221960351394,
+        "y": 37.909452610819976
+      }
+    },
+    {
+      "attributes": {
+        "FID": 116627,
+        "Held": "YES",
+        "FlightID": "CAS_1957",
+        "Scale": 24000,
+        "BeginDate": -410140800000,
+        "Frame": "Lafayette",
+        "LatLongFli": 0,
+        "Scan": "<a data-on=\"click\" data-event-category=\"imagery\" data-event-action=\"click download link\" data-event-label=\"cas-1957_lafayette.tif\" target=\"_blank\" href=https://mil.library.ucsb.edu/ap_images/cas-1957/cas-1957_lafayette.tif>Free Download</a>",
+        "Roll": " ",
+        "Nitrate": " ",
+        "Cut_Frame": " ",
+        "Print_": " "
+      },
+      "geometry": {
+        "x": -122.12676266165433,
+        "y": 37.89303416162001
+      }
+    },
+    {
+      "attributes": {
+        "FID": 132534,
+        "Held": "YES",
+        "FlightID": "GS_VEZR",
+        "Scale": 24000,
+        "BeginDate": 341625600000,
+        "Frame": "1-88",
+        "LatLongFli": 0,
+        "Scan": "<a data-on=\"click\" data-event-category=\"imagery\" data-event-action=\"click download link\" data-event-label=\"gs-vezr_1-88.tif\" target=\"_blank\" href=https://mil.library.ucsb.edu/ap_images/gs-vezr/gs-vezr_1-88.tif>Free Download</a>",
+        "Roll": " ",
+        "Nitrate": " ",
+        "Cut_Frame": " ",
+        "Print_": " "
+      },
+      "geometry": {
+        "x": -122.13624602078245,
+        "y": 37.883678036079225
+      }
+    },
+    {
+      "attributes": {
+        "FID": 132535,
+        "Held": "YES",
+        "FlightID": "GS_VEZR",
+        "Scale": 24000,
+        "BeginDate": 341625600000,
+        "Frame": "1-91",
+        "LatLongFli": 0,
+        "Scan": "<a data-on=\"click\" data-event-category=\"imagery\" data-event-action=\"click download link\" data-event-label=\"gs-vezr_1-91.tif\" target=\"_blank\" href=https://mil.library.ucsb.edu/ap_images/gs-vezr/gs-vezr_1-91.tif>Free Download</a>",
+        "Roll": " ",
+        "Nitrate": " ",
+        "Cut_Frame": " ",
+        "Print_": " "
+      },
+      "geometry": {
+        "x": -122.13632519962202,
+        "y": 37.89709736479988
+      }
+    },
+    {
+      "attributes": {
+        "FID": 132536,
+        "Held": "YES",
+        "FlightID": "GS_VEZR",
+        "Scale": 24000,
+        "BeginDate": 341625600000,
+        "Frame": "1-89",
+        "LatLongFli": 0,
+        "Scan": "<a data-on=\"click\" data-event-category=\"imagery\" data-event-action=\"click download link\" data-event-label=\"gs-vezr_1-89.tif\" target=\"_blank\" href=https://mil.library.ucsb.edu/ap_images/gs-vezr/gs-vezr_1-89.tif>Free Download</a>",
+        "Roll": " ",
+        "Nitrate": " ",
+        "Cut_Frame": " ",
+        "Print_": " "
+      },
+      "geometry": {
+        "x": -122.13627854160974,
+        "y": 37.905265386323386
+      }
+    }
+  ]
+}

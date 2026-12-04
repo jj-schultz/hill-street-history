@@ -1,0 +1,23 @@
+{
+  "feature": {
+    "attributes": {
+      "FID": 132535,
+      "Held": "YES",
+      "FlightID": "GS_VEZR",
+      "Scale": 24000,
+      "BeginDate": 341625600000,
+      "Frame": "1-91",
+      "LatLongFli": 0,
+      "Scan": "<a data-on=\"click\" data-event-category=\"imagery\" data-event-action=\"click download link\" data-event-label=\"gs-vezr_1-91.tif\" target=\"_blank\" href=https://mil.library.ucsb.edu/ap_images/gs-vezr/gs-vezr_1-91.tif>Free Download</a>",
+      "Roll": " ",
+      "Nitrate": " ",
+      "Cut_Frame": " ",
+      "Print_": " "
+    },
+    "geometry": {
+      "x": -122.13632519962202,
+      "y": 37.89709736479988
+    }
+  },
+  "url": "https://mil.library.ucsb.edu/ap_images/gs-vezr/gs-vezr_1-91.tif"
+}

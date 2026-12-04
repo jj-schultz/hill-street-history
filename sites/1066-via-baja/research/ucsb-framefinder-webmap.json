@@ -1,0 +1,311 @@
+{
+  "operationalLayers": [
+    {
+      "id": "All_Flights_Merge_8454",
+      "layerType": "ArcGISFeatureLayer",
+      "url": "http://services1.arcgis.com/4TXrdeWh0RyCqPgB/arcgis/rest/services/All_Flights_Merge/FeatureServer/0",
+      "visibility": true,
+      "opacity": 1,
+      "title": "Air Photo Centerpoints",
+      "itemId": "ef656f01cb7947379bbb4c80a1441422",
+      "layerDefinition": {
+        "drawingInfo": {
+          "renderer": {
+            "visualVariables": [
+              {
+                "type": "colorInfo",
+                "field": "BeginDate",
+                "stops": [
+                  {
+                    "value": -1356998400000,
+                    "color": [
+                      189,
+                      0,
+                      38,
+                      255
+                    ],
+                    "label": "< 12/31/1926"
+                  },
+                  {
+                    "value": -688629600000,
+                    "color": [
+                      240,
+                      59,
+                      32,
+                      255
+                    ],
+                    "label": null
+                  },
+                  {
+                    "value": -20260800000,
+                    "color": [
+                      253,
+                      141,
+                      60,
+                      255
+                    ],
+                    "label": "5/11/1969"
+                  },
+                  {
+                    "value": 648108000000,
+                    "color": [
+                      254,
+                      204,
+                      92,
+                      255
+                    ],
+                    "label": null
+                  },
+                  {
+                    "value": 1316476800000,
+                    "color": [
+                      255,
+                      255,
+                      178,
+                      255
+                    ],
+                    "label": "> 9/19/2011"
+                  }
+                ]
+              }
+            ],
+            "authoringInfo": {
+              "visualVariables": [
+                {
+                  "type": "colorInfo",
+                  "minSliderValue": -1356998400000,
+                  "maxSliderValue": 1316476800000,
+                  "theme": "high-to-low"
+                }
+              ]
+            },
+            "type": "classBreaks",
+            "field": "BeginDate",
+            "minValue": -9007199254740991,
+            "classBreakInfos": [
+              {
+                "symbol": {
+                  "color": [
+                    170,
+                    170,
+                    170,
+                    255
+                  ],
+                  "size": 6,
+                  "angle": 0,
+                  "xoffset": 0,
+                  "yoffset": 0,
+                  "type": "esriSMS",
+                  "style": "esriSMSCircle",
+                  "outline": {
+                    "color": [
+                      92,
+                      92,
+                      92,
+                      255
+                    ],
+                    "width": 0.9,
+                    "type": "esriSLS",
+                    "style": "esriSLSSolid"
+                  }
+                },
+                "classMaxValue": 9007199254740991
+              }
+            ]
+          }
+        },
+        "minScale": 100782,
+        "maxScale": 0
+      },
+      "popupInfo": {
+        "title": "Flight {FlightID}, Frame {Frame}",
+        "fieldInfos": [
+          {
+            "fieldName": "FID",
+            "label": "FID",
+            "isEditable": false,
+            "tooltip": "",
+            "visible": false,
+            "format": {
+              "places": 0,
+              "digitSeparator": true
+            },
+            "stringFieldOption": "textbox",
+            "isEditableOnLayer": false
+          },
+          {
+            "fieldName": "OBJECTID",
+            "label": "OBJECTID",
+            "isEditable": true,
+            "tooltip": "",
+            "visible": false,
+            "format": {
+              "places": 0,
+              "digitSeparator": true
+            },
+            "stringFieldOption": "textbox",
+            "isEditableOnLayer": true
+          },
+          {
+            "fieldName": "FlightID",
+            "label": "FlightID",
+            "isEditable": true,
+            "tooltip": "",
+            "visible": true,
+            "stringFieldOption": "textbox",
+            "isEditableOnLayer": true
+          },
+          {
+            "fieldName": "Frame",
+            "label": "Frame",
+            "isEditable": true,
+            "tooltip": "",
+            "visible": true,
+            "stringFieldOption": "textbox",
+            "isEditableOnLayer": true
+          },
+          {
+            "fieldName": "BeginDate",
+            "label": "BeginDate",
+            "isEditable": true,
+            "tooltip": "",
+            "visible": true,
+            "format": {
+              "dateFormat": "longMonthDayYear"
+            },
+            "stringFieldOption": "textbox",
+            "isEditableOnLayer": true
+          },
+          {
+            "fieldName": "Scale",
+            "label": "Scale",
+            "isEditable": true,
+            "tooltip": "",
+            "visible": true,
+            "format": {
+              "places": 0,
+              "digitSeparator": true
+            },
+            "stringFieldOption": "textbox",
+            "isEditableOnLayer": true
+          },
+          {
+            "fieldName": "LatLongFli",
+            "label": "LatLongFli",
+            "isEditable": true,
+            "tooltip": "",
+            "visible": false,
+            "format": {
+              "places": 0,
+              "digitSeparator": true
+            },
+            "stringFieldOption": "textbox",
+            "isEditableOnLayer": true
+          },
+          {
+            "fieldName": "Held",
+            "label": "Held",
+            "isEditable": true,
+            "tooltip": "",
+            "visible": false,
+            "stringFieldOption": "textbox",
+            "isEditableOnLayer": true
+          },
+          {
+            "fieldName": "Roll",
+            "label": "Roll",
+            "isEditable": true,
+            "tooltip": "",
+            "visible": false,
+            "stringFieldOption": "textbox",
+            "isEditableOnLayer": true
+          },
+          {
+            "fieldName": "Nitrate",
+            "label": "Nitrate",
+            "isEditable": true,
+            "tooltip": "",
+            "visible": false,
+            "stringFieldOption": "textbox",
+            "isEditableOnLayer": true
+          },
+          {
+            "fieldName": "Cut_Frame",
+            "label": "Cut_Frame",
+            "isEditable": true,
+            "tooltip": "",
+            "visible": false,
+            "stringFieldOption": "textbox",
+            "isEditableOnLayer": true
+          },
+          {
+            "fieldName": "Print_",
+            "label": "Print",
+            "isEditable": true,
+            "tooltip": "",
+            "visible": false,
+            "stringFieldOption": "textbox",
+            "isEditableOnLayer": true
+          },
+          {
+            "fieldName": "Scan",
+            "label": "Scan",
+            "isEditable": true,
+            "isEditableOnLayer": true,
+            "visible": true,
+            "stringFieldOption": "textbox"
+          },
+          {
+            "fieldName": "expression/expr0",
+            "visible": false
+          }
+        ],
+        "description": "Flight ID:\u00a0\u00a0<a href='http://mil.library.ucsb.edu/apcatalog/report/report.php?filed_by={expression/expr0}' target='_blank'>{expression/expr0}</a><br /><br />Frame: \u00a0<b>{Frame}</b><br /><br />Scale: \u00a0<b>1:{Scale}</b><br /><br />Begin Date: \u00a0<b>{BeginDate}</b><br /><br />Scan: \u00a0{Scan}",
+        "showAttachments": true,
+        "expressionInfos": [
+          {
+            "name": "expr0",
+            "title": "Custom",
+            "expression": "Replace($feature.FlightID, '_', '-')",
+            "returnType": "string"
+          }
+        ],
+        "mediaInfos": []
+      }
+    }
+  ],
+  "baseMap": {
+    "baseMapLayers": [
+      {
+        "id": "defaultBasemap",
+        "layerType": "ArcGISTiledMapServiceLayer",
+        "url": "http://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer",
+        "visibility": true,
+        "opacity": 1,
+        "title": "Topographic"
+      }
+    ],
+    "title": "Topographic"
+  },
+  "spatialReference": {
+    "wkid": 102100,
+    "latestWkid": 3857
+  },
+  "widgets": {
+    "timeSlider": {
+      "properties": {
+        "startTime": -1356998400000,
+        "endTime": 1316476860000,
+        "thumbCount": 2,
+        "thumbMovingRate": 5000,
+        "timeStopInterval": {
+          "interval": 5,
+          "units": "esriTimeUnitsYears"
+        }
+      }
+    }
+  },
+  "authoringApp": "WebMapViewer",
+  "authoringAppVersion": "5.3",
+  "version": "2.10"
+}

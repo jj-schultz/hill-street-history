@@ -1,0 +1,16 @@
+{
+  "href": "https://server.arcgisonline.com/arcgis/rest/directories/arcgisoutput/World_Street_Map_MapServer/_ags_map57785df84aad4f4c87eb736a2ddc2a14.png",
+  "width": 1200,
+  "height": 1200,
+  "extent": {
+    "xmin": -13596736.542194797,
+    "ymin": 4564225.718157063,
+    "xmax": -13595484.197923372,
+    "ymax": 4565478.062428488,
+    "spatialReference": {
+      "wkid": 102100,
+      "latestWkid": 3857
+    }
+  },
+  "scale": 3944.383517280676
+}

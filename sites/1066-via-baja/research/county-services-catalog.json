@@ -1,0 +1,214 @@
+{
+ "currentVersion": 11.5,
+ "folders": [
+  "_Authoritative",
+  "Address_Locators",
+  "AddressPoints",
+  "AES",
+  "AIRPORTS",
+  "AnimalServices",
+  "Assessor",
+  "AUTHORATIVE",
+  "CCMAP",
+  "ConFire",
+  "EHSD",
+  "Elections",
+  "EMPLOYEEGIS",
+  "Hosted",
+  "HSD",
+  "INTERNET",
+  "INTRANET",
+  "OTHER",
+  "PublicWorks",
+  "RASTER",
+  "SHERIFF",
+  "SOFiscal",
+  "Utilities"
+ ],
+ "services": [
+  {
+   "name": "Adult_Residential_Facilities_Contra_Costa_County",
+   "type": "FeatureServer"
+  },
+  {
+   "name": "Adult_Residential_Facilities_Contra_Costa_County",
+   "type": "MapServer"
+  },
+  {
+   "name": "Airport_Safety_Zones",
+   "type": "FeatureServer"
+  },
+  {
+   "name": "Airport_Safety_Zones",
+   "type": "MapServer"
+  },
+  {
+   "name": "BOS_District_Labels",
+   "type": "MapServer"
+  },
+  {
+   "name": "Child_Care_Centers",
+   "type": "FeatureServer"
+  },
+  {
+   "name": "Child_Care_Centers",
+   "type": "MapServer"
+  },
+  {
+   "name": "Chinese_MIL1",
+   "type": "MapServer"
+  },
+  {
+   "name": "City_Limits",
+   "type": "FeatureServer"
+  },
+  {
+   "name": "City_Limits",
+   "type": "MapServer"
+  },
+  {
+   "name": "County_Boundary_Contra_Costa_County",
+   "type": "FeatureServer"
+  },
+  {
+   "name": "County_Boundary_Contra_Costa_County",
+   "type": "MapServer"
+  },
+  {
+   "name": "County_Owned_or_Leased_Assets",
+   "type": "FeatureServer"
+  },
+  {
+   "name": "County_Owned_or_Leased_Assets",
+   "type": "MapServer"
+  },
+  {
+   "name": "DOIT_GIS_Print_Service",
+   "type": "GPServer"
+  },
+  {
+   "name": "Family_Child_Care_Homes",
+   "type": "FeatureServer"
+  },
+  {
+   "name": "Family_Child_Care_Homes",
+   "type": "MapServer"
+  },
+  {
+   "name": "Fire_Hazard",
+   "type": "FeatureServer"
+  },
+  {
+   "name": "Fire_Hazard",
+   "type": "MapServer"
+  },
+  {
+   "name": "Hindi_MIL1",
+   "type": "MapServer"
+  },
+  {
+   "name": "Household_limited_English_MIL1",
+   "type": "MapServer"
+  },
+  {
+   "name": "Individual_limited_English_MIL1",
+   "type": "MapServer"
+  },
+  {
+   "name": "Japanese_MIL1",
+   "type": "MapServer"
+  },
+  {
+   "name": "Korean_MIL1",
+   "type": "MapServer"
+  },
+  {
+   "name": "Language_Other_Than_English_MIL1",
+   "type": "MapServer"
+  },
+  {
+   "name": "Lao_MIL1",
+   "type": "MapServer"
+  },
+  {
+   "name": "Libraries_and_limited_English_MIL1",
+   "type": "MapServer"
+  },
+  {
+   "name": "Libraries",
+   "type": "FeatureServer"
+  },
+  {
+   "name": "Libraries",
+   "type": "MapServer"
+  },
+  {
+   "name": "Nepali_MIL1",
+   "type": "MapServer"
+  },
+  {
+   "name": "PCT_BND_CURRENT",
+   "type": "MapServer"
+  },
+  {
+   "name": "Profiles_MIL1",
+   "type": "MapServer"
+  },
+  {
+   "name": "Proposed_Congressional_Boundaries_2025_MIL1",
+   "type": "MapServer"
+  },
+  {
+   "name": "Proposed_Congressional_Boundaries_MIL1",
+   "type": "MapServer"
+  },
+  {
+   "name": "Residential_Care_Facilities_for_the_Elderly",
+   "type": "FeatureServer"
+  },
+  {
+   "name": "Residential_Care_Facilities_for_the_Elderly",
+   "type": "MapServer"
+  },
+  {
+   "name": "Schools_and_Education_Centers",
+   "type": "FeatureServer"
+  },
+  {
+   "name": "Schools_and_Education_Centers",
+   "type": "MapServer"
+  },
+  {
+   "name": "Spanish_MIL1",
+   "type": "MapServer"
+  },
+  {
+   "name": "Spoken_Languages_MIL1",
+   "type": "MapServer"
+  },
+  {
+   "name": "Tagalog_MIL1",
+   "type": "MapServer"
+  },
+  {
+   "name": "Urdu_MIL1",
+   "type": "MapServer"
+  },
+  {
+   "name": "Vexcel_UrbanPrime_2025",
+   "type": "MapServer"
+  },
+  {
+   "name": "Vietnamese_MIL1",
+   "type": "MapServer"
+  },
+  {
+   "name": "ViewerEditTest_Payload",
+   "type": "FeatureServer"
+  },
+  {
+   "name": "ViewerEditTest_Payload",
+   "type": "MapServer"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "feature": {
+    "attributes": {
+      "FID": 36265,
+      "Held": "YES",
+      "FlightID": "CAS_65_130",
+      "Scale": 12000,
+      "BeginDate": -147312000000,
+      "Frame": "4-58",
+      "LatLongFli": 1,
+      "Scan": "<a data-on=\"click\" data-event-category=\"imagery\" data-event-action=\"click download link\" data-event-label=\"cas-65-130_4-58.tif\" target=\"_blank\" href=https://mil.library.ucsb.edu/ap_images/cas-65-130/cas-65-130_4-58.tif>Free Download</a>",
+      "Roll": " ",
+      "Nitrate": " ",
+      "Cut_Frame": " ",
+      "Print_": " "
+    },
+    "geometry": {
+      "x": -122.13715823189965,
+      "y": 37.902107719018794
+    }
+  },
+  "url": "https://mil.library.ucsb.edu/ap_images/cas-65-130/cas-65-130_4-58.tif"
+}
