@@ -1,0 +1,23 @@
+{
+  "feature": {
+    "attributes": {
+      "FID": 14495,
+      "Held": "YES",
+      "FlightID": "BUU_1940",
+      "Scale": 20000,
+      "BeginDate": -946684800000,
+      "Frame": "337-59",
+      "LatLongFli": 1,
+      "Scan": "<a data-on=\"click\" data-event-category=\"imagery\" data-event-action=\"click download link\" data-event-label=\"buu-1940_337-59.tif\" target=\"_blank\" href=https://mil.library.ucsb.edu/ap_images/buu-1940/buu-1940_337-59.tif>Free Download</a>",
+      "Roll": " ",
+      "Nitrate": " ",
+      "Cut_Frame": " ",
+      "Print_": " "
+    },
+    "geometry": {
+      "x": -122.13376982261195,
+      "y": 37.89201059835796
+    }
+  },
+  "url": "https://mil.library.ucsb.edu/ap_images/buu-1940/buu-1940_337-59.tif"
+}
