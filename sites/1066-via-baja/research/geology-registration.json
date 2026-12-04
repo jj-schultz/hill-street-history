@@ -1,0 +1,116 @@
+{
+  "source": "USGS MF2342 bv-geol.e00",
+  "projection": "NAD27 California III, metres",
+  "source_arcs": 1262,
+  "source_polygons": 457,
+  "parcel_APN": "244052006",
+  "vertex_polygon_ids": [
+    [
+      342
+    ],
+    [
+      342
+    ],
+    [
+      342
+    ],
+    [
+      342
+    ],
+    [
+      342
+    ],
+    [
+      342
+    ],
+    [
+      342
+    ],
+    [
+      342
+    ],
+    [
+      342
+    ]
+  ],
+  "unit": "Tus",
+  "polygon_id": 342,
+  "parcel_radius_m": 45.190280748156866,
+  "nearest_source_polygon_boundary_m": 179.15239063798958,
+  "shaded_Tus_polygon_rings": 28,
+  "source_line_types": [
+    "contact, approx. located",
+    "contact, certain",
+    "fault, approx. located",
+    "fault, certain",
+    "fault, concealed",
+    "fault, inferred, queried",
+    "map boundary,",
+    "reverse fault, approx. located",
+    "reverse fault, certain",
+    "reverse fault, concealed",
+    "thrust fault, approx. located",
+    "thrust fault, certain",
+    "water boundary,"
+  ],
+  "geopdf_check_max_pixel_difference": 1.0213629550306786e-09,
+  "base_registration": {
+    "projection": "+proj=poly +lon_0=-122.188 +lat_0=0 +x_0=0 +y_0=0 +datum=NAD27 +units=m +no_defs +type=crs",
+    "ctm": [
+      8.466666666667678,
+      0.0,
+      6.196452820455895e-17,
+      8.466666666668214,
+      -6644.144957515174,
+      4191712.868166947
+    ],
+    "imageSize": [
+      4915,
+      6000
+    ],
+    "crop": [
+      3432,
+      3950,
+      4452,
+      5050
+    ],
+    "outline": [
+      [
+        4163.647776460187,
+        4492.465006739127
+      ],
+      [
+        4165.665564889956,
+        4493.037172246813
+      ],
+      [
+        4150.868728460981,
+        4510.431967558598
+      ],
+      [
+        4148.885310050173,
+        4508.874137034842
+      ],
+      [
+        4146.773456695054,
+        4507.493831872428
+      ],
+      [
+        4144.5491451585685,
+        4506.301494108447
+      ],
+      [
+        4141.04911066654,
+        4504.331284471917
+      ],
+      [
+        4150.097414454847,
+        4488.6221403687905
+      ],
+      [
+        4163.647776460187,
+        4492.465006739127
+      ]
+    ]
+  }
+}
