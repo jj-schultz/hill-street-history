@@ -1,6 +1,6 @@
 # 1066 Via Baja, Lafayette, California
 
-- Priority: building, land, history, then documented former residents. No historical cutoff requested.
+- Priority: building, land, history, then documented former residents. Historical scope ends December 31, 1999; omit events and house photographs from 2000 onward. Modern source publication and retrieval dates may remain as provenance for earlier history.
 - Do not send the county records inquiry or any other email communications. Continue research through public sources without contacting people by email.
 - Sources in pages/, public images in assets/, private working evidence in research/.
 - Distinguish original permits, county assessment data, listing claims and neighborhood context.
